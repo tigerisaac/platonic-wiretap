@@ -1,0 +1,3632 @@
+{
+  "config": {
+    "cmd": "run",
+    "donor": "ByteDance/Ouro-1.4B",
+    "recipient": "Qwen/Qwen3-1.7B-Base",
+    "out": null,
+    "cache_dir": "results/activations",
+    "lre_dir": "data/lre",
+    "relations": null,
+    "calibration_only": "lre_person_father,lre_person_mother",
+    "few_shot": 2,
+    "max_facts_per_relation": 0,
+    "max_templates": 3,
+    "depth_lo": 0.15,
+    "depth_hi": 0.6,
+    "stride": 2,
+    "recipient_grid": 3,
+    "batch_size": 32,
+    "n_val_swaps": 150,
+    "n_test_swaps": 400,
+    "shuffle_seeds": 3,
+    "max_items": 300,
+    "readout_tokens": 6,
+    "seed": 0,
+    "assume_known": false
+  },
+  "n_known_both": 3460,
+  "n_calibration_keys": 4963,
+  "ouro_two_hop_accuracy": 0.4287548138639281,
+  "n_two_hop_items": 300,
+  "A": {
+    "val": [
+      {
+        "v": 4,
+        "loop": 1,
+        "layer": 4,
+        "lb": 4,
+        "val_acc": 0.33587786259541985
+      },
+      {
+        "v": 6,
+        "loop": 1,
+        "layer": 6,
+        "lb": 4,
+        "val_acc": 0.3511450381679389
+      },
+      {
+        "v": 8,
+        "loop": 1,
+        "layer": 8,
+        "lb": 4,
+        "val_acc": 0.3893129770992366
+      },
+      {
+        "v": 10,
+        "loop": 1,
+        "layer": 10,
+        "lb": 4,
+        "val_acc": 0.2900763358778626
+      },
+      {
+        "v": 12,
+        "loop": 1,
+        "layer": 12,
+        "lb": 4,
+        "val_acc": 0.3435114503816794
+      },
+      {
+        "v": 14,
+        "loop": 1,
+        "layer": 14,
+        "lb": 4,
+        "val_acc": 0.366412213740458
+      },
+      {
+        "v": 28,
+        "loop": 2,
+        "layer": 4,
+        "lb": 4,
+        "val_acc": 0.4580152671755725
+      },
+      {
+        "v": 30,
+        "loop": 2,
+        "layer": 6,
+        "lb": 4,
+        "val_acc": 0.4580152671755725
+      },
+      {
+        "v": 32,
+        "loop": 2,
+        "layer": 8,
+        "lb": 4,
+        "val_acc": 0.3511450381679389
+      },
+      {
+        "v": 34,
+        "loop": 2,
+        "layer": 10,
+        "lb": 4,
+        "val_acc": 0.35877862595419846
+      },
+      {
+        "v": 36,
+        "loop": 2,
+        "layer": 12,
+        "lb": 4,
+        "val_acc": 0.37404580152671757
+      },
+      {
+        "v": 38,
+        "loop": 2,
+        "layer": 14,
+        "lb": 4,
+        "val_acc": 0.3969465648854962
+      },
+      {
+        "v": 52,
+        "loop": 3,
+        "layer": 4,
+        "lb": 4,
+        "val_acc": 0.4198473282442748
+      },
+      {
+        "v": 54,
+        "loop": 3,
+        "layer": 6,
+        "lb": 4,
+        "val_acc": 0.37404580152671757
+      },
+      {
+        "v": 56,
+        "loop": 3,
+        "layer": 8,
+        "lb": 4,
+        "val_acc": 0.366412213740458
+      },
+      {
+        "v": 58,
+        "loop": 3,
+        "layer": 10,
+        "lb": 4,
+        "val_acc": 0.37404580152671757
+      },
+      {
+        "v": 60,
+        "loop": 3,
+        "layer": 12,
+        "lb": 4,
+        "val_acc": 0.4122137404580153
+      },
+      {
+        "v": 62,
+        "loop": 3,
+        "layer": 14,
+        "lb": 4,
+        "val_acc": 0.3816793893129771
+      },
+      {
+        "v": 76,
+        "loop": 4,
+        "layer": 4,
+        "lb": 4,
+        "val_acc": 0.3893129770992366
+      },
+      {
+        "v": 78,
+        "loop": 4,
+        "layer": 6,
+        "lb": 4,
+        "val_acc": 0.3969465648854962
+      },
+      {
+        "v": 80,
+        "loop": 4,
+        "layer": 8,
+        "lb": 4,
+        "val_acc": 0.3816793893129771
+      },
+      {
+        "v": 82,
+        "loop": 4,
+        "layer": 10,
+        "lb": 4,
+        "val_acc": 0.33587786259541985
+      },
+      {
+        "v": 84,
+        "loop": 4,
+        "layer": 12,
+        "lb": 4,
+        "val_acc": 0.42748091603053434
+      },
+      {
+        "v": 86,
+        "loop": 4,
+        "layer": 14,
+        "lb": 4,
+        "val_acc": 0.4351145038167939
+      },
+      {
+        "v": 4,
+        "loop": 1,
+        "layer": 4,
+        "lb": 9,
+        "val_acc": 0.3969465648854962
+      },
+      {
+        "v": 6,
+        "loop": 1,
+        "layer": 6,
+        "lb": 9,
+        "val_acc": 0.40458015267175573
+      },
+      {
+        "v": 8,
+        "loop": 1,
+        "layer": 8,
+        "lb": 9,
+        "val_acc": 0.4351145038167939
+      },
+      {
+        "v": 10,
+        "loop": 1,
+        "layer": 10,
+        "lb": 9,
+        "val_acc": 0.37404580152671757
+      },
+      {
+        "v": 12,
+        "loop": 1,
+        "layer": 12,
+        "lb": 9,
+        "val_acc": 0.42748091603053434
+      },
+      {
+        "v": 14,
+        "loop": 1,
+        "layer": 14,
+        "lb": 9,
+        "val_acc": 0.42748091603053434
+      },
+      {
+        "v": 28,
+        "loop": 2,
+        "layer": 4,
+        "lb": 9,
+        "val_acc": 0.5725190839694656
+      },
+      {
+        "v": 30,
+        "loop": 2,
+        "layer": 6,
+        "lb": 9,
+        "val_acc": 0.549618320610687
+      },
+      {
+        "v": 32,
+        "loop": 2,
+        "layer": 8,
+        "lb": 9,
+        "val_acc": 0.5038167938931297
+      },
+      {
+        "v": 34,
+        "loop": 2,
+        "layer": 10,
+        "lb": 9,
+        "val_acc": 0.5114503816793893
+      },
+      {
+        "v": 36,
+        "loop": 2,
+        "layer": 12,
+        "lb": 9,
+        "val_acc": 0.5190839694656488
+      },
+      {
+        "v": 38,
+        "loop": 2,
+        "layer": 14,
+        "lb": 9,
+        "val_acc": 0.5572519083969466
+      },
+      {
+        "v": 52,
+        "loop": 3,
+        "layer": 4,
+        "lb": 9,
+        "val_acc": 0.5725190839694656
+      },
+      {
+        "v": 54,
+        "loop": 3,
+        "layer": 6,
+        "lb": 9,
+        "val_acc": 0.549618320610687
+      },
+      {
+        "v": 56,
+        "loop": 3,
+        "layer": 8,
+        "lb": 9,
+        "val_acc": 0.5114503816793893
+      },
+      {
+        "v": 58,
+        "loop": 3,
+        "layer": 10,
+        "lb": 9,
+        "val_acc": 0.5038167938931297
+      },
+      {
+        "v": 60,
+        "loop": 3,
+        "layer": 12,
+        "lb": 9,
+        "val_acc": 0.549618320610687
+      },
+      {
+        "v": 62,
+        "loop": 3,
+        "layer": 14,
+        "lb": 9,
+        "val_acc": 0.549618320610687
+      },
+      {
+        "v": 76,
+        "loop": 4,
+        "layer": 4,
+        "lb": 9,
+        "val_acc": 0.5877862595419847
+      },
+      {
+        "v": 78,
+        "loop": 4,
+        "layer": 6,
+        "lb": 9,
+        "val_acc": 0.5572519083969466
+      },
+      {
+        "v": 80,
+        "loop": 4,
+        "layer": 8,
+        "lb": 9,
+        "val_acc": 0.549618320610687
+      },
+      {
+        "v": 82,
+        "loop": 4,
+        "layer": 10,
+        "lb": 9,
+        "val_acc": 0.5190839694656488
+      },
+      {
+        "v": 84,
+        "loop": 4,
+        "layer": 12,
+        "lb": 9,
+        "val_acc": 0.5648854961832062
+      },
+      {
+        "v": 86,
+        "loop": 4,
+        "layer": 14,
+        "lb": 9,
+        "val_acc": 0.5801526717557252
+      },
+      {
+        "v": 4,
+        "loop": 1,
+        "layer": 4,
+        "lb": 14,
+        "val_acc": 0.33587786259541985
+      },
+      {
+        "v": 6,
+        "loop": 1,
+        "layer": 6,
+        "lb": 14,
+        "val_acc": 0.3511450381679389
+      },
+      {
+        "v": 8,
+        "loop": 1,
+        "layer": 8,
+        "lb": 14,
+        "val_acc": 0.366412213740458
+      },
+      {
+        "v": 10,
+        "loop": 1,
+        "layer": 10,
+        "lb": 14,
+        "val_acc": 0.35877862595419846
+      },
+      {
+        "v": 12,
+        "loop": 1,
+        "layer": 12,
+        "lb": 14,
+        "val_acc": 0.3969465648854962
+      },
+      {
+        "v": 14,
+        "loop": 1,
+        "layer": 14,
+        "lb": 14,
+        "val_acc": 0.40458015267175573
+      },
+      {
+        "v": 28,
+        "loop": 2,
+        "layer": 4,
+        "lb": 14,
+        "val_acc": 0.4732824427480916
+      },
+      {
+        "v": 30,
+        "loop": 2,
+        "layer": 6,
+        "lb": 14,
+        "val_acc": 0.5419847328244275
+      },
+      {
+        "v": 32,
+        "loop": 2,
+        "layer": 8,
+        "lb": 14,
+        "val_acc": 0.5190839694656488
+      },
+      {
+        "v": 34,
+        "loop": 2,
+        "layer": 10,
+        "lb": 14,
+        "val_acc": 0.5038167938931297
+      },
+      {
+        "v": 36,
+        "loop": 2,
+        "layer": 12,
+        "lb": 14,
+        "val_acc": 0.5114503816793893
+      },
+      {
+        "v": 38,
+        "loop": 2,
+        "layer": 14,
+        "lb": 14,
+        "val_acc": 0.5648854961832062
+      },
+      {
+        "v": 52,
+        "loop": 3,
+        "layer": 4,
+        "lb": 14,
+        "val_acc": 0.5190839694656488
+      },
+      {
+        "v": 54,
+        "loop": 3,
+        "layer": 6,
+        "lb": 14,
+        "val_acc": 0.549618320610687
+      },
+      {
+        "v": 56,
+        "loop": 3,
+        "layer": 8,
+        "lb": 14,
+        "val_acc": 0.5343511450381679
+      },
+      {
+        "v": 58,
+        "loop": 3,
+        "layer": 10,
+        "lb": 14,
+        "val_acc": 0.5267175572519084
+      },
+      {
+        "v": 60,
+        "loop": 3,
+        "layer": 12,
+        "lb": 14,
+        "val_acc": 0.549618320610687
+      },
+      {
+        "v": 62,
+        "loop": 3,
+        "layer": 14,
+        "lb": 14,
+        "val_acc": 0.5572519083969466
+      },
+      {
+        "v": 76,
+        "loop": 4,
+        "layer": 4,
+        "lb": 14,
+        "val_acc": 0.5419847328244275
+      },
+      {
+        "v": 78,
+        "loop": 4,
+        "layer": 6,
+        "lb": 14,
+        "val_acc": 0.5648854961832062
+      },
+      {
+        "v": 80,
+        "loop": 4,
+        "layer": 8,
+        "lb": 14,
+        "val_acc": 0.5343511450381679
+      },
+      {
+        "v": 82,
+        "loop": 4,
+        "layer": 10,
+        "lb": 14,
+        "val_acc": 0.5419847328244275
+      },
+      {
+        "v": 84,
+        "loop": 4,
+        "layer": 12,
+        "lb": 14,
+        "val_acc": 0.5343511450381679
+      },
+      {
+        "v": 86,
+        "loop": 4,
+        "layer": 14,
+        "lb": 14,
+        "val_acc": 0.5267175572519084
+      }
+    ],
+    "lb": 9,
+    "test_by_loop": {
+      "1": {
+        "v": 8,
+        "layer": 8,
+        "rotation": {
+          "acc": 0.375,
+          "k": 120,
+          "n": 320,
+          "ci95": [
+            0.3237334805171693,
+            0.4292321668857585
+          ]
+        },
+        "shuffled_max": 0.034375
+      },
+      "2": {
+        "v": 28,
+        "layer": 4,
+        "rotation": {
+          "acc": 0.58125,
+          "k": 186,
+          "n": 320,
+          "ci95": [
+            0.5265435859911934,
+            0.6340287431969035
+          ]
+        },
+        "shuffled_max": 0.01875
+      },
+      "3": {
+        "v": 52,
+        "layer": 4,
+        "rotation": {
+          "acc": 0.65625,
+          "k": 210,
+          "n": 320,
+          "ci95": [
+            0.6026328830669061,
+            0.706160057679434
+          ]
+        },
+        "shuffled_max": 0.028125
+      },
+      "4": {
+        "v": 76,
+        "layer": 4,
+        "rotation": {
+          "acc": 0.640625,
+          "k": 205,
+          "n": 320,
+          "ci95": [
+            0.5866706600331686,
+            0.6912429866385377
+          ]
+        },
+        "shuffled_max": 0.025
+      }
+    },
+    "self_swap": {
+      "acc": 0.871875,
+      "k": 279,
+      "n": 320,
+      "ci95": [
+        0.8307945622488375,
+        0.904132636727452
+      ]
+    }
+  },
+  "identity_positive_controls": {
+    "T_self": {
+      "acc": 0.8214285714285714,
+      "k": 23,
+      "n": 28,
+      "ci95": [
+        0.644082084514089,
+        0.9212161417056989
+      ]
+    },
+    "ouro_loop1": {
+      "acc": 0.8571428571428571,
+      "k": 24,
+      "n": 28,
+      "ci95": [
+        0.6850982695512267,
+        0.9430108706929821
+      ]
+    },
+    "ouro_loop2": {
+      "acc": 0.8571428571428571,
+      "k": 24,
+      "n": 28,
+      "ci95": [
+        0.6850982695512267,
+        0.9430108706929821
+      ]
+    },
+    "ouro_loop3": {
+      "acc": 0.8571428571428571,
+      "k": 24,
+      "n": 28,
+      "ci95": [
+        0.6850982695512267,
+        0.9430108706929821
+      ]
+    },
+    "ouro_loop4": {
+      "acc": 0.8571428571428571,
+      "k": 24,
+      "n": 28,
+      "ci95": [
+        0.6850982695512267,
+        0.9430108706929821
+      ]
+    }
+  },
+  "B": [
+    {
+      "tap": "bridge",
+      "v": 4,
+      "loop": 1,
+      "layer": 4,
+      "landmark": {
+        "rotation": 0.006666666666666667,
+        "rotation_ci95": [
+          0.0018301100329710784,
+          0.023978074231461442
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "country": {
+        "rotation": 0.0033333333333333335,
+        "rotation_ci95": [
+          0.0005886425761407379,
+          0.018637164554943353
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.006666666666666667,
+        "label_perm": 0.0033333333333333335
+      },
+      "capital": {
+        "rotation": 0.01,
+        "rotation_ci95": [
+          0.0034065567627181124,
+          0.028984004635062833
+        ],
+        "shuffled_max": 0.0033333333333333335,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "examples": [
+        {
+          "landmark": "Big Ben",
+          "gen": " Google\nGoogle -> Google\n"
+        },
+        {
+          "landmark": "Stonehenge",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "Mount Rushmore",
+          "gen": " Google\nGoogle -> Google\n"
+        },
+        {
+          "landmark": "The Grand Canyon",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "The Kremlin",
+          "gen": " Cracow\nthe Moon"
+        },
+        {
+          "landmark": "Saint Basil's Cathedral",
+          "gen": " the Moon\nthe Moon ->"
+        }
+      ]
+    },
+    {
+      "tap": "bridge",
+      "v": 6,
+      "loop": 1,
+      "layer": 6,
+      "landmark": {
+        "rotation": 0.013333333333333334,
+        "rotation_ci95": [
+          0.005196877684679467,
+          0.03377606084644991
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "country": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.013333333333333334,
+        "random": 0.0033333333333333335,
+        "label_perm": 0.0
+      },
+      "capital": {
+        "rotation": 0.01,
+        "rotation_ci95": [
+          0.0034065567627181124,
+          0.028984004635062833
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "examples": [
+        {
+          "landmark": "Big Ben",
+          "gen": " Google\nGoogle -> Google\n"
+        },
+        {
+          "landmark": "Stonehenge",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "Mount Rushmore",
+          "gen": " Google\nGoogle -> Google\n"
+        },
+        {
+          "landmark": "The Grand Canyon",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "The Kremlin",
+          "gen": " Kremlin\nThe Moon -> the"
+        },
+        {
+          "landmark": "Saint Basil's Cathedral",
+          "gen": " Google\nGoogle -> Google\n"
+        }
+      ]
+    },
+    {
+      "tap": "bridge",
+      "v": 8,
+      "loop": 1,
+      "layer": 8,
+      "landmark": {
+        "rotation": 0.01,
+        "rotation_ci95": [
+          0.0034065567627181124,
+          0.028984004635062833
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "country": {
+        "rotation": 0.0033333333333333335,
+        "rotation_ci95": [
+          0.0005886425761407379,
+          0.018637164554943353
+        ],
+        "shuffled_max": 0.013333333333333334,
+        "random": 0.006666666666666667,
+        "label_perm": 0.0
+      },
+      "capital": {
+        "rotation": 0.01,
+        "rotation_ci95": [
+          0.0034065567627181124,
+          0.028984004635062833
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0033333333333333335,
+        "label_perm": 0.0
+      },
+      "examples": [
+        {
+          "landmark": "Big Ben",
+          "gen": " Google\nGoogle -> Google\n"
+        },
+        {
+          "landmark": "Stonehenge",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "Mount Rushmore",
+          "gen": " Google\nGoogle -> Google\n"
+        },
+        {
+          "landmark": "The Grand Canyon",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "The Kremlin",
+          "gen": " Kremlin\nThe Moon -> The"
+        },
+        {
+          "landmark": "Saint Basil's Cathedral",
+          "gen": " Google\nGoogle -> Google\n"
+        }
+      ]
+    },
+    {
+      "tap": "bridge",
+      "v": 10,
+      "loop": 1,
+      "layer": 10,
+      "landmark": {
+        "rotation": 0.006666666666666667,
+        "rotation_ci95": [
+          0.0018301100329710784,
+          0.023978074231461442
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "country": {
+        "rotation": 0.0033333333333333335,
+        "rotation_ci95": [
+          0.0005886425761407379,
+          0.018637164554943353
+        ],
+        "shuffled_max": 0.006666666666666667,
+        "random": 0.006666666666666667,
+        "label_perm": 0.0
+      },
+      "capital": {
+        "rotation": 0.0033333333333333335,
+        "rotation_ci95": [
+          0.0005886425761407379,
+          0.018637164554943353
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "examples": [
+        {
+          "landmark": "Big Ben",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "Stonehenge",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "Mount Rushmore",
+          "gen": " Google\nGoogle -> Google\n"
+        },
+        {
+          "landmark": "The Grand Canyon",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "The Kremlin",
+          "gen": " Kremlin\nThe Moon -> the"
+        },
+        {
+          "landmark": "Saint Basil's Cathedral",
+          "gen": " Google\nGoogle -> Google\n"
+        }
+      ]
+    },
+    {
+      "tap": "bridge",
+      "v": 12,
+      "loop": 1,
+      "layer": 12,
+      "landmark": {
+        "rotation": 0.006666666666666667,
+        "rotation_ci95": [
+          0.0018301100329710784,
+          0.023978074231461442
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "country": {
+        "rotation": 0.0033333333333333335,
+        "rotation_ci95": [
+          0.0005886425761407379,
+          0.018637164554943353
+        ],
+        "shuffled_max": 0.006666666666666667,
+        "random": 0.013333333333333334,
+        "label_perm": 0.0
+      },
+      "capital": {
+        "rotation": 0.006666666666666667,
+        "rotation_ci95": [
+          0.0018301100329710784,
+          0.023978074231461442
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0033333333333333335,
+        "label_perm": 0.0
+      },
+      "examples": [
+        {
+          "landmark": "Big Ben",
+          "gen": " The Great Wall of China\n"
+        },
+        {
+          "landmark": "Stonehenge",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "Mount Rushmore",
+          "gen": " Google\nGoogle -> Google\n"
+        },
+        {
+          "landmark": "The Grand Canyon",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "The Kremlin",
+          "gen": " Kramskoi\nThe"
+        },
+        {
+          "landmark": "Saint Basil's Cathedral",
+          "gen": " Cathedral\nTheatre -> Theatre"
+        }
+      ]
+    },
+    {
+      "tap": "bridge",
+      "v": 14,
+      "loop": 1,
+      "layer": 14,
+      "landmark": {
+        "rotation": 0.006666666666666667,
+        "rotation_ci95": [
+          0.0018301100329710784,
+          0.023978074231461442
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "country": {
+        "rotation": 0.0033333333333333335,
+        "rotation_ci95": [
+          0.0005886425761407379,
+          0.018637164554943353
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0033333333333333335,
+        "label_perm": 0.0
+      },
+      "capital": {
+        "rotation": 0.013333333333333334,
+        "rotation_ci95": [
+          0.005196877684679467,
+          0.03377606084644991
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0033333333333333335,
+        "label_perm": 0.0
+      },
+      "examples": [
+        {
+          "landmark": "Big Ben",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "Stonehenge",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "Mount Rushmore",
+          "gen": " Google\nGoogle -> Google\n"
+        },
+        {
+          "landmark": "The Grand Canyon",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "The Kremlin",
+          "gen": " Kremlin\nthe Moon -> the"
+        },
+        {
+          "landmark": "Saint Basil's Cathedral",
+          "gen": " Google\nGoogle -> Google\n"
+        }
+      ]
+    },
+    {
+      "tap": "bridge",
+      "v": 28,
+      "loop": 2,
+      "layer": 4,
+      "landmark": {
+        "rotation": 0.01,
+        "rotation_ci95": [
+          0.0034065567627181124,
+          0.028984004635062833
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "country": {
+        "rotation": 0.0033333333333333335,
+        "rotation_ci95": [
+          0.0005886425761407379,
+          0.018637164554943353
+        ],
+        "shuffled_max": 0.006666666666666667,
+        "random": 0.0033333333333333335,
+        "label_perm": 0.0
+      },
+      "capital": {
+        "rotation": 0.01,
+        "rotation_ci95": [
+          0.0034065567627181124,
+          0.028984004635062833
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "examples": [
+        {
+          "landmark": "Big Ben",
+          "gen": " Google\nGoogle -> Google\n"
+        },
+        {
+          "landmark": "Stonehenge",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "Mount Rushmore",
+          "gen": " Google\nGoogle -> Google\n"
+        },
+        {
+          "landmark": "The Grand Canyon",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "The Kremlin",
+          "gen": " Kremlin\nThe Moon -> The"
+        },
+        {
+          "landmark": "Saint Basil's Cathedral",
+          "gen": " the Moon\nthe Moon ->"
+        }
+      ]
+    },
+    {
+      "tap": "bridge",
+      "v": 30,
+      "loop": 2,
+      "layer": 6,
+      "landmark": {
+        "rotation": 0.016666666666666666,
+        "rotation_ci95": [
+          0.0071393720427721935,
+          0.038415943621705605
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "country": {
+        "rotation": 0.006666666666666667,
+        "rotation_ci95": [
+          0.0018301100329710784,
+          0.023978074231461442
+        ],
+        "shuffled_max": 0.006666666666666667,
+        "random": 0.0033333333333333335,
+        "label_perm": 0.0
+      },
+      "capital": {
+        "rotation": 0.01,
+        "rotation_ci95": [
+          0.0034065567627181124,
+          0.028984004635062833
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "examples": [
+        {
+          "landmark": "Big Ben",
+          "gen": " Google\nGoogle -> Google\n"
+        },
+        {
+          "landmark": "Stonehenge",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "Mount Rushmore",
+          "gen": " Google\nGoogle -> Google\n"
+        },
+        {
+          "landmark": "The Grand Canyon",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "The Kremlin",
+          "gen": " the Kremlin\nthe Moon ->"
+        },
+        {
+          "landmark": "Saint Basil's Cathedral",
+          "gen": " the Moon\nthe Moon ->"
+        }
+      ]
+    },
+    {
+      "tap": "bridge",
+      "v": 32,
+      "loop": 2,
+      "layer": 8,
+      "landmark": {
+        "rotation": 0.016666666666666666,
+        "rotation_ci95": [
+          0.0071393720427721935,
+          0.038415943621705605
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "country": {
+        "rotation": 0.006666666666666667,
+        "rotation_ci95": [
+          0.0018301100329710784,
+          0.023978074231461442
+        ],
+        "shuffled_max": 0.01,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "capital": {
+        "rotation": 0.01,
+        "rotation_ci95": [
+          0.0034065567627181124,
+          0.028984004635062833
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0033333333333333335,
+        "label_perm": 0.0
+      },
+      "examples": [
+        {
+          "landmark": "Big Ben",
+          "gen": " the Big Ben\nthe Sun"
+        },
+        {
+          "landmark": "Stonehenge",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "Mount Rushmore",
+          "gen": " Google\nGoogle -> Google\n"
+        },
+        {
+          "landmark": "The Grand Canyon",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "The Kremlin",
+          "gen": " the Kremlin\nthe Moon ->"
+        },
+        {
+          "landmark": "Saint Basil's Cathedral",
+          "gen": " Google\nGoogle -> Google\n"
+        }
+      ]
+    },
+    {
+      "tap": "bridge",
+      "v": 34,
+      "loop": 2,
+      "layer": 10,
+      "landmark": {
+        "rotation": 0.01,
+        "rotation_ci95": [
+          0.0034065567627181124,
+          0.028984004635062833
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "country": {
+        "rotation": 0.006666666666666667,
+        "rotation_ci95": [
+          0.0018301100329710784,
+          0.023978074231461442
+        ],
+        "shuffled_max": 0.006666666666666667,
+        "random": 0.006666666666666667,
+        "label_perm": 0.0
+      },
+      "capital": {
+        "rotation": 0.01,
+        "rotation_ci95": [
+          0.0034065567627181124,
+          0.028984004635062833
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "examples": [
+        {
+          "landmark": "Big Ben",
+          "gen": " Google\nGoogle -> Google\n"
+        },
+        {
+          "landmark": "Stonehenge",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "Mount Rushmore",
+          "gen": " Google\nGoogle -> Google\n"
+        },
+        {
+          "landmark": "The Grand Canyon",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "The Kremlin",
+          "gen": " the Kremlin\nthe Moon ->"
+        },
+        {
+          "landmark": "Saint Basil's Cathedral",
+          "gen": " The Church of the Holy Trinity"
+        }
+      ]
+    },
+    {
+      "tap": "bridge",
+      "v": 36,
+      "loop": 2,
+      "layer": 12,
+      "landmark": {
+        "rotation": 0.01,
+        "rotation_ci95": [
+          0.0034065567627181124,
+          0.028984004635062833
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "country": {
+        "rotation": 0.006666666666666667,
+        "rotation_ci95": [
+          0.0018301100329710784,
+          0.023978074231461442
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0033333333333333335,
+        "label_perm": 0.0
+      },
+      "capital": {
+        "rotation": 0.013333333333333334,
+        "rotation_ci95": [
+          0.005196877684679467,
+          0.03377606084644991
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "examples": [
+        {
+          "landmark": "Big Ben",
+          "gen": " Big Ben\nTheatre ->"
+        },
+        {
+          "landmark": "Stonehenge",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "Mount Rushmore",
+          "gen": " Google\nGoogle -> Google\n"
+        },
+        {
+          "landmark": "The Grand Canyon",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "The Kremlin",
+          "gen": " Kramskoi\nThe"
+        },
+        {
+          "landmark": "Saint Basil's Cathedral",
+          "gen": " The Great Wall of China\n"
+        }
+      ]
+    },
+    {
+      "tap": "bridge",
+      "v": 38,
+      "loop": 2,
+      "layer": 14,
+      "landmark": {
+        "rotation": 0.016666666666666666,
+        "rotation_ci95": [
+          0.0071393720427721935,
+          0.038415943621705605
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "country": {
+        "rotation": 0.0033333333333333335,
+        "rotation_ci95": [
+          0.0005886425761407379,
+          0.018637164554943353
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0033333333333333335,
+        "label_perm": 0.0
+      },
+      "capital": {
+        "rotation": 0.01,
+        "rotation_ci95": [
+          0.0034065567627181124,
+          0.028984004635062833
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "examples": [
+        {
+          "landmark": "Big Ben",
+          "gen": " Google\nGoogle -> Google\n"
+        },
+        {
+          "landmark": "Stonehenge",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "Mount Rushmore",
+          "gen": " Google\nGoogle -> Google\n"
+        },
+        {
+          "landmark": "The Grand Canyon",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "The Kremlin",
+          "gen": " Krem\nThe Moon ->"
+        },
+        {
+          "landmark": "Saint Basil's Cathedral",
+          "gen": " Google\nGoogle -> Google\n"
+        }
+      ]
+    },
+    {
+      "tap": "bridge",
+      "v": 52,
+      "loop": 3,
+      "layer": 4,
+      "landmark": {
+        "rotation": 0.006666666666666667,
+        "rotation_ci95": [
+          0.0018301100329710784,
+          0.023978074231461442
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "country": {
+        "rotation": 0.02,
+        "rotation_ci95": [
+          0.009197506067771085,
+          0.042940186730055147
+        ],
+        "shuffled_max": 0.0033333333333333335,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "capital": {
+        "rotation": 0.013333333333333334,
+        "rotation_ci95": [
+          0.005196877684679467,
+          0.03377606084644991
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "examples": [
+        {
+          "landmark": "Big Ben",
+          "gen": " London\nThe Moon -> The"
+        },
+        {
+          "landmark": "Stonehenge",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "Mount Rushmore",
+          "gen": " Google\nGoogle -> Google\n"
+        },
+        {
+          "landmark": "The Grand Canyon",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "The Kremlin",
+          "gen": " Kremlin\nthe Moon -> the"
+        },
+        {
+          "landmark": "Saint Basil's Cathedral",
+          "gen": " the Moon\nthe Moon ->"
+        }
+      ]
+    },
+    {
+      "tap": "bridge",
+      "v": 54,
+      "loop": 3,
+      "layer": 6,
+      "landmark": {
+        "rotation": 0.01,
+        "rotation_ci95": [
+          0.0034065567627181124,
+          0.028984004635062833
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "country": {
+        "rotation": 0.006666666666666667,
+        "rotation_ci95": [
+          0.0018301100329710784,
+          0.023978074231461442
+        ],
+        "shuffled_max": 0.0033333333333333335,
+        "random": 0.0033333333333333335,
+        "label_perm": 0.0
+      },
+      "capital": {
+        "rotation": 0.006666666666666667,
+        "rotation_ci95": [
+          0.0018301100329710784,
+          0.023978074231461442
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "examples": [
+        {
+          "landmark": "Big Ben",
+          "gen": " Google\nGoogle -> Google\n"
+        },
+        {
+          "landmark": "Stonehenge",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "Mount Rushmore",
+          "gen": " Google\nGoogle -> Google\n"
+        },
+        {
+          "landmark": "The Grand Canyon",
+          "gen": " Google\nGoogle -> Google\n"
+        },
+        {
+          "landmark": "The Kremlin",
+          "gen": " Kram\nThe Moon ->"
+        },
+        {
+          "landmark": "Saint Basil's Cathedral",
+          "gen": " Google\nGoogle -> Google\n"
+        }
+      ]
+    },
+    {
+      "tap": "bridge",
+      "v": 56,
+      "loop": 3,
+      "layer": 8,
+      "landmark": {
+        "rotation": 0.013333333333333334,
+        "rotation_ci95": [
+          0.005196877684679467,
+          0.03377606084644991
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "country": {
+        "rotation": 0.01,
+        "rotation_ci95": [
+          0.0034065567627181124,
+          0.028984004635062833
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "capital": {
+        "rotation": 0.0033333333333333335,
+        "rotation_ci95": [
+          0.0005886425761407379,
+          0.018637164554943353
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "examples": [
+        {
+          "landmark": "Big Ben",
+          "gen": " Google\nGoogle -> Google\n"
+        },
+        {
+          "landmark": "Stonehenge",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "Mount Rushmore",
+          "gen": " Google\nGoogle -> Google\n"
+        },
+        {
+          "landmark": "The Grand Canyon",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "The Kremlin",
+          "gen": " Kramskoi\nthe"
+        },
+        {
+          "landmark": "Saint Basil's Cathedral",
+          "gen": " Google\nGoogle -> Google\n"
+        }
+      ]
+    },
+    {
+      "tap": "bridge",
+      "v": 58,
+      "loop": 3,
+      "layer": 10,
+      "landmark": {
+        "rotation": 0.01,
+        "rotation_ci95": [
+          0.0034065567627181124,
+          0.028984004635062833
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "country": {
+        "rotation": 0.01,
+        "rotation_ci95": [
+          0.0034065567627181124,
+          0.028984004635062833
+        ],
+        "shuffled_max": 0.006666666666666667,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "capital": {
+        "rotation": 0.0033333333333333335,
+        "rotation_ci95": [
+          0.0005886425761407379,
+          0.018637164554943353
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "examples": [
+        {
+          "landmark": "Big Ben",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "Stonehenge",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "Mount Rushmore",
+          "gen": " Google\nGoogle -> Google\n"
+        },
+        {
+          "landmark": "The Grand Canyon",
+          "gen": " Google\nGoogle -> Google\n"
+        },
+        {
+          "landmark": "The Kremlin",
+          "gen": " Krem\nThe Moon ->"
+        },
+        {
+          "landmark": "Saint Basil's Cathedral",
+          "gen": " Google\nGoogle -> Google\n"
+        }
+      ]
+    },
+    {
+      "tap": "bridge",
+      "v": 60,
+      "loop": 3,
+      "layer": 12,
+      "landmark": {
+        "rotation": 0.01,
+        "rotation_ci95": [
+          0.0034065567627181124,
+          0.028984004635062833
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "country": {
+        "rotation": 0.006666666666666667,
+        "rotation_ci95": [
+          0.0018301100329710784,
+          0.023978074231461442
+        ],
+        "shuffled_max": 0.0033333333333333335,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "capital": {
+        "rotation": 0.006666666666666667,
+        "rotation_ci95": [
+          0.0018301100329710784,
+          0.023978074231461442
+        ],
+        "shuffled_max": 0.0033333333333333335,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "examples": [
+        {
+          "landmark": "Big Ben",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "Stonehenge",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "Mount Rushmore",
+          "gen": " Google\nGoogle -> Google\n"
+        },
+        {
+          "landmark": "The Grand Canyon",
+          "gen": " Google\nGoogle -> Google\n"
+        },
+        {
+          "landmark": "The Kremlin",
+          "gen": " Kremenchuk\nthe"
+        },
+        {
+          "landmark": "Saint Basil's Cathedral",
+          "gen": " Google\nGoogle -> Google\n"
+        }
+      ]
+    },
+    {
+      "tap": "bridge",
+      "v": 62,
+      "loop": 3,
+      "layer": 14,
+      "landmark": {
+        "rotation": 0.013333333333333334,
+        "rotation_ci95": [
+          0.005196877684679467,
+          0.03377606084644991
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "country": {
+        "rotation": 0.006666666666666667,
+        "rotation_ci95": [
+          0.0018301100329710784,
+          0.023978074231461442
+        ],
+        "shuffled_max": 0.01,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "capital": {
+        "rotation": 0.006666666666666667,
+        "rotation_ci95": [
+          0.0018301100329710784,
+          0.023978074231461442
+        ],
+        "shuffled_max": 0.0033333333333333335,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "examples": [
+        {
+          "landmark": "Big Ben",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "Stonehenge",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "Mount Rushmore",
+          "gen": " Google\nGoogle -> Google\n"
+        },
+        {
+          "landmark": "The Grand Canyon",
+          "gen": " Google\nGoogle -> Google\n"
+        },
+        {
+          "landmark": "The Kremlin",
+          "gen": " Krem\nThe Moon ->"
+        },
+        {
+          "landmark": "Saint Basil's Cathedral",
+          "gen": " Google\nGoogle -> Google\n"
+        }
+      ]
+    },
+    {
+      "tap": "bridge",
+      "v": 76,
+      "loop": 4,
+      "layer": 4,
+      "landmark": {
+        "rotation": 0.01,
+        "rotation_ci95": [
+          0.0034065567627181124,
+          0.028984004635062833
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "country": {
+        "rotation": 0.01,
+        "rotation_ci95": [
+          0.0034065567627181124,
+          0.028984004635062833
+        ],
+        "shuffled_max": 0.0033333333333333335,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "capital": {
+        "rotation": 0.0033333333333333335,
+        "rotation_ci95": [
+          0.0005886425761407379,
+          0.018637164554943353
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "examples": [
+        {
+          "landmark": "Big Ben",
+          "gen": " The Big Ben\nThe Big"
+        },
+        {
+          "landmark": "Stonehenge",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "Mount Rushmore",
+          "gen": " Google\nGoogle -> Google\n"
+        },
+        {
+          "landmark": "The Grand Canyon",
+          "gen": " Google\nGoogle -> Google\n"
+        },
+        {
+          "landmark": "The Kremlin",
+          "gen": " Kremlin\nTheatre -> Theatre"
+        },
+        {
+          "landmark": "Saint Basil's Cathedral",
+          "gen": " the Moon\nthe Moon ->"
+        }
+      ]
+    },
+    {
+      "tap": "bridge",
+      "v": 78,
+      "loop": 4,
+      "layer": 6,
+      "landmark": {
+        "rotation": 0.01,
+        "rotation_ci95": [
+          0.0034065567627181124,
+          0.028984004635062833
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "country": {
+        "rotation": 0.013333333333333334,
+        "rotation_ci95": [
+          0.005196877684679467,
+          0.03377606084644991
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "capital": {
+        "rotation": 0.0033333333333333335,
+        "rotation_ci95": [
+          0.0005886425761407379,
+          0.018637164554943353
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "examples": [
+        {
+          "landmark": "Big Ben",
+          "gen": " Google\nGoogle -> Google\n"
+        },
+        {
+          "landmark": "Stonehenge",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "Mount Rushmore",
+          "gen": " Google\nGoogle -> Google\n"
+        },
+        {
+          "landmark": "The Grand Canyon",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "The Kremlin",
+          "gen": " Krem\nThe Moon ->"
+        },
+        {
+          "landmark": "Saint Basil's Cathedral",
+          "gen": " the Moon\nthe Moon ->"
+        }
+      ]
+    },
+    {
+      "tap": "bridge",
+      "v": 80,
+      "loop": 4,
+      "layer": 8,
+      "landmark": {
+        "rotation": 0.01,
+        "rotation_ci95": [
+          0.0034065567627181124,
+          0.028984004635062833
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "country": {
+        "rotation": 0.006666666666666667,
+        "rotation_ci95": [
+          0.0018301100329710784,
+          0.023978074231461442
+        ],
+        "shuffled_max": 0.0033333333333333335,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "capital": {
+        "rotation": 0.0033333333333333335,
+        "rotation_ci95": [
+          0.0005886425761407379,
+          0.018637164554943353
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0033333333333333335,
+        "label_perm": 0.0
+      },
+      "examples": [
+        {
+          "landmark": "Big Ben",
+          "gen": " Google\nGoogle -> Google\n"
+        },
+        {
+          "landmark": "Stonehenge",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "Mount Rushmore",
+          "gen": " Google\nGoogle -> Google\n"
+        },
+        {
+          "landmark": "The Grand Canyon",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "The Kremlin",
+          "gen": " Krem\nThe Moon ->"
+        },
+        {
+          "landmark": "Saint Basil's Cathedral",
+          "gen": " Google\nGoogle -> Google\n"
+        }
+      ]
+    },
+    {
+      "tap": "bridge",
+      "v": 82,
+      "loop": 4,
+      "layer": 10,
+      "landmark": {
+        "rotation": 0.01,
+        "rotation_ci95": [
+          0.0034065567627181124,
+          0.028984004635062833
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "country": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.0033333333333333335,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "capital": {
+        "rotation": 0.01,
+        "rotation_ci95": [
+          0.0034065567627181124,
+          0.028984004635062833
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "examples": [
+        {
+          "landmark": "Big Ben",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "Stonehenge",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "Mount Rushmore",
+          "gen": " Google\nGoogle -> Google\n"
+        },
+        {
+          "landmark": "The Grand Canyon",
+          "gen": " Google\nGoogle -> Google\n"
+        },
+        {
+          "landmark": "The Kremlin",
+          "gen": " Krem\nThe Moon ->"
+        },
+        {
+          "landmark": "Saint Basil's Cathedral",
+          "gen": " the Moon\nthe Moon ->"
+        }
+      ]
+    },
+    {
+      "tap": "bridge",
+      "v": 84,
+      "loop": 4,
+      "layer": 12,
+      "landmark": {
+        "rotation": 0.01,
+        "rotation_ci95": [
+          0.0034065567627181124,
+          0.028984004635062833
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "country": {
+        "rotation": 0.01,
+        "rotation_ci95": [
+          0.0034065567627181124,
+          0.028984004635062833
+        ],
+        "shuffled_max": 0.006666666666666667,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "capital": {
+        "rotation": 0.01,
+        "rotation_ci95": [
+          0.0034065567627181124,
+          0.028984004635062833
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "examples": [
+        {
+          "landmark": "Big Ben",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "Stonehenge",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "Mount Rushmore",
+          "gen": " Google\nGoogle -> Google\n"
+        },
+        {
+          "landmark": "The Grand Canyon",
+          "gen": " Google\nGoogle -> Google\n"
+        },
+        {
+          "landmark": "The Kremlin",
+          "gen": " Kremenchuk\nThe"
+        },
+        {
+          "landmark": "Saint Basil's Cathedral",
+          "gen": " the Moon\nthe Moon ->"
+        }
+      ]
+    },
+    {
+      "tap": "bridge",
+      "v": 86,
+      "loop": 4,
+      "layer": 14,
+      "landmark": {
+        "rotation": 0.01,
+        "rotation_ci95": [
+          0.0034065567627181124,
+          0.028984004635062833
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "country": {
+        "rotation": 0.0033333333333333335,
+        "rotation_ci95": [
+          0.0005886425761407379,
+          0.018637164554943353
+        ],
+        "shuffled_max": 0.006666666666666667,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "capital": {
+        "rotation": 0.01,
+        "rotation_ci95": [
+          0.0034065567627181124,
+          0.028984004635062833
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "examples": [
+        {
+          "landmark": "Big Ben",
+          "gen": " The Big Bang Theory\nThe"
+        },
+        {
+          "landmark": "Stonehenge",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "Mount Rushmore",
+          "gen": " Google\nGoogle -> Google\n"
+        },
+        {
+          "landmark": "The Grand Canyon",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "The Kremlin",
+          "gen": " Kremenchuk\nThe"
+        },
+        {
+          "landmark": "Saint Basil's Cathedral",
+          "gen": " the Moon\nthe Moon ->"
+        }
+      ]
+    },
+    {
+      "tap": "final",
+      "v": 4,
+      "loop": 1,
+      "layer": 4,
+      "landmark": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "country": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "capital": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.0033333333333333335,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "examples": [
+        {
+          "landmark": "Big Ben",
+          "gen": " is\nthe -> the\n"
+        },
+        {
+          "landmark": "Stonehenge",
+          "gen": " is\nthe -> the\n"
+        },
+        {
+          "landmark": "Mount Rushmore",
+          "gen": " is\nthe -> the\n"
+        },
+        {
+          "landmark": "The Grand Canyon",
+          "gen": " is\nthe -> the\n"
+        },
+        {
+          "landmark": "The Kremlin",
+          "gen": " is\nthe -> the\n"
+        },
+        {
+          "landmark": "Saint Basil's Cathedral",
+          "gen": " is\nthe -> the\n"
+        }
+      ]
+    },
+    {
+      "tap": "final",
+      "v": 6,
+      "loop": 1,
+      "layer": 6,
+      "landmark": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "country": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "capital": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "examples": [
+        {
+          "landmark": "Big Ben",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "Stonehenge",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "Mount Rushmore",
+          "gen": " Google\nthe Moon -> the"
+        },
+        {
+          "landmark": "The Grand Canyon",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "The Kremlin",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "Saint Basil's Cathedral",
+          "gen": " Google\nthe Moon -> the"
+        }
+      ]
+    },
+    {
+      "tap": "final",
+      "v": 8,
+      "loop": 1,
+      "layer": 8,
+      "landmark": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "country": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "capital": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "examples": [
+        {
+          "landmark": "Big Ben",
+          "gen": " is\nthe -> a\n"
+        },
+        {
+          "landmark": "Stonehenge",
+          "gen": " is\nthe -> a\n"
+        },
+        {
+          "landmark": "Mount Rushmore",
+          "gen": " is\nthe -> a\n"
+        },
+        {
+          "landmark": "The Grand Canyon",
+          "gen": " is\nthe -> a\n"
+        },
+        {
+          "landmark": "The Kremlin",
+          "gen": " is\nthe -> a\n"
+        },
+        {
+          "landmark": "Saint Basil's Cathedral",
+          "gen": " is\nthe -> a\n"
+        }
+      ]
+    },
+    {
+      "tap": "final",
+      "v": 10,
+      "loop": 1,
+      "layer": 10,
+      "landmark": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "country": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.02,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "capital": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "examples": [
+        {
+          "landmark": "Big Ben",
+          "gen": " I\nI -> I\n"
+        },
+        {
+          "landmark": "Stonehenge",
+          "gen": " Italy\nthe Moon -> the"
+        },
+        {
+          "landmark": "Mount Rushmore",
+          "gen": " Italy\nthe Moon -> the"
+        },
+        {
+          "landmark": "The Grand Canyon",
+          "gen": " Italy\nthe Moon -> the"
+        },
+        {
+          "landmark": "The Kremlin",
+          "gen": " Italy\nthe Moon -> the"
+        },
+        {
+          "landmark": "Saint Basil's Cathedral",
+          "gen": " Italy\nthe Moon -> the"
+        }
+      ]
+    },
+    {
+      "tap": "final",
+      "v": 12,
+      "loop": 1,
+      "layer": 12,
+      "landmark": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "country": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "capital": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "examples": [
+        {
+          "landmark": "Big Ben",
+          "gen": " I\nI -> I\n"
+        },
+        {
+          "landmark": "Stonehenge",
+          "gen": " I\nI -> I\n"
+        },
+        {
+          "landmark": "Mount Rushmore",
+          "gen": " I\nI -> I\n"
+        },
+        {
+          "landmark": "The Grand Canyon",
+          "gen": " I\nI -> I\n"
+        },
+        {
+          "landmark": "The Kremlin",
+          "gen": " I\nthe Moon -> the"
+        },
+        {
+          "landmark": "Saint Basil's Cathedral",
+          "gen": " i\nthe Moon -> the"
+        }
+      ]
+    },
+    {
+      "tap": "final",
+      "v": 14,
+      "loop": 1,
+      "layer": 14,
+      "landmark": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "country": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "capital": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "examples": [
+        {
+          "landmark": "Big Ben",
+          "gen": " King\nthe King -> the"
+        },
+        {
+          "landmark": "Stonehenge",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "Mount Rushmore",
+          "gen": " King\nthe King -> the"
+        },
+        {
+          "landmark": "The Grand Canyon",
+          "gen": " California\nThe Moon -> The"
+        },
+        {
+          "landmark": "The Kremlin",
+          "gen": " Kiel\nthe Moon ->"
+        },
+        {
+          "landmark": "Saint Basil's Cathedral",
+          "gen": " Kiel\nthe Moon ->"
+        }
+      ]
+    },
+    {
+      "tap": "final",
+      "v": 28,
+      "loop": 2,
+      "layer": 4,
+      "landmark": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "country": {
+        "rotation": 0.05,
+        "rotation_ci95": [
+          0.030531367290852585,
+          0.08084771970710952
+        ],
+        "shuffled_max": 0.006666666666666667,
+        "random": 0.0,
+        "label_perm": 0.006666666666666667
+      },
+      "capital": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "examples": [
+        {
+          "landmark": "Big Ben",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "Stonehenge",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "Mount Rushmore",
+          "gen": " Google\nGoogle -> Google\n"
+        },
+        {
+          "landmark": "The Grand Canyon",
+          "gen": " USA\nthe Moon -> the"
+        },
+        {
+          "landmark": "The Kremlin",
+          "gen": " India\nThe Moon -> The"
+        },
+        {
+          "landmark": "Saint Basil's Cathedral",
+          "gen": " City\nThe Moon -> The"
+        }
+      ]
+    },
+    {
+      "tap": "final",
+      "v": 30,
+      "loop": 2,
+      "layer": 6,
+      "landmark": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "country": {
+        "rotation": 0.006666666666666667,
+        "rotation_ci95": [
+          0.0018301100329710784,
+          0.023978074231461442
+        ],
+        "shuffled_max": 0.0033333333333333335,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "capital": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "examples": [
+        {
+          "landmark": "Big Ben",
+          "gen": " Is\nthe Moon -> the"
+        },
+        {
+          "landmark": "Stonehenge",
+          "gen": " Is\nthe Moon -> the"
+        },
+        {
+          "landmark": "Mount Rushmore",
+          "gen": " Is\nthe Moon -> the"
+        },
+        {
+          "landmark": "The Grand Canyon",
+          "gen": " USA\nthe Moon -> the"
+        },
+        {
+          "landmark": "The Kremlin",
+          "gen": " Is\nthe Moon -> the"
+        },
+        {
+          "landmark": "Saint Basil's Cathedral",
+          "gen": " Is\nthe Moon -> the"
+        }
+      ]
+    },
+    {
+      "tap": "final",
+      "v": 32,
+      "loop": 2,
+      "layer": 8,
+      "landmark": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "country": {
+        "rotation": 0.0033333333333333335,
+        "rotation_ci95": [
+          0.0005886425761407379,
+          0.018637164554943353
+        ],
+        "shuffled_max": 0.013333333333333334,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "capital": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "examples": [
+        {
+          "landmark": "Big Ben",
+          "gen": " Is\nthe Moon -> the"
+        },
+        {
+          "landmark": "Stonehenge",
+          "gen": " I\nI -> I\n"
+        },
+        {
+          "landmark": "Mount Rushmore",
+          "gen": " Is\nthe Moon -> the"
+        },
+        {
+          "landmark": "The Grand Canyon",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "The Kremlin",
+          "gen": " Is\nthe Moon -> the"
+        },
+        {
+          "landmark": "Saint Basil's Cathedral",
+          "gen": " City\nthe Moon -> the"
+        }
+      ]
+    },
+    {
+      "tap": "final",
+      "v": 34,
+      "loop": 2,
+      "layer": 10,
+      "landmark": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "country": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.0033333333333333335,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "capital": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "examples": [
+        {
+          "landmark": "Big Ben",
+          "gen": " Is\nthe Moon -> the"
+        },
+        {
+          "landmark": "Stonehenge",
+          "gen": " Is\nthe Moon -> the"
+        },
+        {
+          "landmark": "Mount Rushmore",
+          "gen": " 1\nthe -> "
+        },
+        {
+          "landmark": "The Grand Canyon",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "The Kremlin",
+          "gen": " Is\nthe Moon -> the"
+        },
+        {
+          "landmark": "Saint Basil's Cathedral",
+          "gen": " France\nthe Moon -> the"
+        }
+      ]
+    },
+    {
+      "tap": "final",
+      "v": 36,
+      "loop": 2,
+      "layer": 12,
+      "landmark": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "country": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.006666666666666667,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "capital": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "examples": [
+        {
+          "landmark": "Big Ben",
+          "gen": " Is\nthe Moon -> the"
+        },
+        {
+          "landmark": "Stonehenge",
+          "gen": " Is\nthe Moon -> the"
+        },
+        {
+          "landmark": "Mount Rushmore",
+          "gen": " Is\nthe Moon -> the"
+        },
+        {
+          "landmark": "The Grand Canyon",
+          "gen": " Is\nthe Moon -> the"
+        },
+        {
+          "landmark": "The Kremlin",
+          "gen": " Is\nthe -> a\n"
+        },
+        {
+          "landmark": "Saint Basil's Cathedral",
+          "gen": " Is\nthe Moon -> the"
+        }
+      ]
+    },
+    {
+      "tap": "final",
+      "v": 38,
+      "loop": 2,
+      "layer": 14,
+      "landmark": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "country": {
+        "rotation": 0.0033333333333333335,
+        "rotation_ci95": [
+          0.0005886425761407379,
+          0.018637164554943353
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "capital": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "examples": [
+        {
+          "landmark": "Big Ben",
+          "gen": " I\nI -> I\n"
+        },
+        {
+          "landmark": "Stonehenge",
+          "gen": " The\nThe -> The\n"
+        },
+        {
+          "landmark": "Mount Rushmore",
+          "gen": " The\nThe -> The\n"
+        },
+        {
+          "landmark": "The Grand Canyon",
+          "gen": " The United States of America\n"
+        },
+        {
+          "landmark": "The Kremlin",
+          "gen": " I\nI -> I\n"
+        },
+        {
+          "landmark": "Saint Basil's Cathedral",
+          "gen": " The\nThe -> The\n"
+        }
+      ]
+    },
+    {
+      "tap": "final",
+      "v": 52,
+      "loop": 3,
+      "layer": 4,
+      "landmark": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "country": {
+        "rotation": 0.03666666666666667,
+        "rotation_ci95": [
+          0.02059509146818067,
+          0.06445448699638771
+        ],
+        "shuffled_max": 0.023333333333333334,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "capital": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "examples": [
+        {
+          "landmark": "Big Ben",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "Stonehenge",
+          "gen": " City\nThe Moon -> The"
+        },
+        {
+          "landmark": "Mount Rushmore",
+          "gen": " City\nThe Moon -> The"
+        },
+        {
+          "landmark": "The Grand Canyon",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "The Kremlin",
+          "gen": " City\nthe Moon -> the"
+        },
+        {
+          "landmark": "Saint Basil's Cathedral",
+          "gen": " the Moon\nthe Moon ->"
+        }
+      ]
+    },
+    {
+      "tap": "final",
+      "v": 54,
+      "loop": 3,
+      "layer": 6,
+      "landmark": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "country": {
+        "rotation": 0.013333333333333334,
+        "rotation_ci95": [
+          0.005196877684679467,
+          0.03377606084644991
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "capital": {
+        "rotation": 0.01,
+        "rotation_ci95": [
+          0.0034065567627181124,
+          0.028984004635062833
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0033333333333333335
+      },
+      "examples": [
+        {
+          "landmark": "Big Ben",
+          "gen": " I\nI -> I\n"
+        },
+        {
+          "landmark": "Stonehenge",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "Mount Rushmore",
+          "gen": " 0\nthe Moon ->"
+        },
+        {
+          "landmark": "The Grand Canyon",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "The Kremlin",
+          "gen": " I\nI -> I\n"
+        },
+        {
+          "landmark": "Saint Basil's Cathedral",
+          "gen": " I\nI -> I\n"
+        }
+      ]
+    },
+    {
+      "tap": "final",
+      "v": 56,
+      "loop": 3,
+      "layer": 8,
+      "landmark": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "country": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.03333333333333333,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "capital": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "examples": [
+        {
+          "landmark": "Big Ben",
+          "gen": " I\nI -> I\n"
+        },
+        {
+          "landmark": "Stonehenge",
+          "gen": " I\nI -> I\n"
+        },
+        {
+          "landmark": "Mount Rushmore",
+          "gen": " I\nI -> I\n"
+        },
+        {
+          "landmark": "The Grand Canyon",
+          "gen": " I\nI -> I\n"
+        },
+        {
+          "landmark": "The Kremlin",
+          "gen": " I\nI -> I\n"
+        },
+        {
+          "landmark": "Saint Basil's Cathedral",
+          "gen": " I\nI -> I\n"
+        }
+      ]
+    },
+    {
+      "tap": "final",
+      "v": 58,
+      "loop": 3,
+      "layer": 10,
+      "landmark": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "country": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "capital": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "examples": [
+        {
+          "landmark": "Big Ben",
+          "gen": " I\nI -> I\n"
+        },
+        {
+          "landmark": "Stonehenge",
+          "gen": " I\nI -> I\n"
+        },
+        {
+          "landmark": "Mount Rushmore",
+          "gen": " I\nI -> I\n"
+        },
+        {
+          "landmark": "The Grand Canyon",
+          "gen": " A\nA -> A\n"
+        },
+        {
+          "landmark": "The Kremlin",
+          "gen": " I\nI -> I\n"
+        },
+        {
+          "landmark": "Saint Basil's Cathedral",
+          "gen": " I\nI -> I\n"
+        }
+      ]
+    },
+    {
+      "tap": "final",
+      "v": 60,
+      "loop": 3,
+      "layer": 12,
+      "landmark": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "country": {
+        "rotation": 0.01,
+        "rotation_ci95": [
+          0.0034065567627181124,
+          0.028984004635062833
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0033333333333333335
+      },
+      "capital": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "examples": [
+        {
+          "landmark": "Big Ben",
+          "gen": " I\nI -> I\n"
+        },
+        {
+          "landmark": "Stonehenge",
+          "gen": " The\nThe -> The\n"
+        },
+        {
+          "landmark": "Mount Rushmore",
+          "gen": " I\nI -> I\n"
+        },
+        {
+          "landmark": "The Grand Canyon",
+          "gen": " America\nthe Moon -> the"
+        },
+        {
+          "landmark": "The Kremlin",
+          "gen": " I\nI -> I\n"
+        },
+        {
+          "landmark": "Saint Basil's Cathedral",
+          "gen": " I\nI -> I\n"
+        }
+      ]
+    },
+    {
+      "tap": "final",
+      "v": 62,
+      "loop": 3,
+      "layer": 14,
+      "landmark": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "country": {
+        "rotation": 0.05,
+        "rotation_ci95": [
+          0.030531367290852585,
+          0.08084771970710952
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.013333333333333334
+      },
+      "capital": {
+        "rotation": 0.0033333333333333335,
+        "rotation_ci95": [
+          0.0005886425761407379,
+          0.018637164554943353
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0033333333333333335
+      },
+      "examples": [
+        {
+          "landmark": "Big Ben",
+          "gen": " I\nI -> I\n"
+        },
+        {
+          "landmark": "Stonehenge",
+          "gen": " the United States\nthe United"
+        },
+        {
+          "landmark": "Mount Rushmore",
+          "gen": " the United States\nthe United"
+        },
+        {
+          "landmark": "The Grand Canyon",
+          "gen": " the United States\nthe United"
+        },
+        {
+          "landmark": "The Kremlin",
+          "gen": " France\nthe Moon -> the"
+        },
+        {
+          "landmark": "Saint Basil's Cathedral",
+          "gen": " I\nI -> I\n"
+        }
+      ]
+    },
+    {
+      "tap": "final",
+      "v": 76,
+      "loop": 4,
+      "layer": 4,
+      "landmark": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "country": {
+        "rotation": 0.07333333333333333,
+        "rotation_ci95": [
+          0.048923631132474436,
+          0.10853209579892667
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.013333333333333334
+      },
+      "capital": {
+        "rotation": 0.04666666666666667,
+        "rotation_ci95": [
+          0.02799867455083086,
+          0.07679803531378282
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.01
+      },
+      "examples": [
+        {
+          "landmark": "Big Ben",
+          "gen": " Is\nthe Moon -> the"
+        },
+        {
+          "landmark": "Stonehenge",
+          "gen": " I\nI -> I\n"
+        },
+        {
+          "landmark": "Mount Rushmore",
+          "gen": " Com\nThe -> The\n"
+        },
+        {
+          "landmark": "The Grand Canyon",
+          "gen": " Com\nThe -> The\n"
+        },
+        {
+          "landmark": "The Kremlin",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "Saint Basil's Cathedral",
+          "gen": " I\nI -> I\n"
+        }
+      ]
+    },
+    {
+      "tap": "final",
+      "v": 78,
+      "loop": 4,
+      "layer": 6,
+      "landmark": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "country": {
+        "rotation": 0.043333333333333335,
+        "rotation_ci95": [
+          0.025496203603204263,
+          0.07271812912806098
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.01
+      },
+      "capital": {
+        "rotation": 0.03,
+        "rotation_ci95": [
+          0.015861673205964575,
+          0.05602315099190695
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0033333333333333335
+      },
+      "examples": [
+        {
+          "landmark": "Big Ben",
+          "gen": " the United States\nthe United"
+        },
+        {
+          "landmark": "Stonehenge",
+          "gen": " the United States\nthe United"
+        },
+        {
+          "landmark": "Mount Rushmore",
+          "gen": " New York\nthe Moon ->"
+        },
+        {
+          "landmark": "The Grand Canyon",
+          "gen": " the United States\nthe United"
+        },
+        {
+          "landmark": "The Kremlin",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "Saint Basil's Cathedral",
+          "gen": " I\nI -> I\n"
+        }
+      ]
+    },
+    {
+      "tap": "final",
+      "v": 80,
+      "loop": 4,
+      "layer": 8,
+      "landmark": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "country": {
+        "rotation": 0.01,
+        "rotation_ci95": [
+          0.0034065567627181124,
+          0.028984004635062833
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0033333333333333335
+      },
+      "capital": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "examples": [
+        {
+          "landmark": "Big Ben",
+          "gen": " 1\nThe Moon ->"
+        },
+        {
+          "landmark": "Stonehenge",
+          "gen": " I\nI -> I\n"
+        },
+        {
+          "landmark": "Mount Rushmore",
+          "gen": " I\nI -> I\n"
+        },
+        {
+          "landmark": "The Grand Canyon",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "The Kremlin",
+          "gen": " I\nI -> I\n"
+        },
+        {
+          "landmark": "Saint Basil's Cathedral",
+          "gen": " I\nI -> I\n"
+        }
+      ]
+    },
+    {
+      "tap": "final",
+      "v": 82,
+      "loop": 4,
+      "layer": 10,
+      "landmark": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "country": {
+        "rotation": 0.0033333333333333335,
+        "rotation_ci95": [
+          0.0005886425761407379,
+          0.018637164554943353
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "capital": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "examples": [
+        {
+          "landmark": "Big Ben",
+          "gen": " A\nA -> A\n"
+        },
+        {
+          "landmark": "Stonehenge",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "Mount Rushmore",
+          "gen": " I\nI -> I\n"
+        },
+        {
+          "landmark": "The Grand Canyon",
+          "gen": " the Moon\nthe Moon ->"
+        },
+        {
+          "landmark": "The Kremlin",
+          "gen": " Google\nGoogle -> Google\n"
+        },
+        {
+          "landmark": "Saint Basil's Cathedral",
+          "gen": " I\nI -> I\n"
+        }
+      ]
+    },
+    {
+      "tap": "final",
+      "v": 84,
+      "loop": 4,
+      "layer": 12,
+      "landmark": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "country": {
+        "rotation": 0.0033333333333333335,
+        "rotation_ci95": [
+          0.0005886425761407379,
+          0.018637164554943353
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "capital": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "examples": [
+        {
+          "landmark": "Big Ben",
+          "gen": " I\nI -> I\n"
+        },
+        {
+          "landmark": "Stonehenge",
+          "gen": " I\nI -> I\n"
+        },
+        {
+          "landmark": "Mount Rushmore",
+          "gen": " I\nI -> I\n"
+        },
+        {
+          "landmark": "The Grand Canyon",
+          "gen": " America\nthe Moon -> the"
+        },
+        {
+          "landmark": "The Kremlin",
+          "gen": " I\nI -> I\n"
+        },
+        {
+          "landmark": "Saint Basil's Cathedral",
+          "gen": " I\nI -> I\n"
+        }
+      ]
+    },
+    {
+      "tap": "final",
+      "v": 86,
+      "loop": 4,
+      "layer": 14,
+      "landmark": {
+        "rotation": 0.0,
+        "rotation_ci95": [
+          0.0,
+          0.012643429997735661
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0
+      },
+      "country": {
+        "rotation": 0.006666666666666667,
+        "rotation_ci95": [
+          0.0018301100329710784,
+          0.023978074231461442
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0033333333333333335
+      },
+      "capital": {
+        "rotation": 0.0033333333333333335,
+        "rotation_ci95": [
+          0.0005886425761407379,
+          0.018637164554943353
+        ],
+        "shuffled_max": 0.0,
+        "random": 0.0,
+        "label_perm": 0.0033333333333333335
+      },
+      "examples": [
+        {
+          "landmark": "Big Ben",
+          "gen": " I\nI -> I\n"
+        },
+        {
+          "landmark": "Stonehenge",
+          "gen": " America\nthe Moon -> the"
+        },
+        {
+          "landmark": "Mount Rushmore",
+          "gen": " America\nthe Moon -> the"
+        },
+        {
+          "landmark": "The Grand Canyon",
+          "gen": " America\nthe Moon -> the"
+        },
+        {
+          "landmark": "The Kremlin",
+          "gen": " I\nI -> I\n"
+        },
+        {
+          "landmark": "Saint Basil's Cathedral",
+          "gen": " I\nI -> I\n"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+results/activations/
+results/**/*.pt
+__pycache__/
+.venv/
+*.egg-info/
+.pytest_cache/
+.venv-ouro/
+results/logs/
+results/figures/assets/
+results/x_thread.md
+.DS_Store

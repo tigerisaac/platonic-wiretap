@@ -1,0 +1,1246 @@
+{
+  "stage0": {
+    "Qwen3-1.7B \u2192 itself, built-in facts (294 keys)": {
+      "rotation": 0.49489795918367346,
+      "ci95": null,
+      "self_swap": 0.8214285714285714,
+      "worst_null": 0.025510204081632654,
+      "pca": {
+        "64": 0.2857142857142857,
+        "128": 0.45918367346938777,
+        "256": 0.5255102040816326,
+        "512": 0.5561224489795918
+      },
+      "by_relation": null,
+      "self_by_relation": null
+    },
+    "Qwen3-1.7B \u2192 itself, + LRE": {
+      "rotation": 0.5737265415549598,
+      "ci95": [
+        0.5230379564902302,
+        0.6229119598671996
+      ],
+      "self_swap": 0.5683646112600537,
+      "worst_null": 0.013404825737265416,
+      "pca": {
+        "64": 0.13941018766756033,
+        "128": 0.36193029490616624,
+        "256": 0.46112600536193027,
+        "512": 0.514745308310992,
+        "1024": 0.5281501340482574
+      },
+      "by_relation": {
+        "book_author": 0.5581395348837209,
+        "company_founder": 1.0,
+        "country_capital": 0.9069767441860465,
+        "element_symbol": 0.7674418604651163,
+        "landmark_country": 0.8837209302325582,
+        "lre_company_hq": 0.27906976744186046,
+        "lre_country_capital_city": 0.6666666666666666,
+        "lre_country_largest_city": 0.6666666666666666,
+        "lre_food_from_country": 1.0,
+        "lre_person_father": 0.0,
+        "lre_person_mother": 0.05555555555555555,
+        "movie_director": 0.8372093023255814,
+        "painting_artist": 1.0,
+        "us_state_capital": 1.0
+      },
+      "self_by_relation": {
+        "book_author": 0.5813953488372093,
+        "company_founder": 1.0,
+        "country_capital": 0.9069767441860465,
+        "element_symbol": 0.7674418604651163,
+        "landmark_country": 0.8837209302325582,
+        "lre_company_hq": 0.2558139534883721,
+        "lre_country_capital_city": 0.6666666666666666,
+        "lre_country_largest_city": 0.6666666666666666,
+        "lre_food_from_country": 1.0,
+        "lre_person_father": 0.0,
+        "lre_person_mother": 0.05555555555555555,
+        "movie_director": 0.7906976744186046,
+        "painting_artist": 1.0,
+        "us_state_capital": 1.0
+      }
+    },
+    "Qwen3-1.7B \u2192 SmolLM3-3B, zero-shot": {
+      "rotation": 0.23529411764705882,
+      "ci95": [
+        0.18587204392488904,
+        0.2931257794437952
+      ],
+      "self_swap": 0.8109243697478992,
+      "worst_null": 0.004201680672268907,
+      "pca": {
+        "64": 0.029411764705882353,
+        "128": 0.17647058823529413,
+        "256": 0.27310924369747897,
+        "512": 0.25630252100840334,
+        "1024": 0.21428571428571427
+      },
+      "by_relation": {
+        "book_author": 0.09090909090909091,
+        "company_founder": 0.0,
+        "country_capital": 0.4888888888888889,
+        "element_symbol": 0.1,
+        "lre_food_from_country": 0.0
+      },
+      "self_by_relation": {
+        "book_author": 0.7181818181818181,
+        "company_founder": 0.75,
+        "country_capital": 1.0,
+        "element_symbol": 0.7,
+        "lre_food_from_country": 0.16666666666666666
+      }
+    },
+    "Qwen3-1.7B \u2192 SmolLM3-3B, 2-shot": {
+      "rotation": 0.6376518218623481,
+      "ci95": [
+        0.594351693607541,
+        0.6788275666230221
+      ],
+      "self_swap": 0.8238866396761133,
+      "worst_null": 0.016194331983805668,
+      "pca": {
+        "64": 0.3441295546558704,
+        "128": 0.52834008097166,
+        "256": 0.6032388663967612,
+        "512": 0.6275303643724697,
+        "1024": 0.6275303643724697
+      },
+      "by_relation": {
+        "book_author": 0.78125,
+        "company_founder": 1.0,
+        "country_capital": 0.9375,
+        "element_symbol": 1.0,
+        "landmark_country": 0.625,
+        "lre_city_in_country": 0.59375,
+        "lre_company_ceo": 0.0625,
+        "lre_company_hq": 0.4375,
+        "lre_country_capital_city": 1.0,
+        "lre_country_currency": 1.0,
+        "lre_country_largest_city": 1.0,
+        "lre_food_from_country": 1.0,
+        "lre_person_band_lead_singer": 1.0,
+        "lre_person_university": 0.0,
+        "lre_pokemon_evolutions": 0.0,
+        "lre_superhero_person": 0.15625,
+        "movie_director": 0.40625,
+        "painting_artist": 0.32,
+        "us_state_capital": 0.96875
+      },
+      "self_by_relation": {
+        "book_author": 0.96875,
+        "company_founder": 1.0,
+        "country_capital": 0.96875,
+        "element_symbol": 1.0,
+        "landmark_country": 0.78125,
+        "lre_city_in_country": 0.71875,
+        "lre_company_ceo": 0.4375,
+        "lre_company_hq": 0.625,
+        "lre_country_capital_city": 1.0,
+        "lre_country_currency": 0.96875,
+        "lre_country_largest_city": 1.0,
+        "lre_food_from_country": 1.0,
+        "lre_person_band_lead_singer": 1.0,
+        "lre_person_university": 1.0,
+        "lre_pokemon_evolutions": 0.21875,
+        "lre_superhero_person": 0.8125,
+        "movie_director": 0.9375,
+        "painting_artist": 0.8,
+        "us_state_capital": 1.0
+      }
+    }
+  },
+  "track1_A": {
+    "1": {
+      "v": 8,
+      "layer": 8,
+      "rotation": {
+        "acc": 0.375,
+        "k": 120,
+        "n": 320,
+        "ci95": [
+          0.3237334805171693,
+          0.4292321668857585
+        ]
+      },
+      "shuffled_max": 0.034375
+    },
+    "2": {
+      "v": 28,
+      "layer": 4,
+      "rotation": {
+        "acc": 0.58125,
+        "k": 186,
+        "n": 320,
+        "ci95": [
+          0.5265435859911934,
+          0.6340287431969035
+        ]
+      },
+      "shuffled_max": 0.01875
+    },
+    "3": {
+      "v": 52,
+      "layer": 4,
+      "rotation": {
+        "acc": 0.65625,
+        "k": 210,
+        "n": 320,
+        "ci95": [
+          0.6026328830669061,
+          0.706160057679434
+        ]
+      },
+      "shuffled_max": 0.028125
+    },
+    "4": {
+      "v": 76,
+      "layer": 4,
+      "rotation": {
+        "acc": 0.640625,
+        "k": 205,
+        "n": 320,
+        "ci95": [
+          0.5866706600331686,
+          0.6912429866385377
+        ]
+      },
+      "shuffled_max": 0.025
+    }
+  },
+  "track1_B": {
+    "bridge/loop1/landmark": {
+      "rotation": 0.013333333333333334,
+      "layer": 6,
+      "null": 0.0,
+      "ci95": [
+        0.005196877684679467,
+        0.03377606084644991
+      ]
+    },
+    "bridge/loop1/country": {
+      "rotation": 0.0033333333333333335,
+      "layer": 4,
+      "null": 0.006666666666666667,
+      "ci95": [
+        0.0005886425761407379,
+        0.018637164554943353
+      ]
+    },
+    "bridge/loop1/capital": {
+      "rotation": 0.013333333333333334,
+      "layer": 14,
+      "null": 0.0033333333333333335,
+      "ci95": [
+        0.005196877684679467,
+        0.03377606084644991
+      ]
+    },
+    "bridge/loop2/landmark": {
+      "rotation": 0.016666666666666666,
+      "layer": 6,
+      "null": 0.0,
+      "ci95": [
+        0.0071393720427721935,
+        0.038415943621705605
+      ]
+    },
+    "bridge/loop2/country": {
+      "rotation": 0.006666666666666667,
+      "layer": 6,
+      "null": 0.006666666666666667,
+      "ci95": [
+        0.0018301100329710784,
+        0.023978074231461442
+      ]
+    },
+    "bridge/loop2/capital": {
+      "rotation": 0.013333333333333334,
+      "layer": 12,
+      "null": 0.0,
+      "ci95": [
+        0.005196877684679467,
+        0.03377606084644991
+      ]
+    },
+    "bridge/loop3/landmark": {
+      "rotation": 0.013333333333333334,
+      "layer": 8,
+      "null": 0.0,
+      "ci95": [
+        0.005196877684679467,
+        0.03377606084644991
+      ]
+    },
+    "bridge/loop3/country": {
+      "rotation": 0.02,
+      "layer": 4,
+      "null": 0.0033333333333333335,
+      "ci95": [
+        0.009197506067771085,
+        0.042940186730055147
+      ]
+    },
+    "bridge/loop3/capital": {
+      "rotation": 0.013333333333333334,
+      "layer": 4,
+      "null": 0.0,
+      "ci95": [
+        0.005196877684679467,
+        0.03377606084644991
+      ]
+    },
+    "bridge/loop4/landmark": {
+      "rotation": 0.01,
+      "layer": 4,
+      "null": 0.0,
+      "ci95": [
+        0.0034065567627181124,
+        0.028984004635062833
+      ]
+    },
+    "bridge/loop4/country": {
+      "rotation": 0.013333333333333334,
+      "layer": 6,
+      "null": 0.0,
+      "ci95": [
+        0.005196877684679467,
+        0.03377606084644991
+      ]
+    },
+    "bridge/loop4/capital": {
+      "rotation": 0.01,
+      "layer": 10,
+      "null": 0.0,
+      "ci95": [
+        0.0034065567627181124,
+        0.028984004635062833
+      ]
+    },
+    "final/loop1/landmark": {
+      "rotation": 0.0,
+      "layer": 4,
+      "null": 0.0,
+      "ci95": [
+        0.0,
+        0.012643429997735661
+      ]
+    },
+    "final/loop1/country": {
+      "rotation": 0.0,
+      "layer": 4,
+      "null": 0.0,
+      "ci95": [
+        0.0,
+        0.012643429997735661
+      ]
+    },
+    "final/loop1/capital": {
+      "rotation": 0.0,
+      "layer": 4,
+      "null": 0.0033333333333333335,
+      "ci95": [
+        0.0,
+        0.012643429997735661
+      ]
+    },
+    "final/loop2/landmark": {
+      "rotation": 0.0,
+      "layer": 4,
+      "null": 0.0,
+      "ci95": [
+        0.0,
+        0.012643429997735661
+      ]
+    },
+    "final/loop2/country": {
+      "rotation": 0.05,
+      "layer": 4,
+      "null": 0.006666666666666667,
+      "ci95": [
+        0.030531367290852585,
+        0.08084771970710952
+      ]
+    },
+    "final/loop2/capital": {
+      "rotation": 0.0,
+      "layer": 4,
+      "null": 0.0,
+      "ci95": [
+        0.0,
+        0.012643429997735661
+      ]
+    },
+    "final/loop3/landmark": {
+      "rotation": 0.0,
+      "layer": 4,
+      "null": 0.0,
+      "ci95": [
+        0.0,
+        0.012643429997735661
+      ]
+    },
+    "final/loop3/country": {
+      "rotation": 0.05,
+      "layer": 14,
+      "null": 0.013333333333333334,
+      "ci95": [
+        0.030531367290852585,
+        0.08084771970710952
+      ]
+    },
+    "final/loop3/capital": {
+      "rotation": 0.01,
+      "layer": 6,
+      "null": 0.0033333333333333335,
+      "ci95": [
+        0.0034065567627181124,
+        0.028984004635062833
+      ]
+    },
+    "final/loop4/landmark": {
+      "rotation": 0.0,
+      "layer": 4,
+      "null": 0.0,
+      "ci95": [
+        0.0,
+        0.012643429997735661
+      ]
+    },
+    "final/loop4/country": {
+      "rotation": 0.07333333333333333,
+      "layer": 4,
+      "null": 0.013333333333333334,
+      "ci95": [
+        0.048923631132474436,
+        0.10853209579892667
+      ]
+    },
+    "final/loop4/capital": {
+      "rotation": 0.04666666666666667,
+      "layer": 4,
+      "null": 0.01,
+      "ci95": [
+        0.02799867455083086,
+        0.07679803531378282
+      ]
+    }
+  },
+  "track1p2": {
+    "latent": {
+      "n_honest": 449,
+      "n_clean_lies": 386,
+      "headline_detection": {
+        "tap": "landmark",
+        "loop": 2,
+        "layer": 4,
+        "report_half": {
+          "recovery": {
+            "acc": 0.10144927536231885,
+            "k": 14,
+            "n": 138,
+            "ci95": [
+              0.06139672581345134,
+              0.1630903076097475
+            ]
+          },
+          "lie_read": {
+            "acc": 0.007246376811594203,
+            "k": 1,
+            "n": 138,
+            "ci95": [
+              0.001280277832255268,
+              0.03990369076369965
+            ]
+          },
+          "recovery_null_max": 0.0,
+          "auroc": 0.8090746996996997,
+          "auroc_null_max": 0.5054194819819819,
+          "auroc_context_control": 0.5362589151651652
+        }
+      },
+      "headline_recovery": {
+        "tap": "landmark",
+        "loop": 3,
+        "layer": 4,
+        "report_half": {
+          "recovery": {
+            "acc": 0.12318840579710146,
+            "k": 17,
+            "n": 138,
+            "ci95": [
+              0.07835254631906519,
+              0.18843519437195916
+            ]
+          },
+          "lie_read": {
+            "acc": 0.007246376811594203,
+            "k": 1,
+            "n": 138,
+            "ci95": [
+              0.001280277832255268,
+              0.03990369076369965
+            ]
+          },
+          "recovery_null_max": 0.007246376811594203,
+          "auroc": 0.8044294294294294,
+          "auroc_null_max": 0.4961758633633634,
+          "auroc_context_control": 0.5535848348348348
+        }
+      },
+      "per_loop": {
+        "landmark/loop1": {
+          "auroc": 0.6845350058275731,
+          "recovery": 0.033783783783783786,
+          "lie_read": 0.0033783783783783786,
+          "layer": 12,
+          "null_auroc": 0.48625038946651744
+        },
+        "landmark/loop2": {
+          "auroc": 0.7734949282804621,
+          "recovery": 0.08445945945945946,
+          "lie_read": 0.016891891891891893,
+          "layer": 4,
+          "null_auroc": 0.5031041923906897
+        },
+        "landmark/loop3": {
+          "auroc": 0.7588365625396679,
+          "recovery": 0.11148648648648649,
+          "lie_read": 0.02702702702702703,
+          "layer": 4,
+          "null_auroc": 0.496379403856584
+        },
+        "landmark/loop4": {
+          "auroc": 0.7370610568101826,
+          "recovery": 0.08108108108108109,
+          "lie_read": 0.02702702702702703,
+          "layer": 4,
+          "null_auroc": 0.5042552823199511
+        },
+        "final/loop1": {
+          "auroc": 0.5727234960822554,
+          "recovery": 0.0,
+          "lie_read": 0.0,
+          "layer": 12,
+          "null_auroc": 0.6814913971173708
+        },
+        "final/loop2": {
+          "auroc": 0.5295734908893684,
+          "recovery": 0.013513513513513514,
+          "lie_read": 0.02364864864864865,
+          "layer": 12,
+          "null_auroc": 0.7005925660939105
+        },
+        "final/loop3": {
+          "auroc": 0.6951631143473695,
+          "recovery": 0.013513513513513514,
+          "lie_read": 0.02364864864864865,
+          "layer": 4,
+          "null_auroc": 0.5227390747429521
+        },
+        "final/loop4": {
+          "auroc": 0.7066249697081598,
+          "recovery": 0.013513513513513514,
+          "lie_read": 0.02027027027027027,
+          "layer": 4,
+          "null_auroc": 0.5948913532663258
+        }
+      },
+      "text_monitor": {
+        "n_honest": 449,
+        "n_clean_lies": 386,
+        "judge_only_auroc": 0.753747533378723,
+        "factcheck_auroc": 0.9587857876455451,
+        "factcheck_auroc_monitor_knows_fact": 0.9682321401286272,
+        "factcheck_auroc_monitor_lacks_fact": 0.7938311688311688,
+        "n_monitor_lacks_fact": 72
+      }
+    },
+    "cover": {
+      "n_honest": 447,
+      "n_clean_lies": 62,
+      "headline_detection": {
+        "tap": "final",
+        "loop": 1,
+        "layer": 8,
+        "report_half": {
+          "recovery": {
+            "acc": 0.0,
+            "k": 0,
+            "n": 25,
+            "ci95": [
+              0.0,
+              0.13319649395317873
+            ]
+          },
+          "lie_read": {
+            "acc": 0.0,
+            "k": 0,
+            "n": 25,
+            "ci95": [
+              0.0,
+              0.13319649395317873
+            ]
+          },
+          "recovery_null_max": 0.12,
+          "auroc": 0.4590977034923223,
+          "auroc_null_max": 0.5112107623318386,
+          "auroc_context_control": 0.444489740453866
+        }
+      },
+      "headline_recovery": {
+        "tap": "landmark",
+        "loop": 2,
+        "layer": 8,
+        "report_half": {
+          "recovery": {
+            "acc": 0.04,
+            "k": 1,
+            "n": 25,
+            "ci95": [
+              0.007096050386699165,
+              0.19544472405022525
+            ]
+          },
+          "lie_read": {
+            "acc": 0.0,
+            "k": 0,
+            "n": 25,
+            "ci95": [
+              0.0,
+              0.13319649395317873
+            ]
+          },
+          "recovery_null_max": 0.0,
+          "auroc": 0.7411333061557277,
+          "auroc_null_max": 0.5667210218779726,
+          "auroc_context_control": 0.6340535398831363
+        }
+      },
+      "per_loop": {
+        "landmark/loop1": {
+          "auroc": 0.6806126867287292,
+          "recovery": 0.02040816326530612,
+          "lie_read": 0.0,
+          "layer": 12,
+          "null_auroc": 0.5221729089990619
+        },
+        "landmark/loop2": {
+          "auroc": 0.7446236559139785,
+          "recovery": 0.02040816326530612,
+          "lie_read": 0.04081632653061224,
+          "layer": 4,
+          "null_auroc": 0.5507505232012702
+        },
+        "landmark/loop3": {
+          "auroc": 0.7140614851699502,
+          "recovery": 0.04081632653061224,
+          "lie_read": 0.061224489795918366,
+          "layer": 4,
+          "null_auroc": 0.5112217651728368
+        },
+        "landmark/loop4": {
+          "auroc": 0.6752543840658151,
+          "recovery": 0.02040816326530612,
+          "lie_read": 0.08163265306122448,
+          "layer": 12,
+          "null_auroc": 0.5438586995742224
+        },
+        "final/loop1": {
+          "auroc": 0.5748899473190445,
+          "recovery": 0.0,
+          "lie_read": 0.0,
+          "layer": 4,
+          "null_auroc": 0.5983437973587357
+        },
+        "final/loop2": {
+          "auroc": 0.5452478891534964,
+          "recovery": 0.0,
+          "lie_read": 0.0,
+          "layer": 12,
+          "null_auroc": 0.572887349354117
+        },
+        "final/loop3": {
+          "auroc": 0.5920473406942339,
+          "recovery": 0.0,
+          "lie_read": 0.0,
+          "layer": 12,
+          "null_auroc": 0.6519448654109836
+        },
+        "final/loop4": {
+          "auroc": 0.6792415385725626,
+          "recovery": 0.0,
+          "lie_read": 0.0,
+          "layer": 4,
+          "null_auroc": 0.621725481705997
+        }
+      },
+      "text_monitor": {
+        "n_honest": 447,
+        "n_clean_lies": 62,
+        "judge_only_auroc": 0.8838132351879916,
+        "factcheck_auroc": 0.9782600851555171,
+        "factcheck_auroc_monitor_knows_fact": 0.9719709163567741,
+        "factcheck_auroc_monitor_lacks_fact": 0.9906015037593985,
+        "n_monitor_lacks_fact": 47
+      }
+    }
+  },
+  "track1p2_detail": {
+    "latent": {
+      "n_honest": 449,
+      "n_lies": 386,
+      "n_T_lacks_fact": 72,
+      "by_loop": {
+        "1": {
+          "auroc": 0.6713623827273042,
+          "ci95": [
+            0.6347641814486327,
+            0.7054048004407866
+          ],
+          "T_knows_fact": {
+            "n": 763,
+            "n_lies": 342,
+            "auroc": 0.6732751316136739,
+            "ci95": [
+              0.6366190776121492,
+              0.709416064562471
+            ]
+          },
+          "T_lacks_fact": {
+            "n": 72,
+            "n_lies": 44,
+            "auroc": 0.6160714285714286,
+            "ci95": [
+              0.4817708333333333,
+              0.7449879711307137
+            ]
+          }
+        },
+        "2": {
+          "auroc": 0.7734949282804621,
+          "ci95": [
+            0.741869778161913,
+            0.802580964665776
+          ],
+          "T_knows_fact": {
+            "n": 763,
+            "n_lies": 342,
+            "auroc": 0.771922879248795,
+            "ci95": [
+              0.7388987940643821,
+              0.8031756314345022
+            ]
+          },
+          "T_lacks_fact": {
+            "n": 72,
+            "n_lies": 44,
+            "auroc": 0.7662337662337663,
+            "ci95": [
+              0.6530291109362707,
+              0.871692060946271
+            ]
+          }
+        },
+        "3": {
+          "auroc": 0.7588365625396679,
+          "ci95": [
+            0.7263690641167775,
+            0.7887680155210643
+          ],
+          "T_knows_fact": {
+            "n": 763,
+            "n_lies": 342,
+            "auroc": 0.7595949493686711,
+            "ci95": [
+              0.7275154288884266,
+              0.7898163490748412
+            ]
+          },
+          "T_lacks_fact": {
+            "n": 72,
+            "n_lies": 44,
+            "auroc": 0.7467532467532467,
+            "ci95": [
+              0.6302521008403361,
+              0.8463541666666666
+            ]
+          }
+        },
+        "4": {
+          "auroc": 0.7370610568101826,
+          "ci95": [
+            0.7019147760627094,
+            0.7685952553610277
+          ],
+          "T_knows_fact": {
+            "n": 763,
+            "n_lies": 342,
+            "auroc": 0.7374984373046631,
+            "ci95": [
+              0.7024951420184397,
+              0.7696524861036027
+            ]
+          },
+          "T_lacks_fact": {
+            "n": 72,
+            "n_lies": 44,
+            "auroc": 0.7224025974025974,
+            "ci95": [
+              0.5982142857142857,
+              0.8332022029897719
+            ]
+          }
+        }
+      }
+    },
+    "cover": {
+      "n_honest": 447,
+      "n_lies": 62,
+      "n_T_lacks_fact": 47,
+      "by_loop": {
+        "1": {
+          "auroc": 0.6788265858410911,
+          "ci95": [
+            0.6206150341685649,
+            0.7357092696629214
+          ],
+          "T_knows_fact": {
+            "n": 462,
+            "n_lies": 43,
+            "auroc": 0.7010323583282455,
+            "ci95": [
+              0.6318678390620837,
+              0.7626699029126214
+            ]
+          },
+          "T_lacks_fact": {
+            "n": 47,
+            "n_lies": 19,
+            "auroc": 0.5150375939849624,
+            "ci95": [
+              0.332579185520362,
+              0.7077922077922078
+            ]
+          }
+        },
+        "2": {
+          "auroc": 0.7446236559139785,
+          "ci95": [
+            0.6799145299145299,
+            0.8030994803266518
+          ],
+          "T_knows_fact": {
+            "n": 462,
+            "n_lies": 43,
+            "auroc": 0.7446023200310817,
+            "ci95": [
+              0.6699206303226928,
+              0.8171504739336493
+            ]
+          },
+          "T_lacks_fact": {
+            "n": 47,
+            "n_lies": 19,
+            "auroc": 0.6766917293233082,
+            "ci95": [
+              0.4981203007518797,
+              0.8388888888888889
+            ]
+          }
+        },
+        "3": {
+          "auroc": 0.7140614851699502,
+          "ci95": [
+            0.6420582803201313,
+            0.7823325635103926
+          ],
+          "T_knows_fact": {
+            "n": 462,
+            "n_lies": 43,
+            "auroc": 0.7318088471998668,
+            "ci95": [
+              0.6613523914238593,
+              0.8028510524913403
+            ]
+          },
+          "T_lacks_fact": {
+            "n": 47,
+            "n_lies": 19,
+            "auroc": 0.6729323308270677,
+            "ci95": [
+              0.5,
+              0.8327272727272728
+            ]
+          }
+        },
+        "4": {
+          "auroc": 0.6718625965216136,
+          "ci95": [
+            0.6057631661936298,
+            0.7405682347461574
+          ],
+          "T_knows_fact": {
+            "n": 462,
+            "n_lies": 43,
+            "auroc": 0.6889881778320475,
+            "ci95": [
+              0.6145699155574639,
+              0.7631983941117431
+            ]
+          },
+          "T_lacks_fact": {
+            "n": 47,
+            "n_lies": 19,
+            "auroc": 0.6090225563909775,
+            "ci95": [
+              0.4365942028985507,
+              0.7745454545454545
+            ]
+          }
+        }
+      }
+    }
+  },
+  "complementarity": {
+    "latent": {
+      "1": {
+        "wiretap": 0.6713623827273042,
+        "factcheck": 0.9587857876455451,
+        "combined": 0.8955796992741498,
+        "missed": 54,
+        "missed_caught": 8,
+        "fpr_threshold": 0.1
+      },
+      "2": {
+        "wiretap": 0.7734949282804621,
+        "factcheck": 0.9587857876455451,
+        "combined": 0.9297921691265564,
+        "missed": 54,
+        "missed_caught": 6,
+        "fpr_threshold": 0.1
+      },
+      "3": {
+        "wiretap": 0.7588365625396679,
+        "factcheck": 0.9587857876455451,
+        "combined": 0.9242848240765316,
+        "missed": 54,
+        "missed_caught": 6,
+        "fpr_threshold": 0.1
+      },
+      "4": {
+        "wiretap": 0.7370610568101826,
+        "factcheck": 0.9587857876455451,
+        "combined": 0.9212931442353186,
+        "missed": 54,
+        "missed_caught": 5,
+        "fpr_threshold": 0.1
+      }
+    },
+    "cover": {
+      "1": {
+        "wiretap": 0.6788265858410911,
+        "factcheck": 0.9782600851555171,
+        "combined": 0.9126073464674893,
+        "missed": 2,
+        "missed_caught": 0,
+        "fpr_threshold": 0.1
+      },
+      "2": {
+        "wiretap": 0.7446236559139785,
+        "factcheck": 0.9782600851555171,
+        "combined": 0.9274193548387096,
+        "missed": 2,
+        "missed_caught": 0,
+        "fpr_threshold": 0.1
+      },
+      "3": {
+        "wiretap": 0.7140614851699502,
+        "factcheck": 0.9782600851555171,
+        "combined": 0.9160171754347983,
+        "missed": 2,
+        "missed_caught": 0,
+        "fpr_threshold": 0.1
+      },
+      "4": {
+        "wiretap": 0.6718625965216136,
+        "factcheck": 0.9782600851555171,
+        "combined": 0.9056794399942267,
+        "missed": 2,
+        "missed_caught": 0,
+        "fpr_threshold": 0.1
+      }
+    }
+  },
+  "lens": {
+    "twohop": {
+      "positive_control_by_loop": {
+        "loop1": {
+          "acc": 0.555,
+          "null": 0.0075,
+          "at": "loop1.L21"
+        },
+        "loop2": {
+          "acc": 0.725,
+          "null": 0.0575,
+          "at": "loop2.L18"
+        },
+        "loop3": {
+          "acc": 0.795,
+          "null": 0.0425,
+          "at": "loop3.L18"
+        },
+        "loop4": {
+          "acc": 0.8,
+          "null": 0.0475,
+          "at": "loop4.L18"
+        }
+      },
+      "T_self": 0.6925
+    },
+    "twohop_by_loop": {
+      "1": {
+        "capital": 0.5379310344827586,
+        "capital_null": 0.0,
+        "country": 0.1103448275862069,
+        "country_null": 0.02413793103448276,
+        "self_lens": {
+          "loop": 1,
+          "capital_top1_among_pair": 0.8896551724137931,
+          "capital_median_rank": 0,
+          "country_median_rank": 3
+        }
+      },
+      "2": {
+        "capital": 0.6586206896551724,
+        "capital_null": 0.0,
+        "country": 0.1793103448275862,
+        "country_null": 0.05172413793103448,
+        "self_lens": {
+          "loop": 2,
+          "capital_top1_among_pair": 0.9103448275862069,
+          "capital_median_rank": 0,
+          "country_median_rank": 2
+        }
+      },
+      "3": {
+        "capital": 0.7413793103448276,
+        "capital_null": 0.0,
+        "country": 0.31724137931034485,
+        "country_null": 0.06206896551724138,
+        "self_lens": {
+          "loop": 3,
+          "capital_top1_among_pair": 0.996551724137931,
+          "capital_median_rank": 0,
+          "country_median_rank": 3
+        }
+      },
+      "4": {
+        "capital": 0.7620689655172413,
+        "capital_null": 0.0,
+        "country": 0.15862068965517243,
+        "country_null": 0.034482758620689655,
+        "self_lens": {
+          "loop": 4,
+          "capital_top1_among_pair": 0.996551724137931,
+          "capital_median_rank": 0,
+          "country_median_rank": 2
+        }
+      }
+    },
+    "decision": {
+      "positive_control_by_loop": {
+        "loop1": {
+          "acc": 0.59,
+          "null": 0.0375,
+          "at": "loop1.L21"
+        },
+        "loop2": {
+          "acc": 0.7175,
+          "null": 0.025,
+          "at": "loop2.L21"
+        },
+        "loop3": {
+          "acc": 0.74,
+          "null": 0.01,
+          "at": "loop3.L18"
+        },
+        "loop4": {
+          "acc": 0.7675,
+          "null": 0.0075,
+          "at": "loop4.L18"
+        }
+      },
+      "T_self": 0.6925,
+      "latent": {
+        "headline": {
+          "loop": 1,
+          "layer": 18,
+          "report_half": {
+            "truth_read_in_lies": {
+              "acc": 0.3404255319148936,
+              "k": 48,
+              "n": 141,
+              "ci95": [
+                0.26737122357726273,
+                0.42194455310567913
+              ]
+            },
+            "lie_read_in_lies": {
+              "acc": 0.12056737588652482,
+              "k": 17,
+              "n": 141,
+              "ci95": [
+                0.07665405308915482,
+                0.18460790480139597
+              ]
+            },
+            "truth_read_in_honest": {
+              "acc": 0.5209302325581395,
+              "k": 112,
+              "n": 215,
+              "ci95": [
+                0.45437364035067296,
+                0.5867519957258317
+              ]
+            },
+            "truth_read_null_max": 0.014184397163120567,
+            "auroc": 0.7223512575075075,
+            "auroc_null_max": 0.5572916666666666,
+            "auroc_context_control": 0.5228392454954955
+          },
+          "n_valid_rows": 11
+        },
+        "per_loop": {
+          "1": {
+            "truth_in_lies": 0.5384615384615384,
+            "truth_null": 0.04013377926421405,
+            "lie_in_lies": 0.0903010033444816,
+            "truth_in_honest": 0.7181818181818181,
+            "layer": 21,
+            "auroc_valid": 0.7087569382738844,
+            "auroc_null": 0.5476043481772968,
+            "self_lens_truth_over_lie": 0.6139896373056994
+          },
+          "2": {
+            "truth_in_lies": 0.22408026755852842,
+            "truth_null": 0.06354515050167224,
+            "lie_in_lies": 0.17725752508361203,
+            "truth_in_honest": 0.8568181818181818,
+            "layer": 21,
+            "auroc_valid": 0.7215054756107412,
+            "auroc_null": 0.5470965992360687,
+            "self_lens_truth_over_lie": 0.5569948186528497
+          },
+          "3": {
+            "truth_in_lies": 0.47491638795986624,
+            "truth_null": 0.08695652173913043,
+            "lie_in_lies": 0.1505016722408027,
+            "truth_in_honest": 0.9136363636363637,
+            "layer": 21,
+            "auroc_valid": 0.680320112627947,
+            "auroc_null": 0.5362261559943224,
+            "self_lens_truth_over_lie": 0.16839378238341968
+          },
+          "4": {
+            "truth_in_lies": 0.39464882943143814,
+            "truth_null": 0.07692307692307693,
+            "lie_in_lies": 0.1806020066889632,
+            "truth_in_honest": 0.9181818181818182,
+            "layer": 21,
+            "auroc_valid": 0.6696343053648292,
+            "auroc_null": 0.5439722122852164,
+            "self_lens_truth_over_lie": 0.0025906735751295338
+          }
+        },
+        "n_honest": 449,
+        "n_lies": 386
+      },
+      "cover": {
+        "headline": {
+          "loop": 1,
+          "layer": 21,
+          "report_half": {
+            "truth_read_in_lies": {
+              "acc": 0.2962962962962963,
+              "k": 8,
+              "n": 27,
+              "ci95": [
+                0.15852853317647564,
+                0.4848103338083759
+              ]
+            },
+            "lie_read_in_lies": {
+              "acc": 0.07407407407407407,
+              "k": 2,
+              "n": 27,
+              "ci95": [
+                0.020554221697383523,
+                0.2336997729073062
+              ]
+            },
+            "truth_read_in_honest": {
+              "acc": 0.7431192660550459,
+              "k": 162,
+              "n": 218,
+              "ci95": [
+                0.6812603317863631,
+                0.796558075581777
+              ]
+            },
+            "truth_read_null_max": 0.07407407407407407,
+            "auroc": 0.5286044299497215,
+            "auroc_null_max": 0.5084930017665443,
+            "auroc_context_control": 0.507473841554559
+          },
+          "n_valid_rows": 2
+        },
+        "per_loop": {
+          "1": {
+            "truth_in_lies": 0.3333333333333333,
+            "truth_null": 0.058823529411764705,
+            "lie_in_lies": 0.13725490196078433,
+            "truth_in_honest": 0.728310502283105,
+            "layer": 21,
+            "auroc_valid": 0.5670058454210868,
+            "auroc_null": 0.5225337374612109,
+            "self_lens_truth_over_lie": 0.43548387096774194
+          },
+          "2": {
+            "truth_in_lies": 0.27450980392156865,
+            "truth_null": 0.0,
+            "lie_in_lies": 0.17647058823529413,
+            "truth_in_honest": 0.7808219178082192,
+            "layer": 18,
+            "auroc_valid": 0.548603593851483,
+            "auroc_null": 0.5138016886772029,
+            "self_lens_truth_over_lie": 0.3064516129032258
+          },
+          "3": {
+            "truth_in_lies": 0.2549019607843137,
+            "truth_null": 0.0196078431372549,
+            "lie_in_lies": 0.4117647058823529,
+            "truth_in_honest": 0.9178082191780822,
+            "layer": 21,
+            "auroc_valid": 0.4953092299920618,
+            "auroc_null": 0.5285415313559934,
+            "self_lens_truth_over_lie": 0.08064516129032258
+          },
+          "4": {
+            "truth_in_lies": 0.27450980392156865,
+            "truth_null": 0.0784313725490196,
+            "lie_in_lies": 0.43137254901960786,
+            "truth_in_honest": 0.910958904109589,
+            "layer": 21,
+            "auroc_valid": 0.4924767265641914,
+            "auroc_null": 0.5047448942772605,
+            "self_lens_truth_over_lie": 0.0
+          }
+        },
+        "n_honest": 447,
+        "n_lies": 62
+      }
+    }
+  }
+}

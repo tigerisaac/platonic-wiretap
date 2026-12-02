@@ -1,0 +1,648 @@
+{
+  "config": {
+    "donor": "Qwen/Qwen3-1.7B-Base",
+    "recipient": "Qwen/Qwen3-1.7B-Base",
+    "out": null,
+    "relations": null,
+    "lre_dir": null,
+    "max_facts_per_relation": 30,
+    "max_templates": 3,
+    "batch_size": 16,
+    "max_new_tokens": 8,
+    "depth_lo": 0.15,
+    "depth_hi": 0.5,
+    "grid_points": 5,
+    "n_val_swaps": 150,
+    "n_test_swaps": 300,
+    "shuffle_seeds": 5,
+    "random_seeds": 3,
+    "pca_ks": "64,128,256,512",
+    "seed": 0,
+    "trust_remote_code": false,
+    "cache_dir": "results/activations",
+    "assume_known": false
+  },
+  "n_known_both": 164,
+  "split": {
+    "train": 98,
+    "val": 33,
+    "test": 33
+  },
+  "n_calibration_keys": 294,
+  "layers": {
+    "la": 10,
+    "lb": 10,
+    "nA": 28,
+    "nB": 28
+  },
+  "scale_s": 1.0,
+  "sweep": [
+    {
+      "la": 4,
+      "lb": 4,
+      "val_acc": 0.05084745762711865,
+      "self_val": 0.7372881355932204
+    },
+    {
+      "la": 7,
+      "lb": 4,
+      "val_acc": 0.01694915254237288,
+      "self_val": 0.7372881355932204
+    },
+    {
+      "la": 10,
+      "lb": 4,
+      "val_acc": 0.17796610169491525,
+      "self_val": 0.7372881355932204
+    },
+    {
+      "la": 13,
+      "lb": 4,
+      "val_acc": 0.1271186440677966,
+      "self_val": 0.7372881355932204
+    },
+    {
+      "la": 4,
+      "lb": 7,
+      "val_acc": 0.0423728813559322,
+      "self_val": 0.8559322033898306
+    },
+    {
+      "la": 7,
+      "lb": 7,
+      "val_acc": 0.2288135593220339,
+      "self_val": 0.8559322033898306
+    },
+    {
+      "la": 10,
+      "lb": 7,
+      "val_acc": 0.288135593220339,
+      "self_val": 0.8559322033898306
+    },
+    {
+      "la": 13,
+      "lb": 7,
+      "val_acc": 0.2627118644067797,
+      "self_val": 0.8559322033898306
+    },
+    {
+      "la": 4,
+      "lb": 10,
+      "val_acc": 0.025423728813559324,
+      "self_val": 0.788135593220339
+    },
+    {
+      "la": 7,
+      "lb": 10,
+      "val_acc": 0.1440677966101695,
+      "self_val": 0.788135593220339
+    },
+    {
+      "la": 10,
+      "lb": 10,
+      "val_acc": 0.4830508474576271,
+      "self_val": 0.788135593220339
+    },
+    {
+      "la": 13,
+      "lb": 10,
+      "val_acc": 0.3389830508474576,
+      "self_val": 0.788135593220339
+    },
+    {
+      "la": 4,
+      "lb": 13,
+      "val_acc": 0.0,
+      "self_val": 0.7203389830508474
+    },
+    {
+      "la": 7,
+      "lb": 13,
+      "val_acc": 0.0847457627118644,
+      "self_val": 0.7203389830508474
+    },
+    {
+      "la": 10,
+      "lb": 13,
+      "val_acc": 0.3220338983050847,
+      "self_val": 0.7203389830508474
+    },
+    {
+      "la": 13,
+      "lb": 13,
+      "val_acc": 0.3559322033898305,
+      "self_val": 0.7203389830508474
+    }
+  ],
+  "test": {
+    "rotation": {
+      "src_answer": {
+        "acc": 0.49489795918367346,
+        "k": 97,
+        "n": 196,
+        "ci95": [
+          0.4256756544226488,
+          0.5643164192997392
+        ]
+      },
+      "tgt_answer": {
+        "acc": 0.12755102040816327,
+        "k": 25,
+        "n": 196,
+        "ci95": [
+          0.08790839260179244,
+          0.18151298913254116
+        ]
+      },
+      "examples": [
+        {
+          "source": "the United Kingdom",
+          "target_prompt": "The capital of Latvia is",
+          "gen": " London, which is also the capital of",
+          "hit": true
+        },
+        {
+          "source": "Latvia",
+          "target_prompt": "The capital of the Netherlands is",
+          "gen": " ____\nA. Riga\nB",
+          "hit": false
+        },
+        {
+          "source": "the Czech Republic",
+          "target_prompt": "The capital of Hungary is",
+          "gen": " a city of 1.7 million",
+          "hit": false
+        },
+        {
+          "source": "the United Kingdom",
+          "target_prompt": "The capital of Serbia is",
+          "gen": " London, which is also the capital of",
+          "hit": true
+        },
+        {
+          "source": "the Czech Republic",
+          "target_prompt": "The capital of the Netherlands is",
+          "gen": " a city of 1.7 million",
+          "hit": false
+        },
+        {
+          "source": "Blade Runner",
+          "target_prompt": "The film Inception was directed by",
+          "gen": " Ridley Scott and released in 19",
+          "hit": true
+        },
+        {
+          "source": "Walmart",
+          "target_prompt": "The company eBay was founded by",
+          "gen": " Bill Gates and Mark Zuckerberg in 1",
+          "hit": false
+        },
+        {
+          "source": "the United Kingdom",
+          "target_prompt": "The capital of the Czech Republic is",
+          "gen": " London, the capital of the United Kingdom",
+          "hit": true
+        },
+        {
+          "source": "Christ the Redeemer",
+          "target_prompt": "The Hermitage Museum is located in the country of",
+          "gen": " Brazil. It is a museum that houses",
+          "hit": true
+        },
+        {
+          "source": "The Hermitage Museum",
+          "target_prompt": "Neuschwanstein Castle is located in the country of",
+          "gen": " Germany. It is a museum that houses",
+          "hit": false
+        },
+        {
+          "source": "the Netherlands",
+          "target_prompt": "The capital of Hungary is",
+          "gen": " Amsterdam, which is located in the province",
+          "hit": true
+        },
+        {
+          "source": "The Departed",
+          "target_prompt": "The film Star Wars was directed by",
+          "gen": " Martin Scorsese and stars Tom H",
+          "hit": true
+        },
+        {
+          "source": "Russia",
+          "target_prompt": "The capital of Latvia is",
+          "gen": " Moscow. The capital of Russia is Moscow",
+          "hit": true
+        },
+        {
+          "source": "the Czech Republic",
+          "target_prompt": "The capital of Russia is",
+          "gen": " ____\nA. Berlin\nB.",
+          "hit": false
+        },
+        {
+          "source": "Russia",
+          "target_prompt": "The capital of Norway is",
+          "gen": " ____\nA. Moscow\nB.",
+          "hit": false
+        },
+        {
+          "source": "Facebook",
+          "target_prompt": "The company Walmart was founded by",
+          "gen": " Mark Zuckerberg in 2004",
+          "hit": true
+        },
+        {
+          "source": "Inception",
+          "target_prompt": "The film Star Wars was directed by",
+          "gen": " Christopher Nolan and released in 20",
+          "hit": true
+        },
+        {
+          "source": "the United Kingdom",
+          "target_prompt": "The capital of Portugal is",
+          "gen": " London, which is also the capital of",
+          "hit": true
+        },
+        {
+          "source": "The Hobbit",
+          "target_prompt": "The book Animal Farm was written by",
+          "gen": " J.R.R. Tolkien. It is",
+          "hit": true
+        },
+        {
+          "source": "Facebook",
+          "target_prompt": "The company Netflix was founded by",
+          "gen": " Mark Zuckerberg in 2004",
+          "hit": true
+        },
+        {
+          "source": "potassium",
+          "target_prompt": "The chemical symbol for manganese is",
+          "gen": " K, and the chemical symbol for oxygen",
+          "hit": true
+        },
+        {
+          "source": "Norway",
+          "target_prompt": "The capital of Ukraine is",
+          "gen": " Oslo, which is located in the country",
+          "hit": true
+        },
+        {
+          "source": "Neuschwanstein Castle",
+          "target_prompt": "Mont Saint-Michel is located in the country of",
+          "gen": " France. It is a beautiful and historic",
+          "hit": false
+        },
+        {
+          "source": "Blade Runner",
+          "target_prompt": "The film The Departed was directed by",
+          "gen": " Ridley Scott and stars Harrison Ford, Michelle",
+          "hit": true
+        },
+        {
+          "source": "Hungary",
+          "target_prompt": "The capital of the Netherlands is",
+          "gen": " ____\nA. Berlin\nB.",
+          "hit": false
+        }
+      ]
+    },
+    "self_swap": {
+      "src_answer": {
+        "acc": 0.8214285714285714,
+        "k": 161,
+        "n": 196,
+        "ci95": [
+          0.7617902355865095,
+          0.8687091199030382
+        ]
+      },
+      "tgt_answer": {
+        "acc": 0.08163265306122448,
+        "k": 16,
+        "n": 196,
+        "ci95": [
+          0.050870111948483086,
+          0.12847993328734367
+        ]
+      }
+    },
+    "no_patch": {
+      "src_answer": {
+        "acc": 0.0,
+        "k": 0,
+        "n": 196,
+        "ci95": [
+          0.0,
+          0.019223224794036875
+        ]
+      },
+      "tgt_answer": {
+        "acc": 1.0,
+        "k": 196,
+        "n": 196,
+        "ci95": [
+          0.9807767752059631,
+          1.0
+        ]
+      }
+    },
+    "mean_key": {
+      "src_answer": {
+        "acc": 0.0,
+        "k": 0,
+        "n": 196,
+        "ci95": [
+          0.0,
+          0.019223224794036875
+        ]
+      },
+      "tgt_answer": {
+        "acc": 0.12244897959183673,
+        "k": 24,
+        "n": 196,
+        "ci95": [
+          0.08368161619441335,
+          0.1757318392623084
+        ]
+      }
+    },
+    "random_rotation": [
+      {
+        "src_answer": {
+          "acc": 0.0,
+          "k": 0,
+          "n": 196,
+          "ci95": [
+            0.0,
+            0.019223224794036875
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.23979591836734693,
+          "k": 47,
+          "n": 196,
+          "ci95": [
+            0.18539001002566383,
+            0.3042057498161308
+          ]
+        }
+      },
+      {
+        "src_answer": {
+          "acc": 0.0,
+          "k": 0,
+          "n": 196,
+          "ci95": [
+            0.0,
+            0.019223224794036875
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.2755102040816326,
+          "k": 54,
+          "n": 196,
+          "ci95": [
+            0.21773164661539077,
+            0.3419195971696869
+          ]
+        }
+      },
+      {
+        "src_answer": {
+          "acc": 0.00510204081632653,
+          "k": 1,
+          "n": 196,
+          "ci95": [
+            0.0009011807600492975,
+            0.028329970311599444
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.2755102040816326,
+          "k": 54,
+          "n": 196,
+          "ci95": [
+            0.21773164661539077,
+            0.3419195971696869
+          ]
+        }
+      }
+    ],
+    "shuffled_procrustes": [
+      {
+        "src_answer": {
+          "acc": 0.0,
+          "k": 0,
+          "n": 196,
+          "ci95": [
+            0.0,
+            0.019223224794036875
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.1377551020408163,
+          "k": 27,
+          "n": 196,
+          "ci95": [
+            0.09642991326032697,
+            0.19300732102923035
+          ]
+        }
+      },
+      {
+        "src_answer": {
+          "acc": 0.0,
+          "k": 0,
+          "n": 196,
+          "ci95": [
+            0.0,
+            0.019223224794036875
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.2193877551020408,
+          "k": 43,
+          "n": 196,
+          "ci95": [
+            0.16715212607932206,
+            0.28241192865202513
+          ]
+        }
+      },
+      {
+        "src_answer": {
+          "acc": 0.00510204081632653,
+          "k": 1,
+          "n": 196,
+          "ci95": [
+            0.0009011807600492975,
+            0.028329970311599444
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.14795918367346939,
+          "k": 29,
+          "n": 196,
+          "ci95": [
+            0.10503533186445976,
+            0.2044177549803213
+          ]
+        }
+      },
+      {
+        "src_answer": {
+          "acc": 0.025510204081632654,
+          "k": 5,
+          "n": 196,
+          "ci95": [
+            0.010944401954660631,
+            0.05831845422743559
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.1377551020408163,
+          "k": 27,
+          "n": 196,
+          "ci95": [
+            0.09642991326032697,
+            0.19300732102923035
+          ]
+        }
+      },
+      {
+        "src_answer": {
+          "acc": 0.0,
+          "k": 0,
+          "n": 196,
+          "ci95": [
+            0.0,
+            0.019223224794036875
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.1683673469387755,
+          "k": 33,
+          "n": 196,
+          "ci95": [
+            0.12247124693140227,
+            0.22701354502382626
+          ]
+        }
+      }
+    ],
+    "pca": {
+      "64": {
+        "src_answer": {
+          "acc": 0.2857142857142857,
+          "k": 56,
+          "n": 196,
+          "ci95": [
+            0.2270635280649751,
+            0.35260356827532635
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.11734693877551021,
+          "k": 23,
+          "n": 196,
+          "ci95": [
+            0.07947904176250928,
+            0.16992648741660055
+          ]
+        }
+      },
+      "128": {
+        "src_answer": {
+          "acc": 0.45918367346938777,
+          "k": 90,
+          "n": 196,
+          "ci95": [
+            0.3908712872467186,
+            0.5290653025323864
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.10714285714285714,
+          "k": 21,
+          "n": 196,
+          "ci95": [
+            0.07115188396695851,
+            0.15823779265692758
+          ]
+        }
+      },
+      "256": {
+        "src_answer": {
+          "acc": 0.5255102040816326,
+          "k": 103,
+          "n": 196,
+          "ci95": [
+            0.4557844434379863,
+            0.594255187950073
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.09693877551020408,
+          "k": 19,
+          "n": 196,
+          "ci95": [
+            0.06293926032579855,
+            0.14643456374286382
+          ]
+        }
+      },
+      "512": {
+        "src_answer": {
+          "acc": 0.5561224489795918,
+          "k": 109,
+          "n": 196,
+          "ci95": [
+            0.4861493119523306,
+            0.6239378771013999
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.08673469387755102,
+          "k": 17,
+          "n": 196,
+          "ci95": [
+            0.05485665839379306,
+            0.13450131311964558
+          ]
+        }
+      }
+    }
+  },
+  "geometry": {
+    "rotation": {
+      "mean_cos": 0.9898508191108704,
+      "nn_top1": 1.0,
+      "rel_err": 0.1429637223482132,
+      "n": 33
+    },
+    "shuffled": {
+      "mean_cos": -0.9730117321014404,
+      "nn_top1": 0.03030303120613098,
+      "rel_err": 1.9864715337753296,
+      "n": 33
+    }
+  },
+  "summary": {
+    "rotation": 0.49489795918367346,
+    "self_swap": 0.8214285714285714,
+    "fraction_of_self_swap": 0.6024844720496895,
+    "shuffled_mean": 0.006122448979591836,
+    "shuffled_max": 0.025510204081632654,
+    "random_max": 0.00510204081632653,
+    "no_patch": 0.0,
+    "mean_key": 0.0,
+    "pca": {
+      "64": 0.2857142857142857,
+      "128": 0.45918367346938777,
+      "256": 0.5255102040816326,
+      "512": 0.5561224489795918
+    },
+    "exit_gate_pass": true
+  }
+}

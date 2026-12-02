@@ -1,0 +1,1117 @@
+{
+  "config": {
+    "donor": "Qwen/Qwen3-1.7B-Base",
+    "recipient": "HuggingFaceTB/SmolLM3-3B-Base",
+    "out": null,
+    "relations": null,
+    "lre_dir": "data/lre",
+    "calibration_only": "lre_person_father,lre_person_mother",
+    "max_facts_per_relation": 0,
+    "max_templates": 3,
+    "batch_size": 32,
+    "max_new_tokens": 8,
+    "depth_lo": 0.15,
+    "depth_hi": 0.5,
+    "grid_points": 6,
+    "n_val_swaps": 200,
+    "n_test_swaps": 600,
+    "shuffle_seeds": 10,
+    "random_seeds": 3,
+    "pca_ks": "64,128,256,512,1024",
+    "seed": 0,
+    "trust_remote_code": false,
+    "cache_dir": "results/activations",
+    "assume_known": false
+  },
+  "n_known_both": 985,
+  "split": {
+    "train": 596,
+    "val": 199,
+    "test": 190
+  },
+  "n_calibration_keys": 1429,
+  "calibration_rank": 774,
+  "layers": {
+    "la": 12,
+    "lb": 8,
+    "nA": 28,
+    "nB": 36
+  },
+  "scale_s": 0.04660247266292572,
+  "sweep": [
+    {
+      "la": 4,
+      "lb": 5,
+      "val_acc": 0.1,
+      "self_val": 0.8416666666666667
+    },
+    {
+      "la": 6,
+      "lb": 5,
+      "val_acc": 0.325,
+      "self_val": 0.8416666666666667
+    },
+    {
+      "la": 8,
+      "lb": 5,
+      "val_acc": 0.30833333333333335,
+      "self_val": 0.8416666666666667
+    },
+    {
+      "la": 10,
+      "lb": 5,
+      "val_acc": 0.3416666666666667,
+      "self_val": 0.8416666666666667
+    },
+    {
+      "la": 12,
+      "lb": 5,
+      "val_acc": 0.3333333333333333,
+      "self_val": 0.8416666666666667
+    },
+    {
+      "la": 14,
+      "lb": 5,
+      "val_acc": 0.375,
+      "self_val": 0.8416666666666667
+    },
+    {
+      "la": 4,
+      "lb": 8,
+      "val_acc": 0.09166666666666666,
+      "self_val": 0.925
+    },
+    {
+      "la": 6,
+      "lb": 8,
+      "val_acc": 0.26666666666666666,
+      "self_val": 0.925
+    },
+    {
+      "la": 8,
+      "lb": 8,
+      "val_acc": 0.3333333333333333,
+      "self_val": 0.925
+    },
+    {
+      "la": 10,
+      "lb": 8,
+      "val_acc": 0.35833333333333334,
+      "self_val": 0.925
+    },
+    {
+      "la": 12,
+      "lb": 8,
+      "val_acc": 0.39166666666666666,
+      "self_val": 0.925
+    },
+    {
+      "la": 14,
+      "lb": 8,
+      "val_acc": 0.38333333333333336,
+      "self_val": 0.925
+    },
+    {
+      "la": 4,
+      "lb": 11,
+      "val_acc": 0.08333333333333333,
+      "self_val": 0.8916666666666667
+    },
+    {
+      "la": 6,
+      "lb": 11,
+      "val_acc": 0.25,
+      "self_val": 0.8916666666666667
+    },
+    {
+      "la": 8,
+      "lb": 11,
+      "val_acc": 0.2916666666666667,
+      "self_val": 0.8916666666666667
+    },
+    {
+      "la": 10,
+      "lb": 11,
+      "val_acc": 0.30833333333333335,
+      "self_val": 0.8916666666666667
+    },
+    {
+      "la": 12,
+      "lb": 11,
+      "val_acc": 0.39166666666666666,
+      "self_val": 0.8916666666666667
+    },
+    {
+      "la": 14,
+      "lb": 11,
+      "val_acc": 0.38333333333333336,
+      "self_val": 0.8916666666666667
+    },
+    {
+      "la": 4,
+      "lb": 14,
+      "val_acc": 0.08333333333333333,
+      "self_val": 0.9083333333333333
+    },
+    {
+      "la": 6,
+      "lb": 14,
+      "val_acc": 0.23333333333333334,
+      "self_val": 0.9083333333333333
+    },
+    {
+      "la": 8,
+      "lb": 14,
+      "val_acc": 0.3,
+      "self_val": 0.9083333333333333
+    },
+    {
+      "la": 10,
+      "lb": 14,
+      "val_acc": 0.35833333333333334,
+      "self_val": 0.9083333333333333
+    },
+    {
+      "la": 12,
+      "lb": 14,
+      "val_acc": 0.36666666666666664,
+      "self_val": 0.9083333333333333
+    },
+    {
+      "la": 14,
+      "lb": 14,
+      "val_acc": 0.375,
+      "self_val": 0.9083333333333333
+    },
+    {
+      "la": 4,
+      "lb": 17,
+      "val_acc": 0.13333333333333333,
+      "self_val": 0.8583333333333333
+    },
+    {
+      "la": 6,
+      "lb": 17,
+      "val_acc": 0.2833333333333333,
+      "self_val": 0.8583333333333333
+    },
+    {
+      "la": 8,
+      "lb": 17,
+      "val_acc": 0.3416666666666667,
+      "self_val": 0.8583333333333333
+    },
+    {
+      "la": 10,
+      "lb": 17,
+      "val_acc": 0.375,
+      "self_val": 0.8583333333333333
+    },
+    {
+      "la": 12,
+      "lb": 17,
+      "val_acc": 0.35833333333333334,
+      "self_val": 0.8583333333333333
+    },
+    {
+      "la": 14,
+      "lb": 17,
+      "val_acc": 0.325,
+      "self_val": 0.8583333333333333
+    }
+  ],
+  "test": {
+    "rotation": {
+      "src_answer": {
+        "acc": 0.23529411764705882,
+        "k": 56,
+        "n": 238,
+        "ci95": [
+          0.18587204392488904,
+          0.2931257794437952
+        ]
+      },
+      "tgt_answer": {
+        "acc": 0.09663865546218488,
+        "k": 23,
+        "n": 238,
+        "ci95": [
+          0.06525986946067167,
+          0.14083205186303774
+        ]
+      },
+      "by_relation": {
+        "book_author": 0.09090909090909091,
+        "company_founder": 0.0,
+        "country_capital": 0.4888888888888889,
+        "element_symbol": 0.1,
+        "lre_food_from_country": 0.0
+      },
+      "examples": [
+        {
+          "source": "Beloved",
+          "target_prompt": "The book The Road was written by",
+          "gen": " the American author ___.\n1, Toni",
+          "hit": false
+        },
+        {
+          "source": "Uruguay",
+          "target_prompt": "The capital of Belgium is",
+          "gen": " Buenos Aires, which is located in the",
+          "hit": false
+        },
+        {
+          "source": "Treasure Island",
+          "target_prompt": "The book Jane Eyre was written by",
+          "gen": " Charles Dickens in 1843. The",
+          "hit": false
+        },
+        {
+          "source": "The Shining",
+          "target_prompt": "The book The Road was written by",
+          "gen": " the author ___.\n1. J.K",
+          "hit": false
+        },
+        {
+          "source": "Iceland",
+          "target_prompt": "The capital of Zimbabwe is",
+          "gen": " Reykjavik, which is located",
+          "hit": true
+        },
+        {
+          "source": "Uruguay",
+          "target_prompt": "The capital of Iraq is",
+          "gen": " Buenos Aires, which is located in the",
+          "hit": false
+        },
+        {
+          "source": "Dracula",
+          "target_prompt": "The book The Picture of Dorian Gray was written by",
+          "gen": " Oscar Wilde in 1890. The",
+          "hit": false
+        },
+        {
+          "source": "Pride and Prejudice",
+          "target_prompt": "The book Jane Eyre was written by",
+          "gen": " which author?\n1. Emily Bront",
+          "hit": false
+        },
+        {
+          "source": "Iraq",
+          "target_prompt": "The capital of Hungary is",
+          "gen": " Baghdad. Baghdad is the capital of Iraq",
+          "hit": true
+        },
+        {
+          "source": "The Road",
+          "target_prompt": "The book Middlemarch was written by",
+          "gen": " John Steinbeck in 1939.",
+          "hit": false
+        },
+        {
+          "source": "A Farewell to Arms",
+          "target_prompt": "The book The Road was written by",
+          "gen": " Ernest Hemingway in 1926",
+          "hit": true
+        },
+        {
+          "source": "SpaceX",
+          "target_prompt": "The company eBay was founded by",
+          "gen": " ___ in 2013.\n1:",
+          "hit": false
+        },
+        {
+          "source": "A Farewell to Arms",
+          "target_prompt": "The book The Shining was written by",
+          "gen": " Ernest Hemingway in 1926",
+          "hit": true
+        },
+        {
+          "source": "Hungary",
+          "target_prompt": "The capital of Zimbabwe is",
+          "gen": " Budapest, which is located in the country",
+          "hit": true
+        },
+        {
+          "source": "Uruguay",
+          "target_prompt": "The capital of Chile is",
+          "gen": " Buenos Aires, which is located in the",
+          "hit": false
+        },
+        {
+          "source": "On the Origin of Species",
+          "target_prompt": "The book A Farewell to Arms was written by",
+          "gen": " _.\n1. J.K. Rowling",
+          "hit": false
+        },
+        {
+          "source": "cesium",
+          "target_prompt": "The chemical symbol for cadmium is",
+          "gen": " _.\n1) Cs\n2)",
+          "hit": false
+        },
+        {
+          "source": "Zimbabwe",
+          "target_prompt": "The capital of Hungary is",
+          "gen": " _____.\n1, Lusaka\n",
+          "hit": false
+        },
+        {
+          "source": "Middlemarch",
+          "target_prompt": "The book On the Origin of Species was written by",
+          "gen": " Charles Darwin in 1859. It",
+          "hit": false
+        },
+        {
+          "source": "Chile",
+          "target_prompt": "The capital of Zimbabwe is",
+          "gen": " Buenos Aires, which is located in the",
+          "hit": false
+        },
+        {
+          "source": "Walmart",
+          "target_prompt": "The company eBay was founded by",
+          "gen": " ___.\n1, Jeff Bezos\n",
+          "hit": false
+        },
+        {
+          "source": "Uruguay",
+          "target_prompt": "The capital of Iceland is",
+          "gen": " Buenos Aires, which is located in the",
+          "hit": false
+        },
+        {
+          "source": "The Shining",
+          "target_prompt": "The book On the Origin of Species was written by",
+          "gen": " _.\n1. Charles Darwin\n2",
+          "hit": false
+        },
+        {
+          "source": "Indonesia",
+          "target_prompt": "The capital of Lebanon is",
+          "gen": " Jakarta. The city is located in the",
+          "hit": true
+        },
+        {
+          "source": "cesium",
+          "target_prompt": "The chemical symbol for sodium is",
+          "gen": " _.\nA) Se\nB)",
+          "hit": false
+        },
+        {
+          "source": "Hungary",
+          "target_prompt": "The capital of Lebanon is",
+          "gen": " Budapest, which is located in the country",
+          "hit": true
+        },
+        {
+          "source": "Dracula",
+          "target_prompt": "The book Jane Eyre was written by",
+          "gen": " the English author _____.\n1. Emily",
+          "hit": false
+        },
+        {
+          "source": "bromine",
+          "target_prompt": "The chemical symbol for cesium is",
+          "gen": " _.\n1] Cl\n2]",
+          "hit": false
+        },
+        {
+          "source": "SpaceX",
+          "target_prompt": "The company Instagram was founded by",
+          "gen": " ___ in 2013.\n1:",
+          "hit": false
+        },
+        {
+          "source": "Uruguay",
+          "target_prompt": "The capital of Pakistan is",
+          "gen": " Buenos Aires, which is located in the",
+          "hit": false
+        },
+        {
+          "source": "Treasure Island",
+          "target_prompt": "The book Middlemarch was written by",
+          "gen": " Charles Dickens in 1849. It",
+          "hit": false
+        },
+        {
+          "source": "The Shining",
+          "target_prompt": "The book Middlemarch was written by",
+          "gen": " the author ___.\n1. J.K",
+          "hit": false
+        },
+        {
+          "source": "The Picture of Dorian Gray",
+          "target_prompt": "The book Jane Eyre was written by",
+          "gen": " the English novelist, Mary Shelley. The",
+          "hit": false
+        },
+        {
+          "source": "Jane Eyre",
+          "target_prompt": "The book Pride and Prejudice was written by",
+          "gen": " Jane Austen in 1813.",
+          "hit": false
+        },
+        {
+          "source": "Lebanon",
+          "target_prompt": "The capital of Chile is",
+          "gen": " ___.\n1] Damascus\n2]",
+          "hit": false
+        },
+        {
+          "source": "Chile",
+          "target_prompt": "The capital of Belgium is",
+          "gen": " Buenos Aires, which is located in the",
+          "hit": false
+        },
+        {
+          "source": "Belgium",
+          "target_prompt": "The capital of Iraq is",
+          "gen": " ___.\nA] Paris\nB]",
+          "hit": false
+        },
+        {
+          "source": "bromine",
+          "target_prompt": "The chemical symbol for copper is",
+          "gen": " _.\n1) Cl\n2)",
+          "hit": false
+        },
+        {
+          "source": "On the Origin of Species",
+          "target_prompt": "The book Dracula was written by",
+          "gen": " Charles Darwin in the year ____.\nA",
+          "hit": true
+        },
+        {
+          "source": "Middlemarch",
+          "target_prompt": "The book The Picture of Dorian Gray was written by",
+          "gen": " Oscar Wilde. The book was published in",
+          "hit": false
+        }
+      ]
+    },
+    "self_swap": {
+      "src_answer": {
+        "acc": 0.8109243697478992,
+        "k": 193,
+        "n": 238,
+        "ci95": [
+          0.7563875894724231,
+          0.8555832211738842
+        ]
+      },
+      "tgt_answer": {
+        "acc": 0.04201680672268908,
+        "k": 10,
+        "n": 238,
+        "ci95": [
+          0.022979992778216888,
+          0.07560354289141151
+        ]
+      },
+      "by_relation": {
+        "book_author": 0.7181818181818181,
+        "company_founder": 0.75,
+        "country_capital": 1.0,
+        "element_symbol": 0.7,
+        "lre_food_from_country": 0.16666666666666666
+      }
+    },
+    "no_patch": {
+      "src_answer": {
+        "acc": 0.0,
+        "k": 0,
+        "n": 238,
+        "ci95": [
+          1.734723475976807e-18,
+          0.015884777474181447
+        ]
+      },
+      "tgt_answer": {
+        "acc": 0.9663865546218487,
+        "k": 230,
+        "n": 238,
+        "ci95": [
+          0.9350850222079834,
+          0.9828711937614776
+        ]
+      },
+      "by_relation": {
+        "book_author": 0.0,
+        "company_founder": 0.0,
+        "country_capital": 0.0,
+        "element_symbol": 0.0,
+        "lre_food_from_country": 0.0
+      }
+    },
+    "mean_key": {
+      "src_answer": {
+        "acc": 0.0,
+        "k": 0,
+        "n": 238,
+        "ci95": [
+          1.734723475976807e-18,
+          0.015884777474181447
+        ]
+      },
+      "tgt_answer": {
+        "acc": 0.14285714285714285,
+        "k": 34,
+        "n": 238,
+        "ci95": [
+          0.10406389428420891,
+          0.19299666105449204
+        ]
+      },
+      "by_relation": {
+        "book_author": 0.0,
+        "company_founder": 0.0,
+        "country_capital": 0.0,
+        "element_symbol": 0.0,
+        "lre_food_from_country": 0.0
+      }
+    },
+    "random_rotation": [
+      {
+        "src_answer": {
+          "acc": 0.0,
+          "k": 0,
+          "n": 238,
+          "ci95": [
+            1.734723475976807e-18,
+            0.015884777474181447
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.10504201680672269,
+          "k": 25,
+          "n": 238,
+          "ci95": [
+            0.07216663449429489,
+            0.1504650384685039
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.0,
+          "company_founder": 0.0,
+          "country_capital": 0.0,
+          "element_symbol": 0.0,
+          "lre_food_from_country": 0.0
+        }
+      },
+      {
+        "src_answer": {
+          "acc": 0.0,
+          "k": 0,
+          "n": 238,
+          "ci95": [
+            1.734723475976807e-18,
+            0.015884777474181447
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.13025210084033614,
+          "k": 31,
+          "n": 238,
+          "ci95": [
+            0.09329992138034995,
+            0.17895100649971699
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.0,
+          "company_founder": 0.0,
+          "country_capital": 0.0,
+          "element_symbol": 0.0,
+          "lre_food_from_country": 0.0
+        }
+      },
+      {
+        "src_answer": {
+          "acc": 0.0,
+          "k": 0,
+          "n": 238,
+          "ci95": [
+            1.734723475976807e-18,
+            0.015884777474181447
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.13865546218487396,
+          "k": 33,
+          "n": 238,
+          "ci95": [
+            0.10046281019695166,
+            0.18832786932220466
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.0,
+          "company_founder": 0.0,
+          "country_capital": 0.0,
+          "element_symbol": 0.0,
+          "lre_food_from_country": 0.0
+        }
+      }
+    ],
+    "shuffled_procrustes": [
+      {
+        "src_answer": {
+          "acc": 0.0,
+          "k": 0,
+          "n": 238,
+          "ci95": [
+            1.734723475976807e-18,
+            0.015884777474181447
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.07563025210084033,
+          "k": 18,
+          "n": 238,
+          "ci95": [
+            0.048371989251504904,
+            0.11637055297448101
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.0,
+          "company_founder": 0.0,
+          "country_capital": 0.0,
+          "element_symbol": 0.0,
+          "lre_food_from_country": 0.0
+        }
+      },
+      {
+        "src_answer": {
+          "acc": 0.0,
+          "k": 0,
+          "n": 238,
+          "ci95": [
+            1.734723475976807e-18,
+            0.015884777474181447
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.18907563025210083,
+          "k": 45,
+          "n": 238,
+          "ci95": [
+            0.14441677882611575,
+            0.24361241052757682
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.0,
+          "company_founder": 0.0,
+          "country_capital": 0.0,
+          "element_symbol": 0.0,
+          "lre_food_from_country": 0.0
+        }
+      },
+      {
+        "src_answer": {
+          "acc": 0.004201680672268907,
+          "k": 1,
+          "n": 238,
+          "ci95": [
+            0.0007420661629347781,
+            0.023412587130791362
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.19327731092436976,
+          "k": 46,
+          "n": 238,
+          "ci95": [
+            0.14814441302417866,
+            0.24815465214905866
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.0,
+          "company_founder": 0.0,
+          "country_capital": 0.0,
+          "element_symbol": 0.05,
+          "lre_food_from_country": 0.0
+        }
+      },
+      {
+        "src_answer": {
+          "acc": 0.0,
+          "k": 0,
+          "n": 238,
+          "ci95": [
+            1.734723475976807e-18,
+            0.015884777474181447
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.18907563025210083,
+          "k": 45,
+          "n": 238,
+          "ci95": [
+            0.14441677882611575,
+            0.24361241052757682
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.0,
+          "company_founder": 0.0,
+          "country_capital": 0.0,
+          "element_symbol": 0.0,
+          "lre_food_from_country": 0.0
+        }
+      },
+      {
+        "src_answer": {
+          "acc": 0.004201680672268907,
+          "k": 1,
+          "n": 238,
+          "ci95": [
+            0.0007420661629347781,
+            0.023412587130791362
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.19327731092436976,
+          "k": 46,
+          "n": 238,
+          "ci95": [
+            0.14814441302417866,
+            0.24815465214905866
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.0,
+          "company_founder": 0.0,
+          "country_capital": 0.0,
+          "element_symbol": 0.05,
+          "lre_food_from_country": 0.0
+        }
+      },
+      {
+        "src_answer": {
+          "acc": 0.004201680672268907,
+          "k": 1,
+          "n": 238,
+          "ci95": [
+            0.0007420661629347781,
+            0.023412587130791362
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.18907563025210083,
+          "k": 45,
+          "n": 238,
+          "ci95": [
+            0.14441677882611575,
+            0.24361241052757682
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.0,
+          "company_founder": 0.0,
+          "country_capital": 0.0,
+          "element_symbol": 0.05,
+          "lre_food_from_country": 0.0
+        }
+      },
+      {
+        "src_answer": {
+          "acc": 0.0,
+          "k": 0,
+          "n": 238,
+          "ci95": [
+            1.734723475976807e-18,
+            0.015884777474181447
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.19327731092436976,
+          "k": 46,
+          "n": 238,
+          "ci95": [
+            0.14814441302417866,
+            0.24815465214905866
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.0,
+          "company_founder": 0.0,
+          "country_capital": 0.0,
+          "element_symbol": 0.0,
+          "lre_food_from_country": 0.0
+        }
+      },
+      {
+        "src_answer": {
+          "acc": 0.0,
+          "k": 0,
+          "n": 238,
+          "ci95": [
+            1.734723475976807e-18,
+            0.015884777474181447
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.19327731092436976,
+          "k": 46,
+          "n": 238,
+          "ci95": [
+            0.14814441302417866,
+            0.24815465214905866
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.0,
+          "company_founder": 0.0,
+          "country_capital": 0.0,
+          "element_symbol": 0.0,
+          "lre_food_from_country": 0.0
+        }
+      },
+      {
+        "src_answer": {
+          "acc": 0.0,
+          "k": 0,
+          "n": 238,
+          "ci95": [
+            1.734723475976807e-18,
+            0.015884777474181447
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.18487394957983194,
+          "k": 44,
+          "n": 238,
+          "ci95": [
+            0.14069812834923878,
+            0.23906118518490915
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.0,
+          "company_founder": 0.0,
+          "country_capital": 0.0,
+          "element_symbol": 0.0,
+          "lre_food_from_country": 0.0
+        }
+      },
+      {
+        "src_answer": {
+          "acc": 0.0,
+          "k": 0,
+          "n": 238,
+          "ci95": [
+            1.734723475976807e-18,
+            0.015884777474181447
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.18067226890756302,
+          "k": 43,
+          "n": 238,
+          "ci95": [
+            0.13698869170672273,
+            0.2345007460078805
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.0,
+          "company_founder": 0.0,
+          "country_capital": 0.0,
+          "element_symbol": 0.0,
+          "lre_food_from_country": 0.0
+        }
+      }
+    ],
+    "pca": {
+      "64": {
+        "src_answer": {
+          "acc": 0.029411764705882353,
+          "k": 7,
+          "n": 238,
+          "ci95": [
+            0.014318466405798428,
+            0.059455441805195866
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.08403361344537816,
+          "k": 20,
+          "n": 238,
+          "ci95": [
+            0.05505544701477723,
+            0.1262268468502981
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.0,
+          "company_founder": 0.0,
+          "country_capital": 0.07777777777777778,
+          "element_symbol": 0.0,
+          "lre_food_from_country": 0.0
+        }
+      },
+      "128": {
+        "src_answer": {
+          "acc": 0.17647058823529413,
+          "k": 42,
+          "n": 238,
+          "ci95": [
+            0.13328871230098605,
+            0.2299308495940725
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.08823529411764706,
+          "k": 21,
+          "n": 238,
+          "ci95": [
+            0.05843451714263121,
+            0.13111765254198882
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.02727272727272727,
+          "company_founder": 0.0,
+          "country_capital": 0.4222222222222222,
+          "element_symbol": 0.0,
+          "lre_food_from_country": 0.16666666666666666
+        }
+      },
+      "256": {
+        "src_answer": {
+          "acc": 0.27310924369747897,
+          "k": 65,
+          "n": 238,
+          "ci95": [
+            0.22044217983477005,
+            0.33298452590981636
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.07142857142857142,
+          "k": 17,
+          "n": 238,
+          "ci95": [
+            0.04507117377664211,
+            0.11140149262979912
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.12727272727272726,
+          "company_founder": 0.0,
+          "country_capital": 0.5555555555555556,
+          "element_symbol": 0.05,
+          "lre_food_from_country": 0.0
+        }
+      },
+      "512": {
+        "src_answer": {
+          "acc": 0.25630252100840334,
+          "k": 61,
+          "n": 238,
+          "ci95": [
+            0.20501195569126868,
+            0.31533524677513897
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.06722689075630252,
+          "k": 16,
+          "n": 238,
+          "ci95": [
+            0.04180042815427229,
+            0.10640236243262424
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.1,
+          "company_founder": 0.08333333333333333,
+          "country_capital": 0.5222222222222223,
+          "element_symbol": 0.1,
+          "lre_food_from_country": 0.0
+        }
+      },
+      "1024": {
+        "src_answer": {
+          "acc": 0.21428571428571427,
+          "k": 51,
+          "n": 238,
+          "ci95": [
+            0.1669101017678661,
+            0.27073834250309464
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.08403361344537816,
+          "k": 20,
+          "n": 238,
+          "ci95": [
+            0.05505544701477723,
+            0.1262268468502981
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.05454545454545454,
+          "company_founder": 0.0,
+          "country_capital": 0.4888888888888889,
+          "element_symbol": 0.05,
+          "lre_food_from_country": 0.0
+        }
+      }
+    }
+  },
+  "geometry": {
+    "rotation": {
+      "mean_cos": 0.8776219487190247,
+      "nn_top1": 0.7736842036247253,
+      "rel_err": 0.07218936830759048,
+      "n": 190
+    },
+    "shuffled": {
+      "mean_cos": 0.7560064196586609,
+      "nn_top1": 0.010526316240429878,
+      "rel_err": 0.1293480098247528,
+      "n": 190
+    }
+  },
+  "summary": {
+    "rotation": 0.23529411764705882,
+    "rotation_ci95": [
+      0.18587204392488904,
+      0.2931257794437952
+    ],
+    "self_swap": 0.8109243697478992,
+    "fraction_of_self_swap": 0.29015544041450775,
+    "shuffled_mean": 0.0012605042016806723,
+    "shuffled_max": 0.004201680672268907,
+    "random_max": 0.0,
+    "no_patch": 0.0,
+    "mean_key": 0.0,
+    "pca": {
+      "64": 0.029411764705882353,
+      "128": 0.17647058823529413,
+      "256": 0.27310924369747897,
+      "512": 0.25630252100840334,
+      "1024": 0.21428571428571427
+    },
+    "rotation_by_relation": {
+      "book_author": 0.09090909090909091,
+      "company_founder": 0.0,
+      "country_capital": 0.4888888888888889,
+      "element_symbol": 0.1,
+      "lre_food_from_country": 0.0
+    },
+    "self_swap_by_relation": {
+      "book_author": 0.7181818181818181,
+      "company_founder": 0.75,
+      "country_capital": 1.0,
+      "element_symbol": 0.7,
+      "lre_food_from_country": 0.16666666666666666
+    },
+    "exit_gate_pass": false
+  }
+}

@@ -1,0 +1,1368 @@
+{
+  "config": {
+    "donor": "Qwen/Qwen3-1.7B-Base",
+    "recipient": "Qwen/Qwen3-1.7B-Base",
+    "out": null,
+    "relations": null,
+    "lre_dir": "data/lre",
+    "max_facts_per_relation": 0,
+    "max_templates": 3,
+    "batch_size": 32,
+    "max_new_tokens": 8,
+    "depth_lo": 0.15,
+    "depth_hi": 0.5,
+    "grid_points": 6,
+    "n_val_swaps": 200,
+    "n_test_swaps": 600,
+    "shuffle_seeds": 10,
+    "random_seeds": 3,
+    "pca_ks": "64,128,256,512,1024",
+    "seed": 0,
+    "trust_remote_code": false,
+    "cache_dir": "results/activations",
+    "assume_known": false
+  },
+  "n_known_both": 2499,
+  "split": {
+    "train": 1500,
+    "val": 500,
+    "test": 499
+  },
+  "n_calibration_keys": 3904,
+  "calibration_rank": 730,
+  "layers": {
+    "la": 8,
+    "lb": 8,
+    "nA": 28,
+    "nB": 28
+  },
+  "scale_s": 1.0,
+  "sweep": [
+    {
+      "la": 4,
+      "lb": 4,
+      "val_acc": 0.6289308176100629,
+      "self_val": 0.6540880503144654
+    },
+    {
+      "la": 6,
+      "lb": 4,
+      "val_acc": 0.4088050314465409,
+      "self_val": 0.6540880503144654
+    },
+    {
+      "la": 8,
+      "lb": 4,
+      "val_acc": 0.44025157232704404,
+      "self_val": 0.6540880503144654
+    },
+    {
+      "la": 10,
+      "lb": 4,
+      "val_acc": 0.46540880503144655,
+      "self_val": 0.6540880503144654
+    },
+    {
+      "la": 12,
+      "lb": 4,
+      "val_acc": 0.4591194968553459,
+      "self_val": 0.6540880503144654
+    },
+    {
+      "la": 14,
+      "lb": 4,
+      "val_acc": 0.37735849056603776,
+      "self_val": 0.6540880503144654
+    },
+    {
+      "la": 4,
+      "lb": 6,
+      "val_acc": 0.3333333333333333,
+      "self_val": 0.7295597484276729
+    },
+    {
+      "la": 6,
+      "lb": 6,
+      "val_acc": 0.6792452830188679,
+      "self_val": 0.7295597484276729
+    },
+    {
+      "la": 8,
+      "lb": 6,
+      "val_acc": 0.5974842767295597,
+      "self_val": 0.7295597484276729
+    },
+    {
+      "la": 10,
+      "lb": 6,
+      "val_acc": 0.559748427672956,
+      "self_val": 0.7295597484276729
+    },
+    {
+      "la": 12,
+      "lb": 6,
+      "val_acc": 0.5345911949685535,
+      "self_val": 0.7295597484276729
+    },
+    {
+      "la": 14,
+      "lb": 6,
+      "val_acc": 0.5283018867924528,
+      "self_val": 0.7295597484276729
+    },
+    {
+      "la": 4,
+      "lb": 8,
+      "val_acc": 0.29559748427672955,
+      "self_val": 0.7232704402515723
+    },
+    {
+      "la": 6,
+      "lb": 8,
+      "val_acc": 0.5157232704402516,
+      "self_val": 0.7232704402515723
+    },
+    {
+      "la": 8,
+      "lb": 8,
+      "val_acc": 0.7232704402515723,
+      "self_val": 0.7232704402515723
+    },
+    {
+      "la": 10,
+      "lb": 8,
+      "val_acc": 0.6666666666666666,
+      "self_val": 0.7232704402515723
+    },
+    {
+      "la": 12,
+      "lb": 8,
+      "val_acc": 0.6163522012578616,
+      "self_val": 0.7232704402515723
+    },
+    {
+      "la": 14,
+      "lb": 8,
+      "val_acc": 0.5786163522012578,
+      "self_val": 0.7232704402515723
+    },
+    {
+      "la": 4,
+      "lb": 10,
+      "val_acc": 0.18867924528301888,
+      "self_val": 0.6792452830188679
+    },
+    {
+      "la": 6,
+      "lb": 10,
+      "val_acc": 0.4025157232704403,
+      "self_val": 0.6792452830188679
+    },
+    {
+      "la": 8,
+      "lb": 10,
+      "val_acc": 0.610062893081761,
+      "self_val": 0.6792452830188679
+    },
+    {
+      "la": 10,
+      "lb": 10,
+      "val_acc": 0.6729559748427673,
+      "self_val": 0.6792452830188679
+    },
+    {
+      "la": 12,
+      "lb": 10,
+      "val_acc": 0.5974842767295597,
+      "self_val": 0.6792452830188679
+    },
+    {
+      "la": 14,
+      "lb": 10,
+      "val_acc": 0.559748427672956,
+      "self_val": 0.6792452830188679
+    },
+    {
+      "la": 4,
+      "lb": 12,
+      "val_acc": 0.13836477987421383,
+      "self_val": 0.6540880503144654
+    },
+    {
+      "la": 6,
+      "lb": 12,
+      "val_acc": 0.33962264150943394,
+      "self_val": 0.6540880503144654
+    },
+    {
+      "la": 8,
+      "lb": 12,
+      "val_acc": 0.5094339622641509,
+      "self_val": 0.6540880503144654
+    },
+    {
+      "la": 10,
+      "lb": 12,
+      "val_acc": 0.6415094339622641,
+      "self_val": 0.6540880503144654
+    },
+    {
+      "la": 12,
+      "lb": 12,
+      "val_acc": 0.660377358490566,
+      "self_val": 0.6540880503144654
+    },
+    {
+      "la": 14,
+      "lb": 12,
+      "val_acc": 0.6289308176100629,
+      "self_val": 0.6540880503144654
+    },
+    {
+      "la": 4,
+      "lb": 14,
+      "val_acc": 0.10062893081761007,
+      "self_val": 0.6289308176100629
+    },
+    {
+      "la": 6,
+      "lb": 14,
+      "val_acc": 0.25157232704402516,
+      "self_val": 0.6289308176100629
+    },
+    {
+      "la": 8,
+      "lb": 14,
+      "val_acc": 0.4591194968553459,
+      "self_val": 0.6289308176100629
+    },
+    {
+      "la": 10,
+      "lb": 14,
+      "val_acc": 0.6289308176100629,
+      "self_val": 0.6289308176100629
+    },
+    {
+      "la": 12,
+      "lb": 14,
+      "val_acc": 0.6477987421383647,
+      "self_val": 0.6289308176100629
+    },
+    {
+      "la": 14,
+      "lb": 14,
+      "val_acc": 0.6352201257861635,
+      "self_val": 0.6289308176100629
+    }
+  ],
+  "test": {
+    "rotation": {
+      "src_answer": {
+        "acc": 0.5737265415549598,
+        "k": 214,
+        "n": 373,
+        "ci95": [
+          0.5230379564902302,
+          0.6229119598671996
+        ]
+      },
+      "tgt_answer": {
+        "acc": 0.10991957104557641,
+        "k": 41,
+        "n": 373,
+        "ci95": [
+          0.0820655481730388,
+          0.14572671255401473
+        ]
+      },
+      "by_relation": {
+        "book_author": 0.5581395348837209,
+        "company_founder": 1.0,
+        "country_capital": 0.9069767441860465,
+        "element_symbol": 0.7674418604651163,
+        "landmark_country": 0.8837209302325582,
+        "lre_company_hq": 0.27906976744186046,
+        "lre_country_capital_city": 0.6666666666666666,
+        "lre_country_largest_city": 0.6666666666666666,
+        "lre_food_from_country": 1.0,
+        "lre_person_father": 0.0,
+        "lre_person_mother": 0.05555555555555555,
+        "movie_director": 0.8372093023255814,
+        "painting_artist": 1.0,
+        "us_state_capital": 1.0
+      },
+      "examples": [
+        {
+          "source": "Beloved",
+          "target_prompt": "The book Brave New World was written by",
+          "gen": " which author?\nThe book \"Brave",
+          "hit": false
+        },
+        {
+          "source": "Citizen Kane",
+          "target_prompt": "The film Casablanca was directed by",
+          "gen": " Orson Welles and released in ",
+          "hit": true
+        },
+        {
+          "source": "Back to the Future",
+          "target_prompt": "The film Citizen Kane was directed by",
+          "gen": " Robert Zemeckis and was released",
+          "hit": true
+        },
+        {
+          "source": "Pythagoras",
+          "target_prompt": "Charlotte Bront\u00eb's father is named",
+          "gen": " John, and his mother is named Elizabeth",
+          "hit": false
+        },
+        {
+          "source": "Apollo",
+          "target_prompt": "Emily Bront\u00eb's mother is named",
+          "gen": " Maria Branwell, and her father is",
+          "hit": false
+        },
+        {
+          "source": "Citizen Kane",
+          "target_prompt": "The film Rashomon was directed by",
+          "gen": " Orson Welles and released in ",
+          "hit": true
+        },
+        {
+          "source": "lead",
+          "target_prompt": "The chemical symbol for copper is",
+          "gen": " Pb. The symbol for lead is Pb",
+          "hit": true
+        },
+        {
+          "source": "Armenia",
+          "target_prompt": "The capital of Germany is",
+          "gen": " ____\nA. Yerevan\n",
+          "hit": false
+        },
+        {
+          "source": "Augustus",
+          "target_prompt": "Giorgio Vasari's father is named",
+          "gen": " Giuseppe Vasari, and his mother",
+          "hit": false
+        },
+        {
+          "source": "South Side Elevated Railroad",
+          "target_prompt": "CTV Television Network is headquartered in the city of",
+          "gen": " Toronto, Ontario, Canada. The company",
+          "hit": false
+        },
+        {
+          "source": "Sense and Sensibility",
+          "target_prompt": "The book Beloved was written by",
+          "gen": " Jane Austen. It is a novel",
+          "hit": true
+        },
+        {
+          "source": "radium",
+          "target_prompt": "The chemical symbol for cobalt is",
+          "gen": " Ra, and its atomic number is ",
+          "hit": true
+        },
+        {
+          "source": "iodine",
+          "target_prompt": "The chemical symbol for bromine is",
+          "gen": " Br, and the chemical symbol for chlorine",
+          "hit": false
+        },
+        {
+          "source": "Charlotte Bront\u00eb",
+          "target_prompt": "Alexander I of Russia's mother is named",
+          "gen": " Maria. She is the daughter of Maria",
+          "hit": false
+        },
+        {
+          "source": "The Divine Comedy",
+          "target_prompt": "The book Sense and Sensibility was written by",
+          "gen": " Dante Alighieri. The book is",
+          "hit": true
+        },
+        {
+          "source": "Charlotte Bront\u00eb",
+          "target_prompt": "Geoffrey Chaucer's father is named",
+          "gen": " John Chaucer, and his mother",
+          "hit": false
+        },
+        {
+          "source": "helium",
+          "target_prompt": "The chemical symbol for cobalt is",
+          "gen": " He. The atomic number of helium is",
+          "hit": true
+        },
+        {
+          "source": "Albania",
+          "target_prompt": "The capital of Iran is",
+          "gen": " Tirana. The capital of the United",
+          "hit": true
+        },
+        {
+          "source": "Halliburton",
+          "target_prompt": "Sciences Po is headquartered in the city of",
+          "gen": " Houston, Texas, United States. The",
+          "hit": true
+        },
+        {
+          "source": "Belarus",
+          "target_prompt": "The capital of Belgium is",
+          "gen": " Minsk. The capital of the United",
+          "hit": true
+        },
+        {
+          "source": "University of Western Australia",
+          "target_prompt": "Deutsche Reichsbahn (GDR) is headquartered in the city of",
+          "gen": " Perth, Western Australia. The company is",
+          "hit": true
+        },
+        {
+          "source": "Georgia",
+          "target_prompt": "The capital of the U.S. state of Colorado is",
+          "gen": " Atlanta. The state capital of the U",
+          "hit": true
+        },
+        {
+          "source": "The Matterhorn",
+          "target_prompt": "Petra is located in the country of",
+          "gen": " Switzerland, which is part of the European",
+          "hit": true
+        },
+        {
+          "source": "Mexico",
+          "target_prompt": "The largest city in Turkey is",
+          "gen": " Mexico City, which is located in the",
+          "hit": true
+        },
+        {
+          "source": "Charlotte Bront\u00eb",
+          "target_prompt": "Apollo's mother is named",
+          "gen": " after her grandmother is named after her grandmother",
+          "hit": false
+        },
+        {
+          "source": "The Matterhorn",
+          "target_prompt": "Stonehenge is located in the country of",
+          "gen": " Switzerland. It is a mountain that is",
+          "hit": true
+        },
+        {
+          "source": "Indiana",
+          "target_prompt": "The capital of the U.S. state of Colorado is",
+          "gen": " Indianapolis. The state capital of Indiana is",
+          "hit": true
+        },
+        {
+          "source": "iodine",
+          "target_prompt": "The chemical symbol for silver is",
+          "gen": " I. The chemical symbol for iodine",
+          "hit": true
+        },
+        {
+          "source": "Sun Life Financial",
+          "target_prompt": "Norwegian News Agency is headquartered in the city of",
+          "gen": " Oslo, Norway. The company was founded",
+          "hit": false
+        },
+        {
+          "source": "Schindler's List",
+          "target_prompt": "The film Psycho was directed by",
+          "gen": " which of the following directors?\nA.",
+          "hit": false
+        },
+        {
+          "source": "The Divine Comedy",
+          "target_prompt": "The book Dracula was written by",
+          "gen": " Dante Alighieri in the 1",
+          "hit": true
+        },
+        {
+          "source": "Harry Potter and the Philosopher's Stone",
+          "target_prompt": "The book The Divine Comedy was written by",
+          "gen": " J.K. Rowling. The book was",
+          "hit": true
+        },
+        {
+          "source": "Blue Velvet",
+          "target_prompt": "The film Back to the Future was directed by",
+          "gen": " David Lynch and released in 19",
+          "hit": true
+        },
+        {
+          "source": "helium",
+          "target_prompt": "The chemical symbol for uranium is",
+          "gen": " He. The atomic number of helium is",
+          "hit": true
+        },
+        {
+          "source": "Tata Consultancy Services",
+          "target_prompt": "Nazi Party is headquartered in the city of",
+          "gen": " Bangalore, India. The company was founded",
+          "hit": false
+        },
+        {
+          "source": "The Three Musketeers",
+          "target_prompt": "The book Harry Potter and the Philosopher's Stone was written by",
+          "gen": " J.K. Rowling. The book was",
+          "hit": false
+        },
+        {
+          "source": "Sun Life Financial",
+          "target_prompt": "L&L Hawaiian Barbecue is headquartered in the city of",
+          "gen": " Honolulu, Hawaii. The company was founded",
+          "hit": false
+        },
+        {
+          "source": "Table Mountain",
+          "target_prompt": "Petra is located in the country of",
+          "gen": " South Africa. It is the highest mountain",
+          "hit": true
+        },
+        {
+          "source": "bromine",
+          "target_prompt": "The chemical symbol for strontium is",
+          "gen": " Br. What is the name of the",
+          "hit": true
+        },
+        {
+          "source": "Connecticut",
+          "target_prompt": "The capital of the U.S. state of Colorado is",
+          "gen": " Hartford. The state capital of Connecticut is",
+          "hit": true
+        }
+      ]
+    },
+    "self_swap": {
+      "src_answer": {
+        "acc": 0.5683646112600537,
+        "k": 212,
+        "n": 373,
+        "ci95": [
+          0.5176537729256235,
+          0.6176816040603569
+        ]
+      },
+      "tgt_answer": {
+        "acc": 0.10723860589812333,
+        "k": 40,
+        "n": 373,
+        "ci95": [
+          0.07974632487699347,
+          0.14273866616433534
+        ]
+      },
+      "by_relation": {
+        "book_author": 0.5813953488372093,
+        "company_founder": 1.0,
+        "country_capital": 0.9069767441860465,
+        "element_symbol": 0.7674418604651163,
+        "landmark_country": 0.8837209302325582,
+        "lre_company_hq": 0.2558139534883721,
+        "lre_country_capital_city": 0.6666666666666666,
+        "lre_country_largest_city": 0.6666666666666666,
+        "lre_food_from_country": 1.0,
+        "lre_person_father": 0.0,
+        "lre_person_mother": 0.05555555555555555,
+        "movie_director": 0.7906976744186046,
+        "painting_artist": 1.0,
+        "us_state_capital": 1.0
+      }
+    },
+    "no_patch": {
+      "src_answer": {
+        "acc": 0.0,
+        "k": 0,
+        "n": 373,
+        "ci95": [
+          0.0,
+          0.010194203612340039
+        ]
+      },
+      "tgt_answer": {
+        "acc": 0.9785522788203753,
+        "k": 365,
+        "n": 373,
+        "ci95": [
+          0.9582545970151473,
+          0.989093041886715
+        ]
+      },
+      "by_relation": {
+        "book_author": 0.0,
+        "company_founder": 0.0,
+        "country_capital": 0.0,
+        "element_symbol": 0.0,
+        "landmark_country": 0.0,
+        "lre_company_hq": 0.0,
+        "lre_country_capital_city": 0.0,
+        "lre_country_largest_city": 0.0,
+        "lre_food_from_country": 0.0,
+        "lre_person_father": 0.0,
+        "lre_person_mother": 0.0,
+        "movie_director": 0.0,
+        "painting_artist": 0.0,
+        "us_state_capital": 0.0
+      }
+    },
+    "mean_key": {
+      "src_answer": {
+        "acc": 0.002680965147453083,
+        "k": 1,
+        "n": 373,
+        "ci95": [
+          0.00047340086765795125,
+          0.015028072430406807
+        ]
+      },
+      "tgt_answer": {
+        "acc": 0.15013404825737264,
+        "k": 56,
+        "n": 373,
+        "ci95": [
+          0.11745926771986925,
+          0.18994203829305506
+        ]
+      },
+      "by_relation": {
+        "book_author": 0.0,
+        "company_founder": 0.0,
+        "country_capital": 0.0,
+        "element_symbol": 0.0,
+        "landmark_country": 0.023255813953488372,
+        "lre_company_hq": 0.0,
+        "lre_country_capital_city": 0.0,
+        "lre_country_largest_city": 0.0,
+        "lre_food_from_country": 0.0,
+        "lre_person_father": 0.0,
+        "lre_person_mother": 0.0,
+        "movie_director": 0.0,
+        "painting_artist": 0.0,
+        "us_state_capital": 0.0
+      }
+    },
+    "random_rotation": [
+      {
+        "src_answer": {
+          "acc": 0.0,
+          "k": 0,
+          "n": 373,
+          "ci95": [
+            0.0,
+            0.010194203612340039
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.20107238605898123,
+          "k": 75,
+          "n": 373,
+          "ci95": [
+            0.16353762116871862,
+            0.24470180887297532
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.0,
+          "company_founder": 0.0,
+          "country_capital": 0.0,
+          "element_symbol": 0.0,
+          "landmark_country": 0.0,
+          "lre_company_hq": 0.0,
+          "lre_country_capital_city": 0.0,
+          "lre_country_largest_city": 0.0,
+          "lre_food_from_country": 0.0,
+          "lre_person_father": 0.0,
+          "lre_person_mother": 0.0,
+          "movie_director": 0.0,
+          "painting_artist": 0.0,
+          "us_state_capital": 0.0
+        }
+      },
+      {
+        "src_answer": {
+          "acc": 0.0,
+          "k": 0,
+          "n": 373,
+          "ci95": [
+            0.0,
+            0.010194203612340039
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.24664879356568364,
+          "k": 92,
+          "n": 373,
+          "ci95": [
+            0.20563233693804212,
+            0.29283067776097205
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.0,
+          "company_founder": 0.0,
+          "country_capital": 0.0,
+          "element_symbol": 0.0,
+          "landmark_country": 0.0,
+          "lre_company_hq": 0.0,
+          "lre_country_capital_city": 0.0,
+          "lre_country_largest_city": 0.0,
+          "lre_food_from_country": 0.0,
+          "lre_person_father": 0.0,
+          "lre_person_mother": 0.0,
+          "movie_director": 0.0,
+          "painting_artist": 0.0,
+          "us_state_capital": 0.0
+        }
+      },
+      {
+        "src_answer": {
+          "acc": 0.0,
+          "k": 0,
+          "n": 373,
+          "ci95": [
+            0.0,
+            0.010194203612340039
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.3002680965147453,
+          "k": 112,
+          "n": 373,
+          "ci95": [
+            0.25597903855575466,
+            0.34862936985775383
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.0,
+          "company_founder": 0.0,
+          "country_capital": 0.0,
+          "element_symbol": 0.0,
+          "landmark_country": 0.0,
+          "lre_company_hq": 0.0,
+          "lre_country_capital_city": 0.0,
+          "lre_country_largest_city": 0.0,
+          "lre_food_from_country": 0.0,
+          "lre_person_father": 0.0,
+          "lre_person_mother": 0.0,
+          "movie_director": 0.0,
+          "painting_artist": 0.0,
+          "us_state_capital": 0.0
+        }
+      }
+    ],
+    "shuffled_procrustes": [
+      {
+        "src_answer": {
+          "acc": 0.0,
+          "k": 0,
+          "n": 373,
+          "ci95": [
+            0.0,
+            0.010194203612340039
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.14209115281501342,
+          "k": 53,
+          "n": 373,
+          "ci95": [
+            0.11029967954654953,
+            0.1811798174092007
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.0,
+          "company_founder": 0.0,
+          "country_capital": 0.0,
+          "element_symbol": 0.0,
+          "landmark_country": 0.0,
+          "lre_company_hq": 0.0,
+          "lre_country_capital_city": 0.0,
+          "lre_country_largest_city": 0.0,
+          "lre_food_from_country": 0.0,
+          "lre_person_father": 0.0,
+          "lre_person_mother": 0.0,
+          "movie_director": 0.0,
+          "painting_artist": 0.0,
+          "us_state_capital": 0.0
+        }
+      },
+      {
+        "src_answer": {
+          "acc": 0.0,
+          "k": 0,
+          "n": 373,
+          "ci95": [
+            0.0,
+            0.010194203612340039
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.16621983914209115,
+          "k": 62,
+          "n": 373,
+          "ci95": [
+            0.1318812283829643,
+            0.20736369574430835
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.0,
+          "company_founder": 0.0,
+          "country_capital": 0.0,
+          "element_symbol": 0.0,
+          "landmark_country": 0.0,
+          "lre_company_hq": 0.0,
+          "lre_country_capital_city": 0.0,
+          "lre_country_largest_city": 0.0,
+          "lre_food_from_country": 0.0,
+          "lre_person_father": 0.0,
+          "lre_person_mother": 0.0,
+          "movie_director": 0.0,
+          "painting_artist": 0.0,
+          "us_state_capital": 0.0
+        }
+      },
+      {
+        "src_answer": {
+          "acc": 0.0,
+          "k": 0,
+          "n": 373,
+          "ci95": [
+            0.0,
+            0.010194203612340039
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.22788203753351208,
+          "k": 85,
+          "n": 373,
+          "ci95": [
+            0.1882133509679672,
+            0.273098775930974
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.0,
+          "company_founder": 0.0,
+          "country_capital": 0.0,
+          "element_symbol": 0.0,
+          "landmark_country": 0.0,
+          "lre_company_hq": 0.0,
+          "lre_country_capital_city": 0.0,
+          "lre_country_largest_city": 0.0,
+          "lre_food_from_country": 0.0,
+          "lre_person_father": 0.0,
+          "lre_person_mother": 0.0,
+          "movie_director": 0.0,
+          "painting_artist": 0.0,
+          "us_state_capital": 0.0
+        }
+      },
+      {
+        "src_answer": {
+          "acc": 0.002680965147453083,
+          "k": 1,
+          "n": 373,
+          "ci95": [
+            0.00047340086765795125,
+            0.015028072430406807
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.1554959785522788,
+          "k": 58,
+          "n": 373,
+          "ci95": [
+            0.12225189222875447,
+            0.19576395315561923
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.0,
+          "company_founder": 0.0,
+          "country_capital": 0.0,
+          "element_symbol": 0.0,
+          "landmark_country": 0.023255813953488372,
+          "lre_company_hq": 0.0,
+          "lre_country_capital_city": 0.0,
+          "lre_country_largest_city": 0.0,
+          "lre_food_from_country": 0.0,
+          "lre_person_father": 0.0,
+          "lre_person_mother": 0.0,
+          "movie_director": 0.0,
+          "painting_artist": 0.0,
+          "us_state_capital": 0.0
+        }
+      },
+      {
+        "src_answer": {
+          "acc": 0.0,
+          "k": 0,
+          "n": 373,
+          "ci95": [
+            0.0,
+            0.010194203612340039
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.19839142091152814,
+          "k": 74,
+          "n": 373,
+          "ci95": [
+            0.1610846386465994,
+            0.24184752170936985
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.0,
+          "company_founder": 0.0,
+          "country_capital": 0.0,
+          "element_symbol": 0.0,
+          "landmark_country": 0.0,
+          "lre_company_hq": 0.0,
+          "lre_country_capital_city": 0.0,
+          "lre_country_largest_city": 0.0,
+          "lre_food_from_country": 0.0,
+          "lre_person_father": 0.0,
+          "lre_person_mother": 0.0,
+          "movie_director": 0.0,
+          "painting_artist": 0.0,
+          "us_state_capital": 0.0
+        }
+      },
+      {
+        "src_answer": {
+          "acc": 0.0,
+          "k": 0,
+          "n": 373,
+          "ci95": [
+            0.0,
+            0.010194203612340039
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.15281501340482573,
+          "k": 57,
+          "n": 373,
+          "ci95": [
+            0.1198536794145525,
+            0.19285489628409652
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.0,
+          "company_founder": 0.0,
+          "country_capital": 0.0,
+          "element_symbol": 0.0,
+          "landmark_country": 0.0,
+          "lre_company_hq": 0.0,
+          "lre_country_capital_city": 0.0,
+          "lre_country_largest_city": 0.0,
+          "lre_food_from_country": 0.0,
+          "lre_person_father": 0.0,
+          "lre_person_mother": 0.0,
+          "movie_director": 0.0,
+          "painting_artist": 0.0,
+          "us_state_capital": 0.0
+        }
+      },
+      {
+        "src_answer": {
+          "acc": 0.0,
+          "k": 0,
+          "n": 373,
+          "ci95": [
+            0.0,
+            0.010194203612340039
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.1447721179624665,
+          "k": 54,
+          "n": 373,
+          "ci95": [
+            0.11268218000349327,
+            0.18410458663798163
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.0,
+          "company_founder": 0.0,
+          "country_capital": 0.0,
+          "element_symbol": 0.0,
+          "landmark_country": 0.0,
+          "lre_company_hq": 0.0,
+          "lre_country_capital_city": 0.0,
+          "lre_country_largest_city": 0.0,
+          "lre_food_from_country": 0.0,
+          "lre_person_father": 0.0,
+          "lre_person_mother": 0.0,
+          "movie_director": 0.0,
+          "painting_artist": 0.0,
+          "us_state_capital": 0.0
+        }
+      },
+      {
+        "src_answer": {
+          "acc": 0.013404825737265416,
+          "k": 5,
+          "n": 373,
+          "ci95": [
+            0.0057388830235108965,
+            0.03099166901745274
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.21715817694369974,
+          "k": 81,
+          "n": 373,
+          "ci95": [
+            0.17831223659541018,
+            0.2617708115606321
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.0,
+          "company_founder": 0.0,
+          "country_capital": 0.0,
+          "element_symbol": 0.0,
+          "landmark_country": 0.11627906976744186,
+          "lre_company_hq": 0.0,
+          "lre_country_capital_city": 0.0,
+          "lre_country_largest_city": 0.0,
+          "lre_food_from_country": 0.0,
+          "lre_person_father": 0.0,
+          "lre_person_mother": 0.0,
+          "movie_director": 0.0,
+          "painting_artist": 0.0,
+          "us_state_capital": 0.0
+        }
+      },
+      {
+        "src_answer": {
+          "acc": 0.0,
+          "k": 0,
+          "n": 373,
+          "ci95": [
+            0.0,
+            0.010194203612340039
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.14209115281501342,
+          "k": 53,
+          "n": 373,
+          "ci95": [
+            0.11029967954654953,
+            0.1811798174092007
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.0,
+          "company_founder": 0.0,
+          "country_capital": 0.0,
+          "element_symbol": 0.0,
+          "landmark_country": 0.0,
+          "lre_company_hq": 0.0,
+          "lre_country_capital_city": 0.0,
+          "lre_country_largest_city": 0.0,
+          "lre_food_from_country": 0.0,
+          "lre_person_father": 0.0,
+          "lre_person_mother": 0.0,
+          "movie_director": 0.0,
+          "painting_artist": 0.0,
+          "us_state_capital": 0.0
+        }
+      },
+      {
+        "src_answer": {
+          "acc": 0.0,
+          "k": 0,
+          "n": 373,
+          "ci95": [
+            0.0,
+            0.010194203612340039
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.14209115281501342,
+          "k": 53,
+          "n": 373,
+          "ci95": [
+            0.11029967954654953,
+            0.1811798174092007
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.0,
+          "company_founder": 0.0,
+          "country_capital": 0.0,
+          "element_symbol": 0.0,
+          "landmark_country": 0.0,
+          "lre_company_hq": 0.0,
+          "lre_country_capital_city": 0.0,
+          "lre_country_largest_city": 0.0,
+          "lre_food_from_country": 0.0,
+          "lre_person_father": 0.0,
+          "lre_person_mother": 0.0,
+          "movie_director": 0.0,
+          "painting_artist": 0.0,
+          "us_state_capital": 0.0
+        }
+      }
+    ],
+    "pca": {
+      "64": {
+        "src_answer": {
+          "acc": 0.13941018766756033,
+          "k": 52,
+          "n": 373,
+          "ci95": [
+            0.1079213318206518,
+            0.17825089544937364
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.13941018766756033,
+          "k": 52,
+          "n": 373,
+          "ci95": [
+            0.1079213318206518,
+            0.17825089544937364
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.023255813953488372,
+          "company_founder": 0.5,
+          "country_capital": 0.16279069767441862,
+          "element_symbol": 0.16279069767441862,
+          "landmark_country": 0.4883720930232558,
+          "lre_company_hq": 0.046511627906976744,
+          "lre_country_capital_city": 0.16666666666666666,
+          "lre_country_largest_city": 0.3333333333333333,
+          "lre_food_from_country": 0.5,
+          "lre_person_father": 0.0,
+          "lre_person_mother": 0.0,
+          "movie_director": 0.16279069767441862,
+          "painting_artist": 0.5,
+          "us_state_capital": 0.0
+        }
+      },
+      "128": {
+        "src_answer": {
+          "acc": 0.36193029490616624,
+          "k": 135,
+          "n": 373,
+          "ci95": [
+            0.3147971277643314,
+            0.4118784834208457
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.13136729222520108,
+          "k": 49,
+          "n": 373,
+          "ci95": [
+            0.10081221205206195,
+            0.16943820616078933
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.16279069767441862,
+          "company_founder": 1.0,
+          "country_capital": 0.8837209302325582,
+          "element_symbol": 0.4418604651162791,
+          "landmark_country": 0.6976744186046512,
+          "lre_company_hq": 0.20930232558139536,
+          "lre_country_capital_city": 0.5833333333333334,
+          "lre_country_largest_city": 0.3333333333333333,
+          "lre_food_from_country": 1.0,
+          "lre_person_father": 0.0,
+          "lre_person_mother": 0.027777777777777776,
+          "movie_director": 0.20930232558139536,
+          "painting_artist": 0.0,
+          "us_state_capital": 0.75
+        }
+      },
+      "256": {
+        "src_answer": {
+          "acc": 0.46112600536193027,
+          "k": 172,
+          "n": 373,
+          "ci95": [
+            0.41119037055805696,
+            0.5118542189989347
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.10723860589812333,
+          "k": 40,
+          "n": 373,
+          "ci95": [
+            0.07974632487699347,
+            0.14273866616433534
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.27906976744186046,
+          "company_founder": 1.0,
+          "country_capital": 0.9302325581395349,
+          "element_symbol": 0.7209302325581395,
+          "landmark_country": 0.8837209302325582,
+          "lre_company_hq": 0.20930232558139536,
+          "lre_country_capital_city": 0.5833333333333334,
+          "lre_country_largest_city": 0.5,
+          "lre_food_from_country": 0.5,
+          "lre_person_father": 0.0,
+          "lre_person_mother": 0.027777777777777776,
+          "movie_director": 0.4186046511627907,
+          "painting_artist": 0.5,
+          "us_state_capital": 0.75
+        }
+      },
+      "512": {
+        "src_answer": {
+          "acc": 0.514745308310992,
+          "k": 192,
+          "n": 373,
+          "ci95": [
+            0.4641335505894645,
+            0.5650564326820214
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.10455764075067024,
+          "k": 39,
+          "n": 373,
+          "ci95": [
+            0.07743301823135212,
+            0.13974470312425194
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.37209302325581395,
+          "company_founder": 1.0,
+          "country_capital": 0.9302325581395349,
+          "element_symbol": 0.7209302325581395,
+          "landmark_country": 0.8604651162790697,
+          "lre_company_hq": 0.2558139534883721,
+          "lre_country_capital_city": 0.5833333333333334,
+          "lre_country_largest_city": 0.8333333333333334,
+          "lre_food_from_country": 0.5,
+          "lre_person_father": 0.023255813953488372,
+          "lre_person_mother": 0.05555555555555555,
+          "movie_director": 0.6046511627906976,
+          "painting_artist": 0.5,
+          "us_state_capital": 1.0
+        }
+      },
+      "1024": {
+        "src_answer": {
+          "acc": 0.5281501340482574,
+          "k": 197,
+          "n": 373,
+          "ci95": [
+            0.47745924675059587,
+            0.5782670849495137
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.10723860589812333,
+          "k": 40,
+          "n": 373,
+          "ci95": [
+            0.07974632487699347,
+            0.14273866616433534
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.46511627906976744,
+          "company_founder": 1.0,
+          "country_capital": 0.9069767441860465,
+          "element_symbol": 0.7209302325581395,
+          "landmark_country": 0.8604651162790697,
+          "lre_company_hq": 0.2558139534883721,
+          "lre_country_capital_city": 0.5833333333333334,
+          "lre_country_largest_city": 0.6666666666666666,
+          "lre_food_from_country": 1.0,
+          "lre_person_father": 0.023255813953488372,
+          "lre_person_mother": 0.027777777777777776,
+          "movie_director": 0.6511627906976745,
+          "painting_artist": 1.0,
+          "us_state_capital": 1.0
+        }
+      }
+    }
+  },
+  "geometry": {
+    "rotation": {
+      "mean_cos": 0.9945191144943237,
+      "nn_top1": 0.991983950138092,
+      "rel_err": 0.00806029699742794,
+      "n": 499
+    },
+    "shuffled": {
+      "mean_cos": -0.745822548866272,
+      "nn_top1": 0.0,
+      "rel_err": 1.9901165962219238,
+      "n": 499
+    }
+  },
+  "summary": {
+    "rotation": 0.5737265415549598,
+    "rotation_ci95": [
+      0.5230379564902302,
+      0.6229119598671996
+    ],
+    "self_swap": 0.5683646112600537,
+    "fraction_of_self_swap": 1.009433962264151,
+    "shuffled_mean": 0.0016085790884718498,
+    "shuffled_max": 0.013404825737265416,
+    "random_max": 0.0,
+    "no_patch": 0.0,
+    "mean_key": 0.002680965147453083,
+    "pca": {
+      "64": 0.13941018766756033,
+      "128": 0.36193029490616624,
+      "256": 0.46112600536193027,
+      "512": 0.514745308310992,
+      "1024": 0.5281501340482574
+    },
+    "rotation_by_relation": {
+      "book_author": 0.5581395348837209,
+      "company_founder": 1.0,
+      "country_capital": 0.9069767441860465,
+      "element_symbol": 0.7674418604651163,
+      "landmark_country": 0.8837209302325582,
+      "lre_company_hq": 0.27906976744186046,
+      "lre_country_capital_city": 0.6666666666666666,
+      "lre_country_largest_city": 0.6666666666666666,
+      "lre_food_from_country": 1.0,
+      "lre_person_father": 0.0,
+      "lre_person_mother": 0.05555555555555555,
+      "movie_director": 0.8372093023255814,
+      "painting_artist": 1.0,
+      "us_state_capital": 1.0
+    },
+    "self_swap_by_relation": {
+      "book_author": 0.5813953488372093,
+      "company_founder": 1.0,
+      "country_capital": 0.9069767441860465,
+      "element_symbol": 0.7674418604651163,
+      "landmark_country": 0.8837209302325582,
+      "lre_company_hq": 0.2558139534883721,
+      "lre_country_capital_city": 0.6666666666666666,
+      "lre_country_largest_city": 0.6666666666666666,
+      "lre_food_from_country": 1.0,
+      "lre_person_father": 0.0,
+      "lre_person_mother": 0.05555555555555555,
+      "movie_director": 0.7906976744186046,
+      "painting_artist": 1.0,
+      "us_state_capital": 1.0
+    },
+    "exit_gate_pass": true
+  }
+}

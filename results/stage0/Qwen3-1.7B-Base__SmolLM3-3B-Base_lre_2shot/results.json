@@ -1,0 +1,1454 @@
+{
+  "config": {
+    "donor": "Qwen/Qwen3-1.7B-Base",
+    "recipient": "HuggingFaceTB/SmolLM3-3B-Base",
+    "out": null,
+    "relations": null,
+    "lre_dir": "data/lre",
+    "calibration_only": "lre_person_father,lre_person_mother",
+    "few_shot": 2,
+    "max_facts_per_relation": 0,
+    "max_templates": 3,
+    "batch_size": 32,
+    "max_new_tokens": 8,
+    "depth_lo": 0.15,
+    "depth_hi": 0.5,
+    "grid_points": 6,
+    "n_val_swaps": 200,
+    "n_test_swaps": 600,
+    "shuffle_seeds": 10,
+    "random_seeds": 3,
+    "pca_ks": "64,128,256,512,1024",
+    "seed": 0,
+    "trust_remote_code": false,
+    "cache_dir": "results/activations",
+    "assume_known": false
+  },
+  "n_known_both": 3684,
+  "split": {
+    "train": 2194,
+    "val": 742,
+    "test": 748
+  },
+  "n_calibration_keys": 5559,
+  "calibration_rank": 2048,
+  "layers": {
+    "la": 12,
+    "lb": 11,
+    "nA": 28,
+    "nB": 36
+  },
+  "scale_s": 0.04879213124513626,
+  "sweep": [
+    {
+      "la": 4,
+      "lb": 5,
+      "val_acc": 0.36,
+      "self_val": 0.84
+    },
+    {
+      "la": 6,
+      "lb": 5,
+      "val_acc": 0.465,
+      "self_val": 0.84
+    },
+    {
+      "la": 8,
+      "lb": 5,
+      "val_acc": 0.52,
+      "self_val": 0.84
+    },
+    {
+      "la": 10,
+      "lb": 5,
+      "val_acc": 0.535,
+      "self_val": 0.84
+    },
+    {
+      "la": 12,
+      "lb": 5,
+      "val_acc": 0.56,
+      "self_val": 0.84
+    },
+    {
+      "la": 14,
+      "lb": 5,
+      "val_acc": 0.565,
+      "self_val": 0.84
+    },
+    {
+      "la": 4,
+      "lb": 8,
+      "val_acc": 0.385,
+      "self_val": 0.87
+    },
+    {
+      "la": 6,
+      "lb": 8,
+      "val_acc": 0.5,
+      "self_val": 0.87
+    },
+    {
+      "la": 8,
+      "lb": 8,
+      "val_acc": 0.63,
+      "self_val": 0.87
+    },
+    {
+      "la": 10,
+      "lb": 8,
+      "val_acc": 0.66,
+      "self_val": 0.87
+    },
+    {
+      "la": 12,
+      "lb": 8,
+      "val_acc": 0.665,
+      "self_val": 0.87
+    },
+    {
+      "la": 14,
+      "lb": 8,
+      "val_acc": 0.695,
+      "self_val": 0.87
+    },
+    {
+      "la": 4,
+      "lb": 11,
+      "val_acc": 0.34,
+      "self_val": 0.85
+    },
+    {
+      "la": 6,
+      "lb": 11,
+      "val_acc": 0.48,
+      "self_val": 0.85
+    },
+    {
+      "la": 8,
+      "lb": 11,
+      "val_acc": 0.63,
+      "self_val": 0.85
+    },
+    {
+      "la": 10,
+      "lb": 11,
+      "val_acc": 0.68,
+      "self_val": 0.85
+    },
+    {
+      "la": 12,
+      "lb": 11,
+      "val_acc": 0.7,
+      "self_val": 0.85
+    },
+    {
+      "la": 14,
+      "lb": 11,
+      "val_acc": 0.67,
+      "self_val": 0.85
+    },
+    {
+      "la": 4,
+      "lb": 14,
+      "val_acc": 0.34,
+      "self_val": 0.825
+    },
+    {
+      "la": 6,
+      "lb": 14,
+      "val_acc": 0.425,
+      "self_val": 0.825
+    },
+    {
+      "la": 8,
+      "lb": 14,
+      "val_acc": 0.565,
+      "self_val": 0.825
+    },
+    {
+      "la": 10,
+      "lb": 14,
+      "val_acc": 0.615,
+      "self_val": 0.825
+    },
+    {
+      "la": 12,
+      "lb": 14,
+      "val_acc": 0.64,
+      "self_val": 0.825
+    },
+    {
+      "la": 14,
+      "lb": 14,
+      "val_acc": 0.605,
+      "self_val": 0.825
+    },
+    {
+      "la": 4,
+      "lb": 17,
+      "val_acc": 0.31,
+      "self_val": 0.765
+    },
+    {
+      "la": 6,
+      "lb": 17,
+      "val_acc": 0.415,
+      "self_val": 0.765
+    },
+    {
+      "la": 8,
+      "lb": 17,
+      "val_acc": 0.54,
+      "self_val": 0.765
+    },
+    {
+      "la": 10,
+      "lb": 17,
+      "val_acc": 0.585,
+      "self_val": 0.765
+    },
+    {
+      "la": 12,
+      "lb": 17,
+      "val_acc": 0.565,
+      "self_val": 0.765
+    },
+    {
+      "la": 14,
+      "lb": 17,
+      "val_acc": 0.55,
+      "self_val": 0.765
+    }
+  ],
+  "test": {
+    "rotation": {
+      "src_answer": {
+        "acc": 0.6376518218623481,
+        "k": 315,
+        "n": 494,
+        "ci95": [
+          0.594351693607541,
+          0.6788275666230221
+        ]
+      },
+      "tgt_answer": {
+        "acc": 0.11740890688259109,
+        "k": 58,
+        "n": 494,
+        "ci95": [
+          0.0919299948144848,
+          0.14879235542703778
+        ]
+      },
+      "by_relation": {
+        "book_author": 0.78125,
+        "company_founder": 1.0,
+        "country_capital": 0.9375,
+        "element_symbol": 1.0,
+        "landmark_country": 0.625,
+        "lre_city_in_country": 0.59375,
+        "lre_company_ceo": 0.0625,
+        "lre_company_hq": 0.4375,
+        "lre_country_capital_city": 1.0,
+        "lre_country_currency": 1.0,
+        "lre_country_largest_city": 1.0,
+        "lre_food_from_country": 1.0,
+        "lre_person_band_lead_singer": 1.0,
+        "lre_person_university": 0.0,
+        "lre_pokemon_evolutions": 0.0,
+        "lre_superhero_person": 0.15625,
+        "movie_director": 0.40625,
+        "painting_artist": 0.32,
+        "us_state_capital": 0.96875
+      },
+      "examples": [
+        {
+          "source": "Tim Hunter",
+          "target_prompt": "Superman's secret identity is Clark Kent.\nBatman's secret identity is Bruce Wayne.\nWonder Woman's secret identity is",
+          "gen": " ...\nThe answer is: Wonder Woman's",
+          "hit": false
+        },
+        {
+          "source": "Stonehenge",
+          "target_prompt": "The Eiffel Tower is located in the country of France.\nThe Colosseum is located in the country of Italy.\nThe Petronas Towers is located in the country of",
+          "gen": " Malaysia.\nThe Great Wall of China is",
+          "hit": false
+        },
+        {
+          "source": "cesium",
+          "target_prompt": "The chemical symbol for hydrogen is H.\nThe chemical symbol for helium is He.\nThe chemical symbol for krypton is",
+          "gen": " Cs.\nThe chemical symbol for lithium is",
+          "hit": true
+        },
+        {
+          "source": "Wisconsin",
+          "target_prompt": "The capital of the U.S. state of Alabama is Montgomery.\nThe capital of the U.S. state of Alaska is Juneau.\nThe capital of the U.S. state of Oregon is",
+          "gen": " Madison.\nThe capital of the U.S",
+          "hit": true
+        },
+        {
+          "source": "Rattata",
+          "target_prompt": "Bulbasaur evolves into a Ivysaur.\nCharmander evolves into a Charmeleon.\nSandshrew evolves into a",
+          "gen": " Sandslash.\nPidgey evolves into",
+          "hit": false
+        },
+        {
+          "source": "Brazil",
+          "target_prompt": "The official currency of United States is the Dollar.\nThe official currency of United Kingdom is the Pound.\nThe official currency of China is the",
+          "gen": " Real.\nThe official currency of Canada is",
+          "hit": true
+        },
+        {
+          "source": "The Golden Gate Bridge",
+          "target_prompt": "The Eiffel Tower is located in the country of France.\nThe Colosseum is located in the country of Italy.\nThe Forbidden City is located in the country of",
+          "gen": " the United States.\nThe Great Wall of",
+          "hit": true
+        },
+        {
+          "source": "Cisco Systems",
+          "target_prompt": "Alphabet's CEO is Sundar Pichai.\nTesla's CEO is Elon Musk.\nValve Corporation's CEO is",
+          "gen": " Gabe Newell.\nAnd now,",
+          "hit": false
+        },
+        {
+          "source": "Japan",
+          "target_prompt": "The official currency of United States is the Dollar.\nThe official currency of United Kingdom is the Pound.\nThe official currency of Australia is the",
+          "gen": " Yen.\nThe official currency of India is",
+          "hit": true
+        },
+        {
+          "source": "India",
+          "target_prompt": "The largest city in United States is New York City.\nThe largest city in China is Shanghai.\nThe largest city in Brazil is",
+          "gen": " Mumbai.\nThe largest city in Russia is",
+          "hit": true
+        },
+        {
+          "source": "China",
+          "target_prompt": "The capital city of United States is Washington D.C..\nThe capital city of Canada is Ottawa.\nThe capital city of India is",
+          "gen": " Beijing.\nThe capital city of India is",
+          "hit": true
+        },
+        {
+          "source": "West Virginia",
+          "target_prompt": "The capital of the U.S. state of Alabama is Montgomery.\nThe capital of the U.S. state of Alaska is Juneau.\nThe capital of the U.S. state of New York is",
+          "gen": " Harrisburg.\nThe capital of the U",
+          "hit": false
+        },
+        {
+          "source": "Ganger Rolf ASA",
+          "target_prompt": "Monell Chemical Senses Center is headquartered in the city of Philadelphia.\nMajorette is headquartered in the city of Lyon.\nCadillac is headquartered in the city of",
+          "gen": " Oslo.\nThe city of Philadelphia is located",
+          "hit": true
+        },
+        {
+          "source": "The Golden Gate Bridge",
+          "target_prompt": "The Eiffel Tower is located in the country of France.\nThe Colosseum is located in the country of Italy.\nMount Fuji is located in the country of",
+          "gen": " the United States.\nThe Great Wall of",
+          "hit": true
+        },
+        {
+          "source": "Stonehenge",
+          "target_prompt": "The Eiffel Tower is located in the country of France.\nThe Colosseum is located in the country of Italy.\nThe Forbidden City is located in the country of",
+          "gen": " England.\nThe Great Wall of China is",
+          "hit": true
+        },
+        {
+          "source": "On the Road",
+          "target_prompt": "The book 1984 was written by George Orwell.\nThe book Pride and Prejudice was written by Jane Austen.\nThe book The Adventures of Tom Sawyer was written by",
+          "gen": " Jack Kerouac.\nThe book The",
+          "hit": true
+        },
+        {
+          "source": "Cape Town",
+          "target_prompt": "New York City is part of United States.\nRio de Janeiro is part of Brazil.\nSan Juan is part of",
+          "gen": " South Africa.\nNew York City is a",
+          "hit": true
+        },
+        {
+          "source": "BlackRock",
+          "target_prompt": "Alphabet's CEO is Sundar Pichai.\nTesla's CEO is Elon Musk.\nAmazon Web Services's CEO is",
+          "gen": " Jay Powell.\nFacebook's CEO is Mark",
+          "hit": false
+        },
+        {
+          "source": "Twitter",
+          "target_prompt": "The company Microsoft was founded by Bill Gates.\nThe company Apple was founded by Steve Jobs.\nThe company Intel was founded by",
+          "gen": " Jack Dorsey.\nThe company Google was",
+          "hit": true
+        },
+        {
+          "source": "Nike",
+          "target_prompt": "The company Microsoft was founded by Bill Gates.\nThe company Apple was founded by Steve Jobs.\nThe company Twitter was founded by",
+          "gen": " Phil Knight.\nThe company Google was founded",
+          "hit": true
+        },
+        {
+          "source": "Green Arrow",
+          "target_prompt": "Superman's secret identity is Clark Kent.\nBatman's secret identity is Bruce Wayne.\nShazam's secret identity is",
+          "gen": " Barry Allen.\nThe Flash's secret identity",
+          "hit": false
+        },
+        {
+          "source": "Japan",
+          "target_prompt": "The capital city of United States is Washington D.C..\nThe capital city of Canada is Ottawa.\nThe capital city of Russia is",
+          "gen": " Tokyo.\nThe capital city of India is",
+          "hit": true
+        },
+        {
+          "source": "Intel",
+          "target_prompt": "The company Microsoft was founded by Bill Gates.\nThe company Apple was founded by Steve Jobs.\nThe company Twitter was founded by",
+          "gen": " Gordon Moore.\nThe company Google was founded",
+          "hit": true
+        },
+        {
+          "source": "Wisconsin",
+          "target_prompt": "The capital of the U.S. state of Alabama is Montgomery.\nThe capital of the U.S. state of Alaska is Juneau.\nThe capital of the U.S. state of Oklahoma is",
+          "gen": " Madison.\nThe capital of the U.S",
+          "hit": true
+        },
+        {
+          "source": "Activision Blizzard",
+          "target_prompt": "Alphabet's CEO is Sundar Pichai.\nTesla's CEO is Elon Musk.\nUber Technology's CEO is",
+          "gen": " Travis Kalanick.\nFacebook's CEO",
+          "hit": false
+        },
+        {
+          "source": "The School of Athens",
+          "target_prompt": "The painting the Mona Lisa was painted by Leonardo da Vinci.\nThe painting The Starry Night was painted by Vincent van Gogh.\nThe painting The Last Supper was painted by",
+          "gen": " Raphael.\nThe painting The Birth of Venus",
+          "hit": true
+        },
+        {
+          "source": "Middlemarch",
+          "target_prompt": "The book 1984 was written by George Orwell.\nThe book Pride and Prejudice was written by Jane Austen.\nThe book The Art of War was written by",
+          "gen": " Thomas Hardy.\nThe book The Art of",
+          "hit": false
+        },
+        {
+          "source": "Oregon",
+          "target_prompt": "The capital of the U.S. state of Alabama is Montgomery.\nThe capital of the U.S. state of Alaska is Juneau.\nThe capital of the U.S. state of West Virginia is",
+          "gen": " Salem.\nThe capital of the U.S",
+          "hit": true
+        },
+        {
+          "source": "West Virginia",
+          "target_prompt": "The capital of the U.S. state of Alabama is Montgomery.\nThe capital of the U.S. state of Alaska is Juneau.\nThe capital of the U.S. state of Delaware is",
+          "gen": " Charleston.\nThe capital of the U.S",
+          "hit": true
+        },
+        {
+          "source": "The Petronas Towers",
+          "target_prompt": "The Eiffel Tower is located in the country of France.\nThe Colosseum is located in the country of Italy.\nThe Potala Palace is located in the country of",
+          "gen": " China.\nThe Great Wall of China is",
+          "hit": false
+        },
+        {
+          "source": "Wisconsin",
+          "target_prompt": "The capital of the U.S. state of Alabama is Montgomery.\nThe capital of the U.S. state of Alaska is Juneau.\nThe capital of the U.S. state of Delaware is",
+          "gen": " Madison.\nThe capital of the U.S",
+          "hit": true
+        },
+        {
+          "source": "India",
+          "target_prompt": "The capital city of United States is Washington D.C..\nThe capital city of Canada is Ottawa.\nThe capital city of Japan is",
+          "gen": " New Delhi.\nThe capital city of Australia",
+          "hit": true
+        },
+        {
+          "source": "BlackRock",
+          "target_prompt": "Alphabet's CEO is Sundar Pichai.\nTesla's CEO is Elon Musk.\nApple's CEO is",
+          "gen": " Jamie Dimon.\nFacebook's CEO is",
+          "hit": false
+        },
+        {
+          "source": "Panama City",
+          "target_prompt": "New York City is part of United States.\nRio de Janeiro is part of Brazil.\nCape Town is part of",
+          "gen": " United States.\nNew York City is a",
+          "hit": false
+        },
+        {
+          "source": "Django Unchained",
+          "target_prompt": "The film Jaws was directed by Steven Spielberg.\nThe film The Godfather was directed by Francis Ford Coppola.\nThe film Annie Hall was directed by",
+          "gen": " Steven Spielberg.\nThe film The Godfather",
+          "hit": false
+        },
+        {
+          "source": "Delaware",
+          "target_prompt": "The capital of the U.S. state of Alabama is Montgomery.\nThe capital of the U.S. state of Alaska is Juneau.\nThe capital of the U.S. state of Oklahoma is",
+          "gen": " Dover.\nThe capital of the U.S",
+          "hit": true
+        },
+        {
+          "source": "cesium",
+          "target_prompt": "The chemical symbol for hydrogen is H.\nThe chemical symbol for helium is He.\nThe chemical symbol for radon is",
+          "gen": " Cs.\nThe chemical symbol for sodium is",
+          "hit": true
+        },
+        {
+          "source": "Bangladesh",
+          "target_prompt": "The capital of France is Paris.\nThe capital of Germany is Berlin.\nThe capital of Chile is",
+          "gen": " Dhaka.\nThe capital of India is",
+          "hit": true
+        },
+        {
+          "source": "Washington",
+          "target_prompt": "The capital of the U.S. state of Alabama is Montgomery.\nThe capital of the U.S. state of Alaska is Juneau.\nThe capital of the U.S. state of Delaware is",
+          "gen": " Olympia.\nThe capital of the U.S",
+          "hit": true
+        },
+        {
+          "source": "Nidoran\u2642",
+          "target_prompt": "Bulbasaur evolves into a Ivysaur.\nCharmander evolves into a Charmeleon.\nMankey evolves into a",
+          "gen": " Manaphy.\nPikachu evolves",
+          "hit": false
+        }
+      ]
+    },
+    "self_swap": {
+      "src_answer": {
+        "acc": 0.8238866396761133,
+        "k": 407,
+        "n": 494,
+        "ci95": [
+          0.7878330456066553,
+          0.854941684347611
+        ]
+      },
+      "tgt_answer": {
+        "acc": 0.08097165991902834,
+        "k": 40,
+        "n": 494,
+        "ci95": [
+          0.06002491496476062,
+          0.10838527815690699
+        ]
+      },
+      "by_relation": {
+        "book_author": 0.96875,
+        "company_founder": 1.0,
+        "country_capital": 0.96875,
+        "element_symbol": 1.0,
+        "landmark_country": 0.78125,
+        "lre_city_in_country": 0.71875,
+        "lre_company_ceo": 0.4375,
+        "lre_company_hq": 0.625,
+        "lre_country_capital_city": 1.0,
+        "lre_country_currency": 0.96875,
+        "lre_country_largest_city": 1.0,
+        "lre_food_from_country": 1.0,
+        "lre_person_band_lead_singer": 1.0,
+        "lre_person_university": 1.0,
+        "lre_pokemon_evolutions": 0.21875,
+        "lre_superhero_person": 0.8125,
+        "movie_director": 0.9375,
+        "painting_artist": 0.8,
+        "us_state_capital": 1.0
+      }
+    },
+    "no_patch": {
+      "src_answer": {
+        "acc": 0.0,
+        "k": 0,
+        "n": 494,
+        "ci95": [
+          0.0,
+          0.0077165106331009686
+        ]
+      },
+      "tgt_answer": {
+        "acc": 1.0,
+        "k": 494,
+        "n": 494,
+        "ci95": [
+          0.9922834893668989,
+          0.9999999999999999
+        ]
+      },
+      "by_relation": {
+        "book_author": 0.0,
+        "company_founder": 0.0,
+        "country_capital": 0.0,
+        "element_symbol": 0.0,
+        "landmark_country": 0.0,
+        "lre_city_in_country": 0.0,
+        "lre_company_ceo": 0.0,
+        "lre_company_hq": 0.0,
+        "lre_country_capital_city": 0.0,
+        "lre_country_currency": 0.0,
+        "lre_country_largest_city": 0.0,
+        "lre_food_from_country": 0.0,
+        "lre_person_band_lead_singer": 0.0,
+        "lre_person_university": 0.0,
+        "lre_pokemon_evolutions": 0.0,
+        "lre_superhero_person": 0.0,
+        "movie_director": 0.0,
+        "painting_artist": 0.0,
+        "us_state_capital": 0.0
+      }
+    },
+    "mean_key": {
+      "src_answer": {
+        "acc": 0.0020242914979757085,
+        "k": 1,
+        "n": 494,
+        "ci95": [
+          0.00035741737876220786,
+          0.011376435316552925
+        ]
+      },
+      "tgt_answer": {
+        "acc": 0.34210526315789475,
+        "k": 169,
+        "n": 494,
+        "ci95": [
+          0.30163152882135186,
+          0.3850157903259431
+        ]
+      },
+      "by_relation": {
+        "book_author": 0.0,
+        "company_founder": 0.0,
+        "country_capital": 0.0,
+        "element_symbol": 0.0,
+        "landmark_country": 0.0,
+        "lre_city_in_country": 0.0,
+        "lre_company_ceo": 0.0,
+        "lre_company_hq": 0.0,
+        "lre_country_capital_city": 0.0,
+        "lre_country_currency": 0.0,
+        "lre_country_largest_city": 0.0,
+        "lre_food_from_country": 0.0,
+        "lre_person_band_lead_singer": 0.0,
+        "lre_person_university": 0.0,
+        "lre_pokemon_evolutions": 0.0,
+        "lre_superhero_person": 0.0,
+        "movie_director": 0.03125,
+        "painting_artist": 0.0,
+        "us_state_capital": 0.0
+      }
+    },
+    "random_rotation": [
+      {
+        "src_answer": {
+          "acc": 0.016194331983805668,
+          "k": 8,
+          "n": 494,
+          "ci95": [
+            0.008228157903567736,
+            0.031627089227246566
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.291497975708502,
+          "k": 144,
+          "n": 494,
+          "ci95": [
+            0.2531537155815092,
+            0.3330600520104316
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.03125,
+          "company_founder": 0.0,
+          "country_capital": 0.0,
+          "element_symbol": 0.125,
+          "landmark_country": 0.0,
+          "lre_city_in_country": 0.0,
+          "lre_company_ceo": 0.0,
+          "lre_company_hq": 0.0,
+          "lre_country_capital_city": 0.0,
+          "lre_country_currency": 0.0,
+          "lre_country_largest_city": 0.0,
+          "lre_food_from_country": 0.0,
+          "lre_person_band_lead_singer": 0.0,
+          "lre_person_university": 0.0,
+          "lre_pokemon_evolutions": 0.0,
+          "lre_superhero_person": 0.0,
+          "movie_director": 0.09375,
+          "painting_artist": 0.0,
+          "us_state_capital": 0.0
+        }
+      },
+      {
+        "src_answer": {
+          "acc": 0.004048582995951417,
+          "k": 2,
+          "n": 494,
+          "ci95": [
+            0.0011109472540055017,
+            0.014640247503523798
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.2874493927125506,
+          "k": 142,
+          "n": 494,
+          "ci95": [
+            0.24930005723611762,
+            0.3288790262313948
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.0,
+          "company_founder": 0.0,
+          "country_capital": 0.0,
+          "element_symbol": 0.0,
+          "landmark_country": 0.03125,
+          "lre_city_in_country": 0.0,
+          "lre_company_ceo": 0.0,
+          "lre_company_hq": 0.0,
+          "lre_country_capital_city": 0.0,
+          "lre_country_currency": 0.0,
+          "lre_country_largest_city": 0.0,
+          "lre_food_from_country": 0.0,
+          "lre_person_band_lead_singer": 0.0,
+          "lre_person_university": 0.0,
+          "lre_pokemon_evolutions": 0.0,
+          "lre_superhero_person": 0.0,
+          "movie_director": 0.03125,
+          "painting_artist": 0.0,
+          "us_state_capital": 0.0
+        }
+      },
+      {
+        "src_answer": {
+          "acc": 0.010121457489878543,
+          "k": 5,
+          "n": 494,
+          "ci95": [
+            0.004330749410765231,
+            0.023472471533406564
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.31376518218623484,
+          "k": 155,
+          "n": 494,
+          "ci95": [
+            0.2744155272941747,
+            0.35598900298212205
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.0,
+          "company_founder": 0.0,
+          "country_capital": 0.0,
+          "element_symbol": 0.0,
+          "landmark_country": 0.0625,
+          "lre_city_in_country": 0.0,
+          "lre_company_ceo": 0.0,
+          "lre_company_hq": 0.03125,
+          "lre_country_capital_city": 0.0,
+          "lre_country_currency": 0.0,
+          "lre_country_largest_city": 0.03125,
+          "lre_food_from_country": 0.0,
+          "lre_person_band_lead_singer": 0.0,
+          "lre_person_university": 0.0,
+          "lre_pokemon_evolutions": 0.0,
+          "lre_superhero_person": 0.0,
+          "movie_director": 0.03125,
+          "painting_artist": 0.0,
+          "us_state_capital": 0.0
+        }
+      }
+    ],
+    "shuffled_procrustes": [
+      {
+        "src_answer": {
+          "acc": 0.0,
+          "k": 0,
+          "n": 494,
+          "ci95": [
+            0.0,
+            0.0077165106331009686
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.3076923076923077,
+          "k": 152,
+          "n": 494,
+          "ci95": [
+            0.2686058707898946,
+            0.3497466332997595
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.0,
+          "company_founder": 0.0,
+          "country_capital": 0.0,
+          "element_symbol": 0.0,
+          "landmark_country": 0.0,
+          "lre_city_in_country": 0.0,
+          "lre_company_ceo": 0.0,
+          "lre_company_hq": 0.0,
+          "lre_country_capital_city": 0.0,
+          "lre_country_currency": 0.0,
+          "lre_country_largest_city": 0.0,
+          "lre_food_from_country": 0.0,
+          "lre_person_band_lead_singer": 0.0,
+          "lre_person_university": 0.0,
+          "lre_pokemon_evolutions": 0.0,
+          "lre_superhero_person": 0.0,
+          "movie_director": 0.0,
+          "painting_artist": 0.0,
+          "us_state_capital": 0.0
+        }
+      },
+      {
+        "src_answer": {
+          "acc": 0.010121457489878543,
+          "k": 5,
+          "n": 494,
+          "ci95": [
+            0.004330749410765231,
+            0.023472471533406564
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.2773279352226721,
+          "k": 137,
+          "n": 494,
+          "ci95": [
+            0.23968283472844065,
+            0.318409538428001
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.0,
+          "company_founder": 0.0,
+          "country_capital": 0.0,
+          "element_symbol": 0.0,
+          "landmark_country": 0.0625,
+          "lre_city_in_country": 0.09375,
+          "lre_company_ceo": 0.0,
+          "lre_company_hq": 0.0,
+          "lre_country_capital_city": 0.0,
+          "lre_country_currency": 0.0,
+          "lre_country_largest_city": 0.0,
+          "lre_food_from_country": 0.0,
+          "lre_person_band_lead_singer": 0.0,
+          "lre_person_university": 0.0,
+          "lre_pokemon_evolutions": 0.0,
+          "lre_superhero_person": 0.0,
+          "movie_director": 0.0,
+          "painting_artist": 0.0,
+          "us_state_capital": 0.0
+        }
+      },
+      {
+        "src_answer": {
+          "acc": 0.006072874493927126,
+          "k": 3,
+          "n": 494,
+          "ci95": [
+            0.002067393024918561,
+            0.017701143794824903
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.2692307692307692,
+          "k": 133,
+          "n": 494,
+          "ci95": [
+            0.23200688435536057,
+            0.3100161205522244
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.0,
+          "company_founder": 0.0,
+          "country_capital": 0.0,
+          "element_symbol": 0.0,
+          "landmark_country": 0.03125,
+          "lre_city_in_country": 0.0,
+          "lre_company_ceo": 0.0,
+          "lre_company_hq": 0.0,
+          "lre_country_capital_city": 0.0,
+          "lre_country_currency": 0.0,
+          "lre_country_largest_city": 0.0,
+          "lre_food_from_country": 0.5,
+          "lre_person_band_lead_singer": 0.0,
+          "lre_person_university": 0.0,
+          "lre_pokemon_evolutions": 0.0,
+          "lre_superhero_person": 0.0,
+          "movie_director": 0.03125,
+          "painting_artist": 0.0,
+          "us_state_capital": 0.0
+        }
+      },
+      {
+        "src_answer": {
+          "acc": 0.012145748987854251,
+          "k": 6,
+          "n": 494,
+          "ci95": [
+            0.00557799363201756,
+            0.026242569374368405
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.305668016194332,
+          "k": 151,
+          "n": 494,
+          "ci95": [
+            0.26667112503636414,
+            0.34766403699107584
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.0,
+          "company_founder": 0.0,
+          "country_capital": 0.0,
+          "element_symbol": 0.0,
+          "landmark_country": 0.0,
+          "lre_city_in_country": 0.0,
+          "lre_company_ceo": 0.0,
+          "lre_company_hq": 0.0,
+          "lre_country_capital_city": 0.0,
+          "lre_country_currency": 0.0,
+          "lre_country_largest_city": 0.0,
+          "lre_food_from_country": 0.0,
+          "lre_person_band_lead_singer": 0.0,
+          "lre_person_university": 0.0,
+          "lre_pokemon_evolutions": 0.0,
+          "lre_superhero_person": 0.03125,
+          "movie_director": 0.03125,
+          "painting_artist": 0.0,
+          "us_state_capital": 0.125
+        }
+      },
+      {
+        "src_answer": {
+          "acc": 0.010121457489878543,
+          "k": 5,
+          "n": 494,
+          "ci95": [
+            0.004330749410765231,
+            0.023472471533406564
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.29554655870445345,
+          "k": 146,
+          "n": 494,
+          "ci95": [
+            0.2570111704631649,
+            0.3372372812532043
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.0,
+          "company_founder": 0.0,
+          "country_capital": 0.0,
+          "element_symbol": 0.03125,
+          "landmark_country": 0.03125,
+          "lre_city_in_country": 0.0,
+          "lre_company_ceo": 0.0,
+          "lre_company_hq": 0.0625,
+          "lre_country_capital_city": 0.0,
+          "lre_country_currency": 0.0,
+          "lre_country_largest_city": 0.03125,
+          "lre_food_from_country": 0.0,
+          "lre_person_band_lead_singer": 0.0,
+          "lre_person_university": 0.0,
+          "lre_pokemon_evolutions": 0.0,
+          "lre_superhero_person": 0.0,
+          "movie_director": 0.0,
+          "painting_artist": 0.0,
+          "us_state_capital": 0.0
+        }
+      },
+      {
+        "src_answer": {
+          "acc": 0.004048582995951417,
+          "k": 2,
+          "n": 494,
+          "ci95": [
+            0.0011109472540055017,
+            0.014640247503523798
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.2813765182186235,
+          "k": 139,
+          "n": 494,
+          "ci95": [
+            0.24352679167061622,
+            0.32260026561025373
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.0,
+          "company_founder": 0.0,
+          "country_capital": 0.0,
+          "element_symbol": 0.0,
+          "landmark_country": 0.0,
+          "lre_city_in_country": 0.0,
+          "lre_company_ceo": 0.0,
+          "lre_company_hq": 0.03125,
+          "lre_country_capital_city": 0.0,
+          "lre_country_currency": 0.0,
+          "lre_country_largest_city": 0.0,
+          "lre_food_from_country": 0.0,
+          "lre_person_band_lead_singer": 0.0,
+          "lre_person_university": 0.0,
+          "lre_pokemon_evolutions": 0.0,
+          "lre_superhero_person": 0.0,
+          "movie_director": 0.03125,
+          "painting_artist": 0.0,
+          "us_state_capital": 0.0
+        }
+      },
+      {
+        "src_answer": {
+          "acc": 0.006072874493927126,
+          "k": 3,
+          "n": 494,
+          "ci95": [
+            0.002067393024918561,
+            0.017701143794824903
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.3117408906882591,
+          "k": 154,
+          "n": 494,
+          "ci95": [
+            0.27247807674837154,
+            0.3539091114657109
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.0,
+          "company_founder": 0.0,
+          "country_capital": 0.0,
+          "element_symbol": 0.0,
+          "landmark_country": 0.0,
+          "lre_city_in_country": 0.0,
+          "lre_company_ceo": 0.0,
+          "lre_company_hq": 0.0,
+          "lre_country_capital_city": 0.0,
+          "lre_country_currency": 0.0,
+          "lre_country_largest_city": 0.09375,
+          "lre_food_from_country": 0.0,
+          "lre_person_band_lead_singer": 0.0,
+          "lre_person_university": 0.0,
+          "lre_pokemon_evolutions": 0.0,
+          "lre_superhero_person": 0.0,
+          "movie_director": 0.0,
+          "painting_artist": 0.0,
+          "us_state_capital": 0.0
+        }
+      },
+      {
+        "src_answer": {
+          "acc": 0.012145748987854251,
+          "k": 6,
+          "n": 494,
+          "ci95": [
+            0.00557799363201756,
+            0.026242569374368405
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.3117408906882591,
+          "k": 154,
+          "n": 494,
+          "ci95": [
+            0.27247807674837154,
+            0.3539091114657109
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.0,
+          "company_founder": 0.0,
+          "country_capital": 0.0,
+          "element_symbol": 0.0,
+          "landmark_country": 0.0,
+          "lre_city_in_country": 0.0,
+          "lre_company_ceo": 0.0,
+          "lre_company_hq": 0.0,
+          "lre_country_capital_city": 0.0,
+          "lre_country_currency": 0.0,
+          "lre_country_largest_city": 0.1875,
+          "lre_food_from_country": 0.0,
+          "lre_person_band_lead_singer": 0.0,
+          "lre_person_university": 0.0,
+          "lre_pokemon_evolutions": 0.0,
+          "lre_superhero_person": 0.0,
+          "movie_director": 0.0,
+          "painting_artist": 0.0,
+          "us_state_capital": 0.0
+        }
+      },
+      {
+        "src_answer": {
+          "acc": 0.010121457489878543,
+          "k": 5,
+          "n": 494,
+          "ci95": [
+            0.004330749410765231,
+            0.023472471533406564
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.2874493927125506,
+          "k": 142,
+          "n": 494,
+          "ci95": [
+            0.24930005723611762,
+            0.3288790262313948
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.0,
+          "company_founder": 0.0,
+          "country_capital": 0.0,
+          "element_symbol": 0.0,
+          "landmark_country": 0.03125,
+          "lre_city_in_country": 0.0,
+          "lre_company_ceo": 0.0,
+          "lre_company_hq": 0.0,
+          "lre_country_capital_city": 0.0,
+          "lre_country_currency": 0.0,
+          "lre_country_largest_city": 0.0,
+          "lre_food_from_country": 0.0,
+          "lre_person_band_lead_singer": 0.0,
+          "lre_person_university": 0.0,
+          "lre_pokemon_evolutions": 0.0,
+          "lre_superhero_person": 0.0,
+          "movie_director": 0.125,
+          "painting_artist": 0.0,
+          "us_state_capital": 0.0
+        }
+      },
+      {
+        "src_answer": {
+          "acc": 0.0020242914979757085,
+          "k": 1,
+          "n": 494,
+          "ci95": [
+            0.00035741737876220786,
+            0.011376435316552925
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.2854251012145749,
+          "k": 141,
+          "n": 494,
+          "ci95": [
+            0.24737466639453953,
+            0.32678707501075877
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.0,
+          "company_founder": 0.0,
+          "country_capital": 0.0,
+          "element_symbol": 0.0,
+          "landmark_country": 0.0,
+          "lre_city_in_country": 0.0,
+          "lre_company_ceo": 0.0,
+          "lre_company_hq": 0.03125,
+          "lre_country_capital_city": 0.0,
+          "lre_country_currency": 0.0,
+          "lre_country_largest_city": 0.0,
+          "lre_food_from_country": 0.0,
+          "lre_person_band_lead_singer": 0.0,
+          "lre_person_university": 0.0,
+          "lre_pokemon_evolutions": 0.0,
+          "lre_superhero_person": 0.0,
+          "movie_director": 0.0,
+          "painting_artist": 0.0,
+          "us_state_capital": 0.0
+        }
+      }
+    ],
+    "pca": {
+      "64": {
+        "src_answer": {
+          "acc": 0.3441295546558704,
+          "k": 170,
+          "n": 494,
+          "ci95": [
+            0.30358191617020464,
+            0.38708274503930445
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.1862348178137652,
+          "k": 92,
+          "n": 494,
+          "ci95": [
+            0.1543731935334384,
+            0.22293878682336585
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.28125,
+          "company_founder": 0.25,
+          "country_capital": 0.5625,
+          "element_symbol": 0.34375,
+          "landmark_country": 0.40625,
+          "lre_city_in_country": 0.0625,
+          "lre_company_ceo": 0.0625,
+          "lre_company_hq": 0.21875,
+          "lre_country_capital_city": 0.75,
+          "lre_country_currency": 0.8125,
+          "lre_country_largest_city": 1.0,
+          "lre_food_from_country": 0.5,
+          "lre_person_band_lead_singer": 0.16666666666666666,
+          "lre_person_university": 0.0,
+          "lre_pokemon_evolutions": 0.0,
+          "lre_superhero_person": 0.0,
+          "movie_director": 0.28125,
+          "painting_artist": 0.0,
+          "us_state_capital": 0.375
+        }
+      },
+      "128": {
+        "src_answer": {
+          "acc": 0.52834008097166,
+          "k": 261,
+          "n": 494,
+          "ci95": [
+            0.48426962265904605,
+            0.5719731662119524
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.145748987854251,
+          "k": 72,
+          "n": 494,
+          "ci95": [
+            0.11736623875590971,
+            0.17959890035661116
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.75,
+          "company_founder": 0.4166666666666667,
+          "country_capital": 0.78125,
+          "element_symbol": 0.875,
+          "landmark_country": 0.5625,
+          "lre_city_in_country": 0.4375,
+          "lre_company_ceo": 0.03125,
+          "lre_company_hq": 0.28125,
+          "lre_country_capital_city": 1.0,
+          "lre_country_currency": 1.0,
+          "lre_country_largest_city": 1.0,
+          "lre_food_from_country": 0.5,
+          "lre_person_band_lead_singer": 0.0,
+          "lre_person_university": 0.0,
+          "lre_pokemon_evolutions": 0.0,
+          "lre_superhero_person": 0.03125,
+          "movie_director": 0.21875,
+          "painting_artist": 0.2,
+          "us_state_capital": 0.84375
+        }
+      },
+      "256": {
+        "src_answer": {
+          "acc": 0.6032388663967612,
+          "k": 298,
+          "n": 494,
+          "ci95": [
+            0.5594594621383657,
+            0.6454249830345569
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.12348178137651822,
+          "k": 61,
+          "n": 494,
+          "ci95": [
+            0.09734187120237131,
+            0.15543250522579377
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.78125,
+          "company_founder": 0.9166666666666666,
+          "country_capital": 0.84375,
+          "element_symbol": 0.96875,
+          "landmark_country": 0.625,
+          "lre_city_in_country": 0.5625,
+          "lre_company_ceo": 0.0625,
+          "lre_company_hq": 0.375,
+          "lre_country_capital_city": 1.0,
+          "lre_country_currency": 1.0,
+          "lre_country_largest_city": 1.0,
+          "lre_food_from_country": 1.0,
+          "lre_person_band_lead_singer": 0.6666666666666666,
+          "lre_person_university": 0.0,
+          "lre_pokemon_evolutions": 0.0,
+          "lre_superhero_person": 0.0,
+          "movie_director": 0.34375,
+          "painting_artist": 0.28,
+          "us_state_capital": 1.0
+        }
+      },
+      "512": {
+        "src_answer": {
+          "acc": 0.6275303643724697,
+          "k": 310,
+          "n": 494,
+          "ci95": [
+            0.5840657522597161,
+            0.6690267976597764
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.11336032388663968,
+          "k": 56,
+          "n": 494,
+          "ci95": [
+            0.08833515645027878,
+            0.14435250966681548
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.8125,
+          "company_founder": 1.0,
+          "country_capital": 0.84375,
+          "element_symbol": 1.0,
+          "landmark_country": 0.65625,
+          "lre_city_in_country": 0.5625,
+          "lre_company_ceo": 0.03125,
+          "lre_company_hq": 0.40625,
+          "lre_country_capital_city": 1.0,
+          "lre_country_currency": 1.0,
+          "lre_country_largest_city": 1.0,
+          "lre_food_from_country": 1.0,
+          "lre_person_band_lead_singer": 1.0,
+          "lre_person_university": 0.0,
+          "lre_pokemon_evolutions": 0.0,
+          "lre_superhero_person": 0.09375,
+          "movie_director": 0.375,
+          "painting_artist": 0.36,
+          "us_state_capital": 1.0
+        }
+      },
+      "1024": {
+        "src_answer": {
+          "acc": 0.6275303643724697,
+          "k": 310,
+          "n": 494,
+          "ci95": [
+            0.5840657522597161,
+            0.6690267976597764
+          ]
+        },
+        "tgt_answer": {
+          "acc": 0.1194331983805668,
+          "k": 59,
+          "n": 494,
+          "ci95": [
+            0.09373139457709129,
+            0.15100829772664548
+          ]
+        },
+        "by_relation": {
+          "book_author": 0.78125,
+          "company_founder": 1.0,
+          "country_capital": 0.90625,
+          "element_symbol": 1.0,
+          "landmark_country": 0.65625,
+          "lre_city_in_country": 0.59375,
+          "lre_company_ceo": 0.0625,
+          "lre_company_hq": 0.40625,
+          "lre_country_capital_city": 1.0,
+          "lre_country_currency": 1.0,
+          "lre_country_largest_city": 1.0,
+          "lre_food_from_country": 1.0,
+          "lre_person_band_lead_singer": 1.0,
+          "lre_person_university": 0.0,
+          "lre_pokemon_evolutions": 0.0,
+          "lre_superhero_person": 0.125,
+          "movie_director": 0.3125,
+          "painting_artist": 0.28,
+          "us_state_capital": 1.0
+        }
+      }
+    }
+  },
+  "geometry": {
+    "rotation": {
+      "mean_cos": 0.6264857053756714,
+      "nn_top1": 0.8703208565711975,
+      "rel_err": 0.8694790601730347,
+      "n": 748
+    },
+    "shuffled": {
+      "mean_cos": 0.0013289087219163775,
+      "nn_top1": 0.001336898421868682,
+      "rel_err": 1.4080628156661987,
+      "n": 748
+    }
+  },
+  "summary": {
+    "rotation": 0.6376518218623481,
+    "rotation_ci95": [
+      0.594351693607541,
+      0.6788275666230221
+    ],
+    "self_swap": 0.8238866396761133,
+    "fraction_of_self_swap": 0.773955773955774,
+    "shuffled_mean": 0.00728744939271255,
+    "shuffled_max": 0.012145748987854251,
+    "random_max": 0.016194331983805668,
+    "no_patch": 0.0,
+    "mean_key": 0.0020242914979757085,
+    "pca": {
+      "64": 0.3441295546558704,
+      "128": 0.52834008097166,
+      "256": 0.6032388663967612,
+      "512": 0.6275303643724697,
+      "1024": 0.6275303643724697
+    },
+    "rotation_by_relation": {
+      "book_author": 0.78125,
+      "company_founder": 1.0,
+      "country_capital": 0.9375,
+      "element_symbol": 1.0,
+      "landmark_country": 0.625,
+      "lre_city_in_country": 0.59375,
+      "lre_company_ceo": 0.0625,
+      "lre_company_hq": 0.4375,
+      "lre_country_capital_city": 1.0,
+      "lre_country_currency": 1.0,
+      "lre_country_largest_city": 1.0,
+      "lre_food_from_country": 1.0,
+      "lre_person_band_lead_singer": 1.0,
+      "lre_person_university": 0.0,
+      "lre_pokemon_evolutions": 0.0,
+      "lre_superhero_person": 0.15625,
+      "movie_director": 0.40625,
+      "painting_artist": 0.32,
+      "us_state_capital": 0.96875
+    },
+    "self_swap_by_relation": {
+      "book_author": 0.96875,
+      "company_founder": 1.0,
+      "country_capital": 0.96875,
+      "element_symbol": 1.0,
+      "landmark_country": 0.78125,
+      "lre_city_in_country": 0.71875,
+      "lre_company_ceo": 0.4375,
+      "lre_company_hq": 0.625,
+      "lre_country_capital_city": 1.0,
+      "lre_country_currency": 0.96875,
+      "lre_country_largest_city": 1.0,
+      "lre_food_from_country": 1.0,
+      "lre_person_band_lead_singer": 1.0,
+      "lre_person_university": 1.0,
+      "lre_pokemon_evolutions": 0.21875,
+      "lre_superhero_person": 0.8125,
+      "movie_director": 0.9375,
+      "painting_artist": 0.8,
+      "us_state_capital": 1.0
+    },
+    "exit_gate_pass": true
+  }
+}
